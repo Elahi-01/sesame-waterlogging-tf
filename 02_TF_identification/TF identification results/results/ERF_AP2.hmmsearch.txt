@@ -1,0 +1,2562 @@
+# hmmsearch :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  hmm/ERF_AP2_PF00847.hmm
+# target sequence database:        ../00_genome/sesame_protein.faa
+# per-dom hits tabular output:     results/ERF_AP2.domtblout
+# sequence reporting threshold:    E-value <= 1e-05
+# number of worker threads:        4
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       AP2  [M=54]
+Accession:   PF00847.27
+Description: AP2 domain
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence       Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------       -----------
+    5.7e-28   97.9   6.3      2e-13   51.3   0.7    2.4  2  XP_020551701.1  uncharacterized protein LOC105168692 [Sesamum
+    4.9e-25   88.5  15.1    2.6e-12   47.8   1.8    2.6  2  XP_011070692.2  AP2-like ethylene-responsive transcription fa
+    1.9e-23   83.5  14.0    2.7e-11   44.5   2.3    2.4  2  XP_011098579.1  AP2-like ethylene-responsive transcription fa
+    2.7e-23   82.9   9.9    3.7e-11   44.1   1.1    2.3  2  XP_011078716.1  ethylene-responsive transcription factor WRI1
+    4.1e-23   82.4  13.0    2.4e-11   44.7   1.6    2.4  2  XP_020547685.1  AP2-like ethylene-responsive transcription fa
+    6.3e-23   81.8  11.2    3.7e-11   44.1   1.7    2.8  2  XP_011091887.1  ethylene-responsive transcription factor WRI1
+    1.5e-22   80.6  18.8    6.9e-12   46.4   4.0    2.6  2  XP_011082623.1  AP2-like ethylene-responsive transcription fa
+      5e-22   78.9  10.3    1.5e-11   45.3   3.9    2.8  2  XP_011073670.1  AP2-like ethylene-responsive transcription fa
+    9.5e-22   78.0  12.0    4.7e-12   47.0   3.1    2.8  2  XP_011074331.1  AP2-like ethylene-responsive transcription fa
+    1.1e-21   77.8  12.2    9.1e-12   46.0   4.0    2.8  2  XP_011072652.1  AP2-like ethylene-responsive transcription fa
+    1.3e-21   77.6   9.8    8.6e-11   42.9   4.6    2.9  2  XP_011069922.1  AP2-like ethylene-responsive transcription fa
+    1.3e-21   77.5  10.0    5.7e-11   43.5   4.7    2.8  2  XP_011084680.1  AP2-like ethylene-responsive transcription fa
+    1.3e-21   77.5   9.8    8.7e-11   42.9   4.6    2.9  2  XP_011069921.1  AP2-like ethylene-responsive transcription fa
+    1.3e-21   77.5  10.0    5.7e-11   43.5   4.7    2.8  2  XP_011084679.1  AP2-like ethylene-responsive transcription fa
+    1.6e-21   77.3  10.0    6.1e-11   43.4   4.7    2.8  2  XP_011084678.1  AP2-like ethylene-responsive transcription fa
+    1.6e-21   77.3  10.0    6.1e-11   43.4   4.7    2.8  2  XP_011084677.1  AP2-like ethylene-responsive transcription fa
+    2.1e-21   76.9  10.0    6.6e-11   43.3   4.7    2.6  2  XP_011077145.1  AP2-like ethylene-responsive transcription fa
+    2.5e-21   76.7  11.4    6.9e-12   46.4   3.1    2.7  2  XP_011099413.1  AP2-like ethylene-responsive transcription fa
+    3.7e-21   76.1  10.5    1.9e-10   41.8   3.9    2.4  2  XP_011097470.1  AP2-like ethylene-responsive transcription fa
+      4e-21   76.0  10.5    1.9e-10   41.8   3.9    2.4  2  XP_011097469.1  AP2-like ethylene-responsive transcription fa
+    4.4e-21   75.9   9.8    8.5e-10   39.7   0.6    2.8  2  XP_011097250.1  floral homeotic protein APETALA 2-like isofor
+    4.5e-21   75.8   9.8    8.7e-10   39.7   0.6    2.8  2  XP_011097248.1  floral homeotic protein APETALA 2-like isofor
+    5.4e-21   75.6   9.8    8.7e-10   39.7   0.6    2.6  2  XP_011099111.1  floral homeotic protein APETALA 2 isoform X2 
+    5.5e-21   75.5   9.8    8.8e-10   39.7   0.6    2.6  2  XP_011099110.1  floral homeotic protein APETALA 2 isoform X1 
+    5.9e-21   75.5   7.5    1.2e-09   39.2   2.3    2.4  2  XP_020552183.1  floral homeotic protein APETALA 2-like isofor
+    9.2e-21   74.8   8.9    3.6e-10   40.9   2.3    2.5  2  XP_011077383.1  floral homeotic protein APETALA 2 [Sesamum in
+    3.3e-20   73.1  13.7    1.1e-11   45.7   5.8    2.6  2  XP_020547716.1  AP2-like ethylene-responsive transcription fa
+    7.5e-20   71.9   9.4    1.3e-09   39.2   2.3    2.4  2  XP_011089852.1  ethylene-responsive transcription factor RAP2
+    1.2e-19   71.3   9.1    5.3e-10   40.4   2.7    2.5  2  XP_020548798.1  AP2-like ethylene-responsive transcription fa
+    1.2e-19   71.3   9.1    5.3e-10   40.4   2.7    2.5  2  XP_020548799.1  AP2-like ethylene-responsive transcription fa
+    1.2e-19   71.3   9.9    1.5e-11   45.3   3.9    2.8  2  XP_011073669.1  AP2-like ethylene-responsive transcription fa
+    5.8e-19   69.1  11.2      7e-12   46.4   3.1    2.7  2  XP_011099412.1  AP2-like ethylene-responsive transcription fa
+    1.8e-18   67.5  19.4    2.5e-11   44.6   1.8    2.7  2  XP_011082628.1  AP2-like ethylene-responsive transcription fa
+    8.6e-18   65.3  12.6    5.7e-09   37.1   1.0    2.3  2  XP_011085861.2  ethylene-responsive transcription factor WRI1
+    4.4e-17   63.0   1.5    6.3e-17   62.5   1.5    1.2  1  XP_011091225.1  ethylene-responsive transcription factor ERF0
+    1.2e-16   61.6   1.3    1.8e-16   61.1   1.3    1.3  1  XP_020551367.1  ethylene-responsive transcription factor 1B-l
+    1.3e-16   61.6   2.1    2.3e-16   60.7   1.6    1.7  1  XP_011093108.1  pathogenesis-related genes transcriptional ac
+    1.3e-16   61.5   1.0    2.3e-16   60.8   1.0    1.4  1  XP_011085906.1  ethylene-responsive transcription factor 1B-l
+    1.4e-16   61.4   1.3    2.1e-16   60.9   1.3    1.3  1  XP_020551366.1  ethylene-responsive transcription factor 1B-l
+    2.5e-16   60.7   0.3    2.5e-16   60.7   0.3    2.2  1  XP_011076240.1  dehydration-responsive element-binding protei
+    3.1e-16   60.3   1.3      5e-16   59.7   1.3    1.4  1  XP_011077236.1  ethylene-responsive transcription factor 1B-l
+    3.7e-16   60.1   1.2    8.4e-16   59.0   1.2    1.7  1  XP_011089857.1  ethylene-responsive transcription factor ERF0
+    3.8e-16   60.0   1.8    6.9e-16   59.2   1.8    1.5  1  XP_011093328.1  ethylene-responsive transcription factor ERF0
+    4.7e-16   59.8   2.4      7e-16   59.2   2.4    1.3  1  XP_011100355.1  ethylene-responsive transcription factor 4-li
+    4.8e-16   59.7   0.1    4.8e-16   59.7   0.1    1.8  1  XP_011101172.1  dehydration-responsive element-binding protei
+    5.2e-16   59.6   2.2    5.2e-16   59.6   2.2    2.6  2  XP_011076436.1  ethylene-responsive transcription factor 5-li
+    6.2e-16   59.4   2.8    8.5e-16   58.9   2.8    1.2  1  XP_011096383.1  LOW QUALITY PROTEIN: pathogenesis-related gen
+    6.3e-16   59.4   3.8    9.8e-16   58.7   3.8    1.3  1  XP_011080300.1  ethylene-responsive transcription factor ERF0
+      7e-16   59.2   2.6    1.6e-15   58.1   2.6    1.6  1  XP_011096448.1  ethylene-responsive transcription factor ERF0
+    7.3e-16   59.2   0.5    7.3e-16   59.2   0.5    1.8  1  XP_011094665.1  ethylene-responsive transcription factor ERF0
+    8.8e-16   58.9   1.8    1.5e-15   58.1   1.8    1.4  1  XP_011086885.1  ethylene-responsive transcription factor ERF1
+      9e-16   58.9   1.1    1.5e-15   58.1   1.1    1.4  1  XP_011080643.1  pathogenesis-related genes transcriptional ac
+      1e-15   58.7   0.6    1.7e-15   58.0   0.6    1.4  1  XP_011093630.1  ethylene-responsive transcription factor TINY
+    1.2e-15   58.5   1.8    1.8e-15   57.9   1.8    1.3  1  XP_011086884.1  ethylene-responsive transcription factor ERF1
+    1.4e-15   58.3   3.8    2.2e-15   57.6   3.8    1.3  1  XP_011076437.2  LOW QUALITY PROTEIN: ethylene-responsive tran
+    1.6e-15   58.1   1.4    2.3e-15   57.6   1.4    1.2  1  XP_011085905.1  ethylene-responsive transcription factor 1B-l
+    1.6e-15   58.1   0.2      3e-15   57.2   0.2    1.5  1  XP_011091185.1  ethylene-responsive transcription factor TINY
+    1.6e-15   58.0   1.9    2.3e-15   57.5   1.9    1.3  1  XP_011094418.1  ethylene-responsive transcription factor 13-l
+    1.6e-15   58.0   1.3    2.5e-15   57.5   1.3    1.3  1  XP_020553968.1  ethylene-responsive transcription factor 4-li
+    1.9e-15   57.8   1.2    2.8e-15   57.3   1.2    1.2  1  XP_020550603.1  ethylene-responsive transcription factor 13-l
+      2e-15   57.8   1.5    2.8e-15   57.3   1.5    1.3  1  XP_011094429.2  ethylene-responsive transcription factor 1-li
+      2e-15   57.7   2.9    3.3e-15   57.1   2.9    1.4  1  XP_011092575.1  ethylene-responsive transcription factor ERF1
+    2.3e-15   57.5   0.3    4.1e-15   56.8   0.3    1.4  1  XP_011085852.1  ethylene-responsive transcription factor 3-li
+    2.5e-15   57.4   0.3    5.5e-15   56.3   0.3    1.6  1  XP_011081645.1  ethylene-responsive transcription factor TINY
+    2.5e-15   57.4   1.4    2.5e-15   57.4   1.4    1.7  1  XP_011076647.1  dehydration-responsive element-binding protei
+    2.6e-15   57.4   0.4    6.6e-15   56.1   0.4    1.7  1  XP_011072408.1  dehydration-responsive element-binding protei
+    2.6e-15   57.4   2.7    2.6e-15   57.4   2.7    1.8  1  XP_011101098.1  ethylene-responsive transcription factor 5 [S
+    2.6e-15   57.4   0.3    4.7e-15   56.6   0.3    1.4  1  XP_011098777.1  ethylene-responsive transcription factor 10-l
+    2.8e-15   57.3   1.7    4.9e-15   56.5   1.7    1.4  1  XP_011090520.1  ethylene-responsive transcription factor ERF0
+    2.9e-15   57.3   4.9    4.7e-15   56.5   4.9    1.4  1  XP_011090449.1  ethylene-responsive transcription factor ABR1
+      3e-15   57.2   5.1      5e-15   56.5   5.1    1.4  1  XP_011073364.1  ethylene-responsive transcription factor ERF0
+      3e-15   57.2   3.2    5.8e-15   56.3   3.2    1.5  1  XP_011088263.1  ethylene-responsive transcription factor ERF1
+    3.1e-15   57.1   5.7    4.2e-15   56.7   5.7    1.2  1  XP_011091224.1  ethylene-responsive transcription factor ERF0
+    3.2e-15   57.1   2.1      5e-15   56.5   2.1    1.3  1  XP_011075213.1  dehydration-responsive element-binding protei
+    3.4e-15   57.0   0.1    3.4e-15   57.0   0.1    2.2  1  XP_011081035.1  dehydration-responsive element-binding protei
+    3.7e-15   56.9   2.2    1.8e-14   54.7   1.8    2.0  1  XP_011084760.1  ethylene-responsive transcription factor RAP2
+      4e-15   56.8   4.4    8.1e-15   55.8   4.4    1.5  1  XP_011101230.1  ethylene-responsive transcription factor ABR1
+      4e-15   56.8   3.4    5.7e-15   56.3   3.4    1.2  1  XP_011101099.1  ethylene-responsive transcription factor ERF1
+    4.6e-15   56.6   2.8    6.4e-15   56.1   2.8    1.2  1  XP_011080301.1  ethylene-responsive transcription factor ERF0
+    5.4e-15   56.4   0.7    9.5e-15   55.6   0.7    1.4  1  XP_011078266.1  ethylene-responsive transcription factor TINY
+    5.4e-15   56.4   1.0    9.2e-15   55.6   1.0    1.4  1  XP_011098323.1  ethylene-responsive transcription factor RAP2
+    5.5e-15   56.4   5.3    1.2e-14   55.3   5.3    1.6  1  XP_011081304.1  ethylene-responsive transcription factor 5-li
+      6e-15   56.2   0.9      1e-14   55.5   0.9    1.4  1  XP_011091214.1  ethylene-responsive transcription factor 1B [
+    6.3e-15   56.2   1.4    6.3e-15   56.2   1.4    1.7  1  XP_011074161.1  ethylene-responsive transcription factor RAP2
+    6.4e-15   56.1   1.7      1e-14   55.5   1.7    1.3  1  XP_011082648.1  ethylene-responsive transcription factor 14 [
+    7.1e-15   56.0   2.4    1.6e-14   54.8   2.4    1.7  1  XP_011081306.2  ethylene-responsive transcription factor ERF0
+    7.6e-15   55.9   2.2    1.2e-14   55.2   1.6    1.6  1  XP_011096343.1  ethylene-responsive transcription factor 12 [
+    7.9e-15   55.8   2.7    1.2e-14   55.3   2.7    1.3  1  XP_011081402.2  ethylene-responsive transcription factor 1A-l
+    9.2e-15   55.6   3.9    1.5e-14   55.0   3.9    1.3  1  XP_011076435.1  ethylene-responsive transcription factor ERF1
+    9.7e-15   55.5   0.7    1.7e-14   54.8   0.7    1.4  1  XP_011084481.1  ethylene-responsive transcription factor CRF4
+      1e-14   55.5   0.7    1.9e-14   54.6   0.7    1.5  1  XP_011076033.1  ethylene-responsive transcription factor CRF4
+    1.1e-14   55.4   2.1      2e-14   54.6   2.1    1.4  1  XP_011080034.1  ethylene-responsive transcription factor 1B-l
+    1.3e-14   55.2   2.0    1.9e-14   54.6   2.0    1.3  1  XP_011094793.1  pathogenesis-related genes transcriptional ac
+    1.4e-14   55.1   1.4    2.3e-14   54.4   1.4    1.4  1  XP_011097593.1  ethylene-responsive transcription factor RAP2
+    1.5e-14   54.9   0.1    2.4e-14   54.3   0.1    1.3  1  XP_011089231.1  ethylene-responsive transcription factor RAP2
+    1.6e-14   54.8   0.2    2.5e-14   54.2   0.2    1.3  1  XP_011075059.1  ethylene-responsive transcription factor RAP2
+    1.7e-14   54.8   2.0    2.1e-14   54.5   0.2    1.9  1  XP_011098959.1  ethylene-responsive transcription factor ERF0
+    1.7e-14   54.8   2.7    2.6e-14   54.2   2.7    1.3  1  XP_011073204.1  ethylene-responsive transcription factor ERF1
+    1.7e-14   54.8   1.6    2.5e-14   54.2   1.6    1.3  1  XP_011095450.1  ethylene-responsive transcription factor 3-li
+    2.6e-14   54.2   2.0    5.7e-14   53.1   2.0    1.6  1  XP_011084866.1  dehydration-responsive element-binding protei
+    2.6e-14   54.2   2.0    5.7e-14   53.1   2.0    1.6  1  XP_020550945.1  dehydration-responsive element-binding protei
+      3e-14   54.0   2.5    4.9e-14   53.3   2.5    1.4  1  XP_020552687.1  ethylene-responsive transcription factor RAP2
+    3.6e-14   53.7   1.1    5.4e-14   53.2   1.1    1.3  1  XP_011073519.1  ethylene-responsive transcription factor 1B-l
+    4.5e-14   53.4   1.2    6.6e-14   52.9   1.2    1.2  1  XP_011085351.2  ethylene-responsive transcription factor ERF0
+    5.2e-14   53.2   2.1    8.4e-14   52.6   2.1    1.3  1  XP_011097839.1  ethylene-responsive transcription factor 3-li
+    5.6e-14   53.1   0.1    9.1e-14   52.4   0.1    1.4  1  XP_011094407.1  ethylene-responsive transcription factor ERF0
+      7e-14   52.8   1.4      7e-14   52.8   1.4    2.0  1  XP_020553677.1  ethylene-responsive transcription factor ERF0
+    8.4e-14   52.6   0.3    1.6e-13   51.6   0.3    1.5  1  XP_011080873.1  ethylene-responsive transcription factor CRF2
+      9e-14   52.5   2.9    1.5e-13   51.8   2.9    1.4  1  XP_011070810.1  ethylene-responsive transcription factor ERF1
+    9.6e-14   52.4   3.4    1.8e-13   51.5   3.4    1.5  1  XP_011079396.1  ethylene-responsive transcription factor RAP2
+    9.6e-14   52.4   3.4    1.8e-13   51.5   3.4    1.5  1  XP_011079401.1  ethylene-responsive transcription factor RAP2
+    9.9e-14   52.3   2.0    1.6e-13   51.7   2.0    1.3  1  XP_011094406.1  ethylene-responsive transcription factor 1-li
+      1e-13   52.3   1.2    1.6e-13   51.7   1.2    1.3  1  XP_011083628.1  dehydration-responsive element-binding protei
+    1.1e-13   52.2   0.2    1.8e-13   51.5   0.2    1.4  1  XP_011073588.1  ethylene-responsive transcription factor CRF2
+    1.3e-13   52.0   2.3      2e-13   51.3   2.3    1.3  1  XP_011076896.1  ethylene-responsive transcription factor ERF1
+    2.2e-13   51.2   1.2    2.2e-13   51.2   1.2    1.8  1  XP_011081716.1  ethylene-responsive transcription factor WIN1
+    2.8e-13   50.9   4.5    5.3e-13   50.0   4.5    1.5  1  XP_011073756.1  ethylene-responsive transcription factor ERF0
+    3.6e-13   50.5   4.0    6.9e-13   49.6   4.0    1.5  1  XP_011079624.1  ethylene-responsive transcription factor ERF0
+    7.3e-13   49.5   0.0    2.9e-12   47.6   0.3    1.9  1  XP_011069555.1  ethylene-responsive transcription factor ERF0
+    8.6e-13   49.3   0.1    8.6e-13   49.3   0.1    1.6  1  XP_020552608.1  dehydration-responsive element-binding protei
+      1e-12   49.1   0.3    1.7e-12   48.4   0.3    1.4  1  XP_011090930.1  ethylene-responsive transcription factor ERF0
+      1e-12   49.1   4.7    1.5e-12   48.5   4.7    1.3  1  XP_011076671.1  ethylene-responsive transcription factor ABI4
+    1.6e-12   48.4  21.5    5.8e-11   43.5   4.7    3.6  2  XP_020550490.1  LOW QUALITY PROTEIN: AP2-like ethylene-respon
+    1.9e-12   48.2   8.3    1.2e-09   39.2   2.3    2.6  2  XP_020552605.1  ethylene-responsive transcription factor RAP2
+    1.9e-12   48.2   3.0    3.1e-12   47.5   3.0    1.4  1  XP_011071299.1  ethylene-responsive transcription factor ESR2
+      2e-12   48.2   1.2    3.4e-12   47.4   1.2    1.4  1  XP_011091699.1  ethylene-responsive transcription factor ERF0
+    2.1e-12   48.0   2.9    3.5e-12   47.4   2.9    1.4  1  XP_011086646.1  ethylene-responsive transcription factor ESR2
+    2.8e-12   47.7   1.1    2.8e-12   47.7   1.1    1.9  1  XP_011073438.1  ethylene-responsive transcription factor WIN1
+    3.2e-12   47.5   9.9    5.1e-10   40.4   2.7    2.8  2  XP_011077024.1  AP2-like ethylene-responsive transcription fa
+    3.5e-12   47.4   3.1    3.5e-12   47.4   3.1    1.7  1  XP_011096751.1  AP2-like ethylene-responsive transcription fa
+    3.5e-12   47.4   0.3      6e-12   46.6   0.3    1.4  1  XP_011082170.1  ethylene-responsive transcription factor ERF0
+    3.5e-12   47.4   0.3    5.5e-12   46.7   0.3    1.3  1  XP_011073356.1  ethylene-responsive transcription factor ERF0
+    3.7e-12   47.3   3.1    3.7e-12   47.3   3.1    1.7  1  XP_011096749.1  AP2-like ethylene-responsive transcription fa
+    3.7e-12   47.3   3.1    3.7e-12   47.3   3.1    1.7  1  XP_011096748.1  AP2-like ethylene-responsive transcription fa
+    3.8e-12   47.3   0.0    5.3e-12   46.8   0.0    1.2  1  XP_011076239.2  LOW QUALITY PROTEIN: ethylene-responsive tran
+    4.2e-12   47.1   0.3    4.2e-12   47.1   0.3    1.8  1  XP_011081566.1  ethylene-responsive transcription factor WIN1
+    4.4e-12   47.1   0.5      1e-11   45.9   0.5    1.7  1  XP_011081953.2  ethylene-responsive transcription factor ERF0
+    4.7e-12   46.9   3.3    9.8e-12   45.9   3.3    1.6  1  XP_020548105.1  ethylene-responsive transcription factor RAP2
+    4.8e-12   46.9   3.3      1e-11   45.9   3.3    1.6  1  XP_011072679.1  ethylene-responsive transcription factor RAP2
+    5.5e-12   46.7   2.1    7.7e-12   46.3   2.1    1.2  1  XP_011078131.1  ethylene-responsive transcription factor ERF0
+    5.6e-12   46.7   9.3    1.2e-09   39.3   2.3    2.8  2  XP_011089376.1  ethylene-responsive transcription factor RAP2
+    6.4e-12   46.5   1.4    9.1e-12   46.0   1.4    1.2  1  XP_011093871.1  ethylene-responsive transcription factor ERF0
+    6.7e-12   46.5   0.9    1.1e-11   45.7   0.8    1.5  1  XP_011074400.1  ethylene-responsive transcription factor ERF0
+    8.2e-12   46.2   0.1    8.2e-12   46.2   0.1    2.0  1  XP_020551266.1  dehydration-responsive element-binding protei
+      1e-11   45.9   1.1    1.6e-11   45.2   1.1    1.4  1  XP_011069739.1  ethylene-responsive transcription factor ERF0
+    1.2e-11   45.6   0.8      2e-11   45.0   0.8    1.3  1  XP_011073782.1  ethylene-responsive transcription factor ERF0
+    1.2e-11   45.6   0.5    1.9e-11   45.0   0.5    1.3  1  XP_011074860.1  ethylene-responsive transcription factor ERF0
+    9.7e-11   42.8   0.0    1.7e-10   42.0   0.0    1.4  1  XP_011072131.1  ethylene-responsive transcription factor ERF0
+    1.2e-10   42.5   7.6    3.8e-09   37.6   3.3    2.4  2  XP_011102173.1  ethylene-responsive transcription factor RAP2
+    1.2e-10   42.5   7.6    3.8e-09   37.6   3.3    2.4  2  XP_011102159.1  ethylene-responsive transcription factor RAP2
+    1.5e-10   42.2   7.6    4.2e-09   37.5   3.3    2.4  2  XP_011102172.1  ethylene-responsive transcription factor RAP2
+    1.5e-10   42.1   7.6    4.2e-09   37.5   3.3    2.4  2  XP_011102158.1  ethylene-responsive transcription factor RAP2
+    2.2e-10   41.6   0.0    3.5e-10   41.0   0.0    1.3  1  XP_011081034.1  ethylene-responsive transcription factor ERF0
+    1.1e-09   39.4   0.8    2.3e-09   38.4   0.8    1.6  1  XP_011077234.1  AP2/ERF and B3 domain-containing transcriptio
+    1.1e-09   39.4   0.8    2.5e-09   38.3   0.8    1.7  1  XP_011070834.1  AP2/ERF and B3 domain-containing transcriptio
+    2.1e-09   38.5   1.3      3e-09   38.0   1.3    1.3  1  XP_020554228.1  ethylene-responsive transcription factor ERF0
+    2.1e-09   38.5   1.1      4e-09   37.6   1.1    1.5  1  XP_011070807.1  ethylene-responsive transcription factor ERF0
+      6e-09   37.0   0.5      1e-08   36.3   0.5    1.4  1  XP_011076875.2  ethylene-responsive transcription factor ERF1
+    7.4e-09   36.7   0.3    1.4e-08   35.8   0.3    1.5  1  XP_011095709.1  ethylene-responsive transcription factor ERF0
+    9.7e-07   29.9   2.2    2.7e-06   28.5   2.2    1.8  1  XP_011101035.1  LOW QUALITY PROTEIN: ethylene-responsive tran
+      1e-06   29.9   0.2    2.3e-06   28.7   0.2    1.6  1  XP_011083994.1  AP2/ERF and B3 domain-containing transcriptio
+      1e-06   29.9   0.2    2.3e-06   28.7   0.2    1.6  1  XP_011083995.1  AP2/ERF and B3 domain-containing transcriptio
+      1e-06   29.9   0.2    2.3e-06   28.7   0.2    1.6  1  XP_011083998.1  AP2/ERF and B3 domain-containing transcriptio
+      1e-06   29.9   0.2    2.3e-06   28.7   0.2    1.6  1  XP_011083999.1  AP2/ERF and B3 domain-containing transcriptio
+      1e-06   29.9   0.2    2.3e-06   28.7   0.2    1.6  1  XP_020550901.1  AP2/ERF and B3 domain-containing transcriptio
+      1e-06   29.9   0.2    2.3e-06   28.7   0.2    1.6  1  XP_020550902.1  AP2/ERF and B3 domain-containing transcriptio
+      1e-06   29.9   0.2    2.3e-06   28.7   0.2    1.6  1  XP_020550903.1  AP2/ERF and B3 domain-containing transcriptio
+      1e-06   29.9   0.2    2.3e-06   28.7   0.2    1.6  1  XP_020550904.1  AP2/ERF and B3 domain-containing transcriptio
+      1e-06   29.9   0.2    1.7e-06   29.2   0.2    1.3  1  XP_011078371.1  ethylene-responsive transcription factor 10-l
+    2.7e-06   28.5   0.0    6.3e-06   27.3   0.0    1.7  1  XP_011089199.1  dehydration-responsive element-binding protei
+    6.4e-06   27.3   0.0    1.2e-05   26.5   0.0    1.4  1  XP_011094016.1  ethylene-responsive transcription factor ERF0
+
+
+Domain annotation for each sequence (and alignments):
+>> XP_020551701.1  uncharacterized protein LOC105168692 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.3   0.7   9.8e-16     2e-13       4      54 .]      39      87 ..      36      87 .. 0.90
+   2 !   49.4   0.5   3.8e-15   7.8e-13       4      54 .]     304     352 ..     301     352 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 51.3 bits;  conditional E-value: 9.8e-16
+             AP2  4 rGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlklegs 54
+                     GVr+++ wgr++Ae ++ +   +k r +lg+++t eeAa+a+++a+++++gs
+  XP_020551701.1 39 LGVRRRP-WGRYAAEIRDpS---TKERHWLGTFDTaEEAALAYDRAARSMRGS 87
+                    5******.*******77643...48*************************995 PP
+
+  == domain 2  score: 49.4 bits;  conditional E-value: 3.8e-15
+             AP2   4 rGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                      GVr+++ wgr++Ae ++  +    k r +lg+++t eeAa+a+++a+++++gs
+  XP_020551701.1 304 LGVRRRP-WGRYAAEIRDplT----KERHWLGTFDTaEEAALAYDRAARSMRGS 352
+                     5******.*******888755....6*************************995 PP
+
+>> XP_011070692.2  AP2-like ethylene-responsive transcription factor At1g16060 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.7   5.8   5.6e-14   1.2e-11       1      53 [.      68     127 ..      68     128 .. 0.93
+   2 !   47.8   1.8   1.3e-14   2.6e-12       1      53 [.     170     221 ..     170     222 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 45.7 bits;  conditional E-value: 5.6e-14
+             AP2   1 pkirGVrydkkwgrWvAe......wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +++rGV++++++gr++A+      w+ ++k+k k+++lg y+  e Aara+++a+ k++g
+  XP_011070692.2  68 SRFRGVSRHRWTGRYEAHlwdkgsWNVTQKKKGKQVYLGAYDEeEAAARAYDLAAIKYWG 127
+                     589****************88888777999999*************************98 PP
+
+  == domain 2  score: 47.8 bits;  conditional E-value: 1.3e-14
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV ++ + grW+A+   +++++ k+ +lg+ygt eeAa+a++ a+ +++g
+  XP_011070692.2 170 SKYRGVARHHHNGRWEARI--GRVFGNKYLYLGTYGTqEEAAHAYDIAAIEYRG 221
+                     69****************8..566777************************998 PP
+
+>> XP_011098579.1  AP2-like ethylene-responsive transcription factor At1g16060 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   44.3   4.1   1.5e-13   3.2e-11       1      53 [.      65     124 ..      65     125 .. 0.93
+   2 !   44.5   2.3   1.3e-13   2.7e-11       1      53 [.     167     218 ..     167     219 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 44.3 bits;  conditional E-value: 1.5e-13
+             AP2   1 pkirGVrydkkwgrWvAe......wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +++rGV+ ++++gr++A+      w+ ++k+k k+++lg y+  e Aara+++a+lk++g
+  XP_011098579.1  65 SRFRGVSKHRWTGRYEAHlwdklsWNVTQKKKGKQVYLGAYDDeEAAARAYDLAALKYWG 124
+                     589****************88888777999999*************************98 PP
+
+  == domain 2  score: 44.5 bits;  conditional E-value: 1.3e-13
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV ++ + grW+A+   +++++ k+ +lg+y t eeAara++ a+ +++g
+  XP_011098579.1 167 SKYRGVARHHHNGRWEARI--GRVFGNKYLYLGTYSTqEEAARAYDIAAIEYRG 218
+                     69****************8..566777************************998 PP
+
+>> XP_011078716.1  ethylene-responsive transcription factor WRI1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   43.5   2.2   2.7e-13   5.6e-11       3      53 ..      65     122 ..      63     123 .. 0.87
+   2 !   44.1   1.1   1.8e-13   3.7e-11       1      53 [.     165     216 ..     165     217 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 43.5 bits;  conditional E-value: 2.7e-13
+             AP2   3 irGVrydkkwgrWvAe......wse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+      w++ ++ ++ ++++lg y+  e+Aar +++a+lk++g
+  XP_011078716.1  65 YRGVTRHRWTGRYEAHlwdkttWNSiQN-KRGRQIYLGAYDNeEDAARTYDLAALKYWG 122
+                     9****************77666655544.566*************************98 PP
+
+  == domain 2  score: 44.1 bits;  conditional E-value: 1.8e-13
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV ++ + grW+A+   +++++ k+ +lg+y t eeAa a+++a+ + +g
+  XP_011078716.1 165 SKYRGVARHHHNGRWEARI--GRVCGNKYLYLGTYSTqEEAAAAYDMAAIEFRG 216
+                     69****************8..455666***********************9998 PP
+
+>> XP_020547685.1  AP2-like ethylene-responsive transcription factor At1g16060 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   42.9   4.0   4.1e-13   8.6e-11       3      53 ..      45     102 ..      43     103 .. 0.91
+   2 !   44.7   1.6   1.2e-13   2.4e-11       1      53 [.     145     196 ..     145     197 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 42.9 bits;  conditional E-value: 4.1e-13
+             AP2   3 irGVrydkkwgrWvAe......wse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+      w+e ++ +k ++++lg y+  e Aa+a+++a+lk++g
+  XP_020547685.1  45 YRGVTRHRWTGRYEAHlwdkncWNEaQN-KKGRQVYLGAYDDeEAAAHAYDLAALKYWG 102
+                     9****************99988888544.788*************************98 PP
+
+  == domain 2  score: 44.7 bits;  conditional E-value: 1.2e-13
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV ++ + grW+A+   +++++ k+ +lg+y t eeAa a+++a+ +++g
+  XP_020547685.1 145 SKYRGVARHHHNGRWEARI--GRVFGNKYLYLGTYATqEEAAIAYDMAAIEYRG 196
+                     69****************8..566777*************************98 PP
+
+>> XP_011091887.1  ethylene-responsive transcription factor WRI1-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   44.1   1.7   1.8e-13   3.7e-11       3      53 ..      68     125 ..      66     126 .. 0.87
+   2 !   43.3   1.0   3.2e-13   6.6e-11       1      53 [.     168     219 ..     168     220 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 44.1 bits;  conditional E-value: 1.8e-13
+             AP2   3 irGVrydkkwgrWvAe......wse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+      w++ ++ ++ ++++lg y+  e+Aar +++a+lk++g
+  XP_011091887.1  68 YRGVTRHRWTGRFEAHlwdkttWNSiQN-KRGRQIYLGAYDNeEDAARTYDLAALKYWG 125
+                     9****************77666655544.566*************************98 PP
+
+  == domain 2  score: 43.3 bits;  conditional E-value: 3.2e-13
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV ++ + grW+A+   +++++ k+ +lg+y t eeAa a++ a+ + +g
+  XP_011091887.1 168 SKYRGVARHHHNGRWEARI--GRVSGNKYLYLGTYSTqEEAAAAYDIAAIEFRG 219
+                     69****************7..344447***********************9998 PP
+
+>> XP_011082623.1  AP2-like ethylene-responsive transcription factor At1g16060 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.4   4.0   3.3e-14   6.9e-12       3      54 .]      48     106 ..      46     106 .. 0.93
+   2 !   44.6   1.8   1.2e-13   2.5e-11       1      53 [.     148     199 ..     148     200 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 46.4 bits;  conditional E-value: 3.3e-14
+             AP2   3 irGVrydkkwgrWvAe......wsengkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     +rGV++++++gr++A+      w+e++ +k ++++lg y+  e Aa+a+++a+lk++g+
+  XP_011082623.1  48 YRGVTRHRWTGRYEAHlwdkncWNESQNKKGRQVYLGAYDEeEAAAHAYDLAALKYWGH 106
+                     9****************99999999666888**************************96 PP
+
+  == domain 2  score: 44.6 bits;  conditional E-value: 1.2e-13
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV ++ + grW+A+   +++++ k+ +lg+y t eeAa a+++a+ +++g
+  XP_011082623.1 148 SKYRGVARHHHNGRWEARI--GRVFGNKYLYLGTYATqEEAATAYDMAAIEYRG 199
+                     69****************8..566777*************************98 PP
+
+>> XP_011073670.1  AP2-like ethylene-responsive transcription factor AIL1 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.3   3.9   7.3e-14   1.5e-11       2      53 ..     271     329 ..     270     330 .. 0.85
+   2 !   36.5   0.4   4.1e-11   8.6e-09       3      53 ..     374     423 ..     372     423 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 45.3 bits;  conditional E-value: 7.3e-14
+             AP2   2 kirGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++gr++A+ w +     ++ rk ++++lg y++ e+Aara+++a+lk++g
+  XP_011073670.1 271 QYRGVTRHRWTGRYEAHlWDNsckkeGQSRKGRQVYLGGYDMeEKAARAYDLAALKYWG 329
+                     7*****************66643353333555*************************98 PP
+
+  == domain 2  score: 36.5 bits;  conditional E-value: 4.1e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011073670.1 374 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDVAAIKFRG 423
+                     9***************73..33335***********************9986 PP
+
+>> XP_011074331.1  AP2-like ethylene-responsive transcription factor ANT [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   47.0   3.1   2.3e-14   4.7e-12       2      53 ..     244     302 ..     243     303 .. 0.87
+   2 !   36.6   0.4     4e-11   8.3e-09       3      53 ..     347     396 ..     345     397 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 47.0 bits;  conditional E-value: 2.3e-14
+             AP2   2 kirGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++gr++A+ w +     ++ rk ++++lg y++ e+Aara+++a+lk++g
+  XP_011074331.1 244 QYRGVTRHRWTGRYEAHlWDNsckkeGQTRKGRQVYLGGYDMeEKAARAYDLAALKYWG 302
+                     7*****************65543454555777*************************98 PP
+
+  == domain 2  score: 36.6 bits;  conditional E-value: 4e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011074331.1 347 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDVAAIKFRG 396
+                     9***************73..33335***********************9987 PP
+
+>> XP_011072652.1  AP2-like ethylene-responsive transcription factor AIL1, partial [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.0   4.0   4.4e-14   9.1e-12       2      53 ..     257     315 ..     256     316 .. 0.87
+   2 !   36.8   0.3   3.3e-11   6.9e-09       3      54 .]     360     410 ..     358     410 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 46.0 bits;  conditional E-value: 4.4e-14
+             AP2   2 kirGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++gr++A+ w +     ++ rk ++++lg y+  e+Aara+++a+lk++g
+  XP_011072652.1 257 QYRGVTRHRWTGRYEAHlWDNscrkeGQTRKGRQVYLGGYDKeEKAARAYDLAALKYWG 315
+                     7*****************55544454666777*************************98 PP
+
+  == domain 2  score: 36.8 bits;  conditional E-value: 3.3e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g+
+  XP_011072652.1 360 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDIAAIKFRGM 410
+                     9***************73..33335************************9985 PP
+
+>> XP_011069922.1  AP2-like ethylene-responsive transcription factor AIL5 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   42.9   4.6   4.2e-13   8.6e-11       3      53 ..     147     204 ..     145     205 .. 0.85
+   2 !   36.7   0.2   3.6e-11   7.5e-09       3      53 ..     249     298 ..     247     299 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 42.9 bits;  conditional E-value: 4.2e-13
+             AP2   3 irGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+ w +     ++ rk ++++lg y+  e+Aara+++a+lk++g
+  XP_011069922.1 147 FRGVTRHRWTGRYEAHlWDNscrreGQSRKGRQVYLGGYDKeEKAARAYDLAALKYWG 204
+                     8****************66644453444555*************************98 PP
+
+  == domain 2  score: 36.7 bits;  conditional E-value: 3.6e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011069922.1 249 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDIAAIKFRG 298
+                     9***************73..33335************************998 PP
+
+>> XP_011084680.1  AP2-like ethylene-responsive transcription factor BBM isoform X4 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   43.5   4.7   2.8e-13   5.7e-11       3      53 ..     213     270 ..     211     271 .. 0.87
+   2 !   36.2   0.2     5e-11     1e-08       3      53 ..     315     364 ..     313     365 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 43.5 bits;  conditional E-value: 2.8e-13
+             AP2   3 irGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+ w +     ++ rk ++++lg y+  e+Aara+++a+lk++g
+  XP_011084680.1 213 YRGVTRHRWTGRYEAHlWDNscrreGQTRKGRQVYLGGYDKeEKAARAYDLAALKYWG 270
+                     9****************65544454666777*************************98 PP
+
+  == domain 2  score: 36.2 bits;  conditional E-value: 5e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011084680.1 315 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDIAAIKFRG 364
+                     9***************73..33335************************998 PP
+
+>> XP_011069921.1  AP2-like ethylene-responsive transcription factor AIL5 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   42.9   4.6   4.2e-13   8.7e-11       3      53 ..     149     206 ..     147     207 .. 0.85
+   2 !   36.7   0.2   3.7e-11   7.6e-09       3      53 ..     251     300 ..     249     301 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 42.9 bits;  conditional E-value: 4.2e-13
+             AP2   3 irGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+ w +     ++ rk ++++lg y+  e+Aara+++a+lk++g
+  XP_011069921.1 149 FRGVTRHRWTGRYEAHlWDNscrreGQSRKGRQVYLGGYDKeEKAARAYDLAALKYWG 206
+                     8****************66644453444555*************************98 PP
+
+  == domain 2  score: 36.7 bits;  conditional E-value: 3.7e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011069921.1 251 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDIAAIKFRG 300
+                     9***************73..33335************************998 PP
+
+>> XP_011084679.1  AP2-like ethylene-responsive transcription factor BBM isoform X3 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   43.5   4.7   2.8e-13   5.7e-11       3      53 ..     214     271 ..     212     272 .. 0.87
+   2 !   36.2   0.2     5e-11     1e-08       3      53 ..     316     365 ..     314     366 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 43.5 bits;  conditional E-value: 2.8e-13
+             AP2   3 irGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+ w +     ++ rk ++++lg y+  e+Aara+++a+lk++g
+  XP_011084679.1 214 YRGVTRHRWTGRYEAHlWDNscrreGQTRKGRQVYLGGYDKeEKAARAYDLAALKYWG 271
+                     9****************65544454666777*************************98 PP
+
+  == domain 2  score: 36.2 bits;  conditional E-value: 5e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011084679.1 316 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDIAAIKFRG 365
+                     9***************73..33335************************998 PP
+
+>> XP_011084678.1  AP2-like ethylene-responsive transcription factor AIL1 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   43.4   4.7   2.9e-13   6.1e-11       3      53 ..     246     303 ..     244     304 .. 0.87
+   2 !   36.2   0.2   5.4e-11   1.1e-08       3      53 ..     348     397 ..     346     398 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 43.4 bits;  conditional E-value: 2.9e-13
+             AP2   3 irGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+ w +     ++ rk ++++lg y+  e+Aara+++a+lk++g
+  XP_011084678.1 246 YRGVTRHRWTGRYEAHlWDNscrreGQTRKGRQVYLGGYDKeEKAARAYDLAALKYWG 303
+                     9****************65544454666777*************************98 PP
+
+  == domain 2  score: 36.2 bits;  conditional E-value: 5.4e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011084678.1 348 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDIAAIKFRG 397
+                     9***************73..33335************************998 PP
+
+>> XP_011084677.1  AP2-like ethylene-responsive transcription factor AIL1 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   43.4   4.7     3e-13   6.1e-11       3      53 ..     247     304 ..     245     305 .. 0.87
+   2 !   36.2   0.2   5.4e-11   1.1e-08       3      53 ..     349     398 ..     347     399 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 43.4 bits;  conditional E-value: 3e-13
+             AP2   3 irGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+ w +     ++ rk ++++lg y+  e+Aara+++a+lk++g
+  XP_011084677.1 247 YRGVTRHRWTGRYEAHlWDNscrreGQTRKGRQVYLGGYDKeEKAARAYDLAALKYWG 304
+                     9****************65544454666777*************************98 PP
+
+  == domain 2  score: 36.2 bits;  conditional E-value: 5.4e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011084677.1 349 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDIAAIKFRG 398
+                     9***************73..33335************************998 PP
+
+>> XP_011077145.1  AP2-like ethylene-responsive transcription factor BBM2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   43.3   4.7   3.2e-13   6.6e-11       3      53 ..     275     332 ..     273     333 .. 0.87
+   2 !   36.1   0.2   5.8e-11   1.2e-08       3      53 ..     377     426 ..     375     427 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 43.3 bits;  conditional E-value: 3.2e-13
+             AP2   3 irGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+ w +     ++ rk ++++lg y+  e+Aara+++a+lk++g
+  XP_011077145.1 275 YRGVTRHRWTGRYEAHlWDNscrreGQTRKGRQVYLGGYDKeEKAARAYDLAALKYWG 332
+                     9****************65544454666777*************************98 PP
+
+  == domain 2  score: 36.1 bits;  conditional E-value: 5.8e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011077145.1 377 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDIAAIKFRG 426
+                     9***************73..33335************************998 PP
+
+>> XP_011099413.1  AP2-like ethylene-responsive transcription factor ANT isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.4   3.1   3.4e-14   6.9e-12       2      53 ..     309     367 ..     308     368 .. 0.84
+   2 !   35.4   0.4   9.5e-11     2e-08       3      53 ..     412     461 ..     410     461 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 46.4 bits;  conditional E-value: 3.4e-14
+             AP2   2 kirGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++gr++A+ w +     ++ rk ++++lg y++ e+Aara+++a+lk++g
+  XP_011099413.1 309 QYRGVTRHRWTGRYEAHlWDNsckkeGQSRKGRQVYLGGYDMeEKAARAYDLAALKYWG 367
+                     7*****************66643353333555*************************98 PP
+
+  == domain 2  score: 35.4 bits;  conditional E-value: 9.5e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011099413.1 412 YRGVTRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDIAAIKFRG 461
+                     9***************73..33335***********************9986 PP
+
+>> XP_011097470.1  AP2-like ethylene-responsive transcription factor AIL6 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   41.8   3.9     9e-13   1.9e-10       3      53 ..     203     260 ..     201     261 .. 0.87
+   2 !   38.0   0.5   1.4e-11   2.9e-09       3      53 ..     305     354 ..     303     354 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 41.8 bits;  conditional E-value: 9e-13
+             AP2   3 irGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+ w +     ++ rk ++++lg y+   +Aara+++a+lk++g
+  XP_011097470.1 203 YRGVTRHRWTGRYEAHlWDNscrreGQARKGRQVYLGGYDKeDKAARAYDLAALKYWG 260
+                     9****************65544454666777*************************98 PP
+
+  == domain 2  score: 38.0 bits;  conditional E-value: 1.4e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++  +grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011097470.1 305 YRGVTRHHQQGRWQARIG--RVAGNKDLYLGTFATeEEAAEAYDIAAIKFRG 354
+                     9***************73..33335***********************9986 PP
+
+>> XP_011097469.1  AP2-like ethylene-responsive transcription factor AIL6 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   41.8   3.9   9.3e-13   1.9e-10       3      53 ..     213     270 ..     211     271 .. 0.87
+   2 !   38.0   0.5   1.4e-11     3e-09       3      53 ..     315     364 ..     313     364 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 41.8 bits;  conditional E-value: 9.3e-13
+             AP2   3 irGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+ w +     ++ rk ++++lg y+   +Aara+++a+lk++g
+  XP_011097469.1 213 YRGVTRHRWTGRYEAHlWDNscrreGQARKGRQVYLGGYDKeDKAARAYDLAALKYWG 270
+                     9****************65544454666777*************************98 PP
+
+  == domain 2  score: 38.0 bits;  conditional E-value: 1.4e-11
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+++  +grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011097469.1 315 YRGVTRHHQQGRWQARIG--RVAGNKDLYLGTFATeEEAAEAYDIAAIKFRG 364
+                     9***************73..33335***********************9986 PP
+
+>> XP_011097250.1  floral homeotic protein APETALA 2-like isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   39.6   3.0   4.4e-12     9e-10       2      53 ..     150     198 ..     149     199 .. 0.93
+   2 !   39.7   0.6   4.1e-12   8.5e-10       1      53 [.     241     291 ..     241     292 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 39.6 bits;  conditional E-value: 4.4e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_011097250.1 150 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAIKFRG 198
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 39.7 bits;  conditional E-value: 4.1e-12
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV+ +k  grW+A+  +  g   kk+++lg ++t  eAara+++a+ k +g
+  XP_011097250.1 241 SKYRGVTLHK-CGRWEARMGQfLG---KKYVYLGLFDTeIEAARAYDKAAIKCNG 291
+                     69********.6******755544...8**********************98765 PP
+
+>> XP_011097248.1  floral homeotic protein APETALA 2-like isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   39.6   3.0   4.4e-12   9.2e-10       2      53 ..     150     198 ..     149     199 .. 0.93
+   2 !   39.7   0.6   4.2e-12   8.7e-10       1      53 [.     241     291 ..     241     292 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 39.6 bits;  conditional E-value: 4.4e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_011097248.1 150 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAIKFRG 198
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 39.7 bits;  conditional E-value: 4.2e-12
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV+ +k  grW+A+  +  g   kk+++lg ++t  eAara+++a+ k +g
+  XP_011097248.1 241 SKYRGVTLHK-CGRWEARMGQfLG---KKYVYLGLFDTeIEAARAYDKAAIKCNG 291
+                     69********.6******755544...8**********************98765 PP
+
+>> XP_011099111.1  floral homeotic protein APETALA 2 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   39.6   3.0   4.5e-12   9.2e-10       2      53 ..     159     207 ..     158     208 .. 0.93
+   2 !   39.7   0.6   4.2e-12   8.7e-10       1      53 [.     250     300 ..     250     301 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 39.6 bits;  conditional E-value: 4.5e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_011099111.1 159 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAIKFRG 207
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 39.7 bits;  conditional E-value: 4.2e-12
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV+ +k  grW+A+  +  g   kk+++lg ++t  eAara+++a+ k +g
+  XP_011099111.1 250 SKYRGVTLHK-CGRWEARMGQfLG---KKYVYLGLFDTeIEAARAYDKAAIKCNG 300
+                     69********.6******755544...8**********************98765 PP
+
+>> XP_011099110.1  floral homeotic protein APETALA 2 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   39.6   3.0   4.5e-12   9.3e-10       2      53 ..     159     207 ..     158     208 .. 0.93
+   2 !   39.7   0.6   4.2e-12   8.8e-10       1      53 [.     250     300 ..     250     301 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 39.6 bits;  conditional E-value: 4.5e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_011099110.1 159 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAIKFRG 207
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 39.7 bits;  conditional E-value: 4.2e-12
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV+ +k  grW+A+  +  g   kk+++lg ++t  eAara+++a+ k +g
+  XP_011099110.1 250 SKYRGVTLHK-CGRWEARMGQfLG---KKYVYLGLFDTeIEAARAYDKAAIKCNG 300
+                     69********.6******755544...8**********************98765 PP
+
+>> XP_020552183.1  floral homeotic protein APETALA 2-like isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   39.2   2.3   5.9e-12   1.2e-09       2      53 ..     149     197 ..     148     198 .. 0.93
+   2 !   39.0   0.2     7e-12   1.5e-09       1      53 [.     240     290 ..     240     291 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 39.2 bits;  conditional E-value: 5.9e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t   Aara+++a+ k +g
+  XP_020552183.1 149 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaLAAARAYDRAAIKFRG 197
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 39.0 bits;  conditional E-value: 7e-12
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV+ +k  grW+A+  +  g   kk+++lg ++t  eAara+++a+ k +g
+  XP_020552183.1 240 SKYRGVTLHK-CGRWEARMGQlLG---KKYIYLGLFDTeVEAARAYDKAAIKCNG 290
+                     69********.6******866644...8**********************99776 PP
+
+>> XP_011077383.1  floral homeotic protein APETALA 2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   40.9   2.3   1.7e-12   3.6e-10       2      53 ..     141     189 ..     140     190 .. 0.93
+   2 !   37.5   0.5     2e-11   4.2e-09       1      53 [.     232     282 ..     232     283 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 40.9 bits;  conditional E-value: 1.7e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_011077383.1 141 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAIKFRG 189
+                     7****************992.....36************************998 PP
+
+  == domain 2  score: 37.5 bits;  conditional E-value: 2e-11
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV+ +k  grW+A+  +  g   kk+++lg +++  eAara+++a+ k +g
+  XP_011077383.1 232 SKYRGVTLHK-CGRWEARMGQfLG---KKYIYLGLFDSeIEAARAYDKAAIKCNG 282
+                     69********.6******755544...8**********************99776 PP
+
+>> XP_020547716.1  AP2-like ethylene-responsive transcription factor At1g16060 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.7   5.8   5.5e-14   1.1e-11       1      53 [.      68     127 ..      68     128 .. 0.93
+   2 !   31.7   1.0   1.3e-09   2.7e-07       1      53 [.     170     218 ..     170     219 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 45.7 bits;  conditional E-value: 5.5e-14
+             AP2   1 pkirGVrydkkwgrWvAe......wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +++rGV++++++gr++A+      w+ ++k+k k+++lg y+  e Aara+++a+ k++g
+  XP_020547716.1  68 SRFRGVSRHRWTGRYEAHlwdkgsWNVTQKKKGKQVYLGAYDEeEAAARAYDLAAIKYWG 127
+                     589****************88888777999999*************************98 PP
+
+  == domain 2  score: 31.7 bits;  conditional E-value: 1.3e-09
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV ++ + grW+A+   +++++ k+ +lg   t eeAa+a++ a+ +++g
+  XP_020547716.1 170 SKYRGVARHHHNGRWEARI--GRVFGNKYLYLG---TqEEAAHAYDIAAIEYRG 218
+                     69****************8..566677*****9...99*************998 PP
+
+>> XP_011089852.1  ethylene-responsive transcription factor RAP2-7 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   39.2   2.3   6.1e-12   1.3e-09       2      53 ..     160     208 ..     159     209 .. 0.93
+   2 !   36.9   0.7   3.2e-11   6.6e-09       1      53 [.     251     301 ..     251     302 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 39.2 bits;  conditional E-value: 6.1e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t   Aara+++a+ k +g
+  XP_011089852.1 160 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaLAAARAYDRAAIKFRG 208
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 36.9 bits;  conditional E-value: 3.2e-11
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV+ +k  grW+A+  +  g   kk+ +lg ++t  eAara+++a+ k +g
+  XP_011089852.1 251 SKYRGVTLHK-CGRWEARMGQfLG---KKYMYLGLFDTeVEAARAYDKAAIKCNG 301
+                     69********.6******755544...8**********************99776 PP
+
+>> XP_020548798.1  AP2-like ethylene-responsive transcription factor TOE3 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   40.4   2.7   2.6e-12   5.3e-10       2      53 ..     163     211 ..     162     212 .. 0.93
+   2 !   34.5   0.5   1.7e-10   3.6e-08       1      53 [.     254     304 ..     254     305 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 40.4 bits;  conditional E-value: 2.6e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_020548798.1 163 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAIKFRG 211
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 34.5 bits;  conditional E-value: 1.7e-10
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV+ +k  grW+A+  +  g   kk+ +lg +++  eAara+++a+ + +g
+  XP_020548798.1 254 SKYRGVTLHK-CGRWEARMGQfLG---KKYMYLGLFDSeVEAARAYDKAAIQCNG 304
+                     69********.6******755544...8**********************98665 PP
+
+>> XP_020548799.1  AP2-like ethylene-responsive transcription factor TOE3 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   40.4   2.7   2.6e-12   5.3e-10       2      53 ..     163     211 ..     162     212 .. 0.93
+   2 !   34.5   0.5   1.7e-10   3.6e-08       1      53 [.     254     304 ..     254     305 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 40.4 bits;  conditional E-value: 2.6e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_020548799.1 163 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAIKFRG 211
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 34.5 bits;  conditional E-value: 1.7e-10
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV+ +k  grW+A+  +  g   kk+ +lg +++  eAara+++a+ + +g
+  XP_020548799.1 254 SKYRGVTLHK-CGRWEARMGQfLG---KKYMYLGLFDSeVEAARAYDKAAIQCNG 304
+                     69********.6******755544...8**********************98665 PP
+
+>> XP_011073669.1  AP2-like ethylene-responsive transcription factor AIL1 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.3   3.9   7.3e-14   1.5e-11       2      53 ..     271     329 ..     270     330 .. 0.85
+   2 !   28.7   0.4   1.2e-08   2.4e-06       3      53 ..     374     424 ..     372     424 .. 0.82
+
+  Alignments for each domain:
+  == domain 1  score: 45.3 bits;  conditional E-value: 7.3e-14
+             AP2   2 kirGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++gr++A+ w +     ++ rk ++++lg y++ e+Aara+++a+lk++g
+  XP_011073669.1 271 QYRGVTRHRWTGRYEAHlWDNsckkeGQSRKGRQVYLGGYDMeEKAARAYDLAALKYWG 329
+                     7*****************66643353333555*************************98 PP
+
+  == domain 2  score: 28.7 bits;  conditional E-value: 1.2e-08
+             AP2   3 irGVr.ydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+ ++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011073669.1 374 YRGVTsRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDVAAIKFRG 424
+                     899952667789*****73..33335***********************9986 PP
+
+>> XP_011099412.1  AP2-like ethylene-responsive transcription factor ANT isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.4   3.1   3.4e-14     7e-12       2      53 ..     309     367 ..     308     368 .. 0.84
+   2 !   27.5   0.3   2.7e-08   5.5e-06       3      53 ..     412     462 ..     410     462 .. 0.82
+
+  Alignments for each domain:
+  == domain 1  score: 46.4 bits;  conditional E-value: 3.4e-14
+             AP2   2 kirGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++gr++A+ w +     ++ rk ++++lg y++ e+Aara+++a+lk++g
+  XP_011099412.1 309 QYRGVTRHRWTGRYEAHlWDNsckkeGQSRKGRQVYLGGYDMeEKAARAYDLAALKYWG 367
+                     7*****************66643353333555*************************98 PP
+
+  == domain 2  score: 27.5 bits;  conditional E-value: 2.7e-08
+             AP2   3 irGVr.ydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV+ ++   grW A+    ++ + k  +lg++ t eeAa+a++ a+ k +g
+  XP_011099412.1 412 YRGVTsRHHQHGRWQARIG--RVAGNKDLYLGTFSTqEEAAEAYDIAAIKFRG 462
+                     899952667789*****73..33335***********************9986 PP
+
+>> XP_011082628.1  AP2-like ethylene-responsive transcription factor At1g16060 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   33.2   4.6   4.4e-10     9e-08       3      54 .]      48     103 ..      46     103 .. 0.83
+   2 !   44.6   1.8   1.2e-13   2.5e-11       1      53 [.     145     196 ..     145     197 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 33.2 bits;  conditional E-value: 4.4e-10
+             AP2   3 irGVrydkkwgrWvAe......wsengkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     +rGV++++++gr++A+      w+e   ++ k  + g y+  e Aa+a+++a+lk++g+
+  XP_011082628.1  48 YRGVTRHRWTGRYEAHlwdkncWNE---SQNKKGRQGAYDEeEAAAHAYDLAALKYWGH 103
+                     9****************44444433...3348888899*******************96 PP
+
+  == domain 2  score: 44.6 bits;  conditional E-value: 1.2e-13
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV ++ + grW+A+   +++++ k+ +lg+y t eeAa a+++a+ +++g
+  XP_011082628.1 145 SKYRGVARHHHNGRWEARI--GRVFGNKYLYLGTYATqEEAATAYDMAAIEYRG 196
+                     69****************8..566777*************************98 PP
+
+>> XP_011085861.2  ethylene-responsive transcription factor WRI1-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   33.1   4.7   4.7e-10   9.8e-08       2      53 ..      60     118 ..      59     119 .. 0.90
+   2 !   37.1   1.0   2.7e-11   5.7e-09       1      53 [.     161     212 ..     161     213 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 33.1 bits;  conditional E-value: 4.7e-10
+             AP2   2 kirGVrydkkwgrWvAe......wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rG ++++++gr +A+      w+ ++k+k k+++lg y+  e Aara+++a+lk++g
+  XP_011085861.2  60 RFRGASRHRWTGRDEAHlwdkqsWNATQKKKGKQVYLGAYDNdEAAARAYDLAALKYWG 118
+                     78999999999999999*77777766888888*************************98 PP
+
+  == domain 2  score: 37.1 bits;  conditional E-value: 2.7e-11
+             AP2   1 pkirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +k+rGV ++   grW+A+     +     k+ +l +y t eeAara++ a  +++g
+  XP_011085861.2 161 SKYRGVARHHQNGRWEARIGRvlG----NKYLYLDTYSTqEEAARAYDIATTEYRG 212
+                     69****************743344....4*******************99888876 PP
+
+>> XP_011091225.1  ethylene-responsive transcription factor ERF098-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   62.5   1.5   3.1e-19   6.3e-17       2      54 .]      25      76 ..      24      76 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 62.5 bits;  conditional E-value: 3.1e-19
+             AP2  2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlklegs 54
+                    ++rGVr+++ wg+++Ae ++ +  r+ +r +lg+++t eeAara+++a++kl+g+
+  XP_011091225.1 25 RYRGVRQRP-WGKFAAEIRDpT--RQGARLWLGTFDTaEEAARAYDKAAFKLRGH 76
+                    7********.*******65532..345**************************96 PP
+
+>> XP_020551367.1  ethylene-responsive transcription factor 1B-like isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   61.1   1.3   8.9e-19   1.8e-16       2      53 ..      23      73 ..      22      74 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 61.1 bits;  conditional E-value: 8.9e-19
+             AP2  2 kirGVrydkkwgrWvAewse...ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +++GVr+++ wg+++Ae ++   n     kr++lg+++t eeAa+a+++a+++ +g
+  XP_020551367.1 23 RYIGVRRRP-WGKYAAEIRDstrN----GKRVWLGTFDTeEEAALAYDQAAFATRG 73
+                    89*******.*******7663324....5***********************9887 PP
+
+>> XP_011093108.1  pathogenesis-related genes transcriptional activator PTI6 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   60.7   1.6   1.1e-18   2.3e-16       2      53 ..     120     169 ..     119     170 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 60.7 bits;  conditional E-value: 1.1e-18
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k+rGVr+++ wg+W+Ae ++ +   +++r++lg+y+t eeAa a+++a+ +++g
+  XP_011093108.1 120 KFRGVRQRP-WGKWAAEIRDpT---RRTRVWLGTYDTaEEAATAYDRAAIQIRG 169
+                     89*******.*******87755...59*************************98 PP
+
+>> XP_011085906.1  ethylene-responsive transcription factor 1B-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   60.8   1.0   1.1e-18   2.3e-16       2      53 ..      35      85 ..      34      86 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 60.8 bits;  conditional E-value: 1.1e-18
+             AP2  2 kirGVrydkkwgrWvAewse...ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +++GVr ++ wg+++Ae ++   n     +r++lg+++t eeAa+a+++a+++++g
+  XP_011085906.1 35 HYIGVRKRP-WGKYAAEIRDstrN----GRRVWLGTFNTeEEAALAYDQAAFAMRG 85
+                    8********.*******7663324....5*************************98 PP
+
+>> XP_020551366.1  ethylene-responsive transcription factor 1B-like isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   60.9   1.3     1e-18   2.1e-16       2      53 ..      32      82 ..      31      83 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 60.9 bits;  conditional E-value: 1e-18
+             AP2  2 kirGVrydkkwgrWvAewse...ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +++GVr+++ wg+++Ae ++   n     kr++lg+++t eeAa+a+++a+++ +g
+  XP_020551366.1 32 RYIGVRRRP-WGKYAAEIRDstrN----GKRVWLGTFDTeEEAALAYDQAAFATRG 82
+                    89*******.*******7663324....5***********************9887 PP
+
+>> XP_011076240.1  dehydration-responsive element-binding protein 1D [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   60.7   0.3   1.2e-18   2.5e-16       1      53 [.      70     120 ..      70     121 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 60.7 bits;  conditional E-value: 1.2e-18
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     p++rGVr++  +g+Wv+e +e n+   k+r++lg++ t e+Aara++ a+++l+g
+  XP_011076240.1  70 PVYRGVRRRN-SGKWVCEVREpNK---KSRIWLGTFPTvEMAARAHDVAAMALRG 120
+                     79********.9******999665...9*************************98 PP
+
+>> XP_011077236.1  ethylene-responsive transcription factor 1B-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   59.7   1.3   2.4e-18     5e-16       3      53 ..      55     104 ..      53     105 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 59.7 bits;  conditional E-value: 2.4e-18
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGVr+++ wg+++Ae +++  r + r++lg+++t eeAa+a+++a+++++g
+  XP_011077236.1  55 YRGVRRRP-WGKYAAEIRDS-TRNSVRVWLGTFDTaEEAALAYDQAAFAMRG 104
+                     9*******.*******8883.3669*************************98 PP
+
+>> XP_011089857.1  ethylene-responsive transcription factor ERF034 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   59.0   1.2   4.1e-18   8.4e-16       2      53 ..     107     156 ..     106     157 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 59.0 bits;  conditional E-value: 4.1e-18
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr +  wgrWv+e +e   rkk+r++lg+y t e+Aara++ a+l++ g
+  XP_011089857.1 107 TYRGVRKRN-WGRWVCEIRE--PRKKSRIWLGTYPTaEMAARAHDVAALAIKG 156
+                     69*******.*******876..3579***********************9987 PP
+
+>> XP_011093328.1  ethylene-responsive transcription factor ERF039 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   59.2   1.8   3.3e-18   6.9e-16       3      53 ..      86     134 ..      84     135 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 59.2 bits;  conditional E-value: 3.3e-18
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGVr++  wg+Wv+e +e   rkk+r++lg+y t e+Aara++ a+l++ g
+  XP_011093328.1  86 YRGVRRRS-WGKWVCEIRE--PRKKSRIWLGTYPTaEMAARAHDVAALAIKG 134
+                     9*******.*******876..3579************************987 PP
+
+>> XP_011100355.1  ethylene-responsive transcription factor 4-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   59.2   2.4   3.4e-18     7e-16       2      53 ..      22      71 ..      21      72 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 59.2 bits;  conditional E-value: 3.4e-18
+             AP2  2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr ++ wgr++Ae ++ g  kk+r++lg+++t eeAara+++a+++ +g
+  XP_011100355.1 22 HYRGVRKRP-WGRYAAEIRDPG--KKSRVWLGTFDTaEEAARAYDAAAREFRG 71
+                    8********.*******99956..79***********************9998 PP
+
+>> XP_011101172.1  dehydration-responsive element-binding protein 1B [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   59.7   0.1   2.3e-18   4.8e-16       1      53 [.      54     104 ..      54     105 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 59.7 bits;  conditional E-value: 2.3e-18
+             AP2   1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     p++rGVr++  +g+Wv+e +e n+   k+r++lg++ t e+Aara++ a+ +l+g
+  XP_011101172.1  54 PVYRGVRRRD-SGKWVCEVREpNK---KSRIWLGTFPTpEMAARAHDVAAIALRG 104
+                     79********.9******999665...9*************************98 PP
+
+>> XP_011076436.1  ethylene-responsive transcription factor 5-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   59.6   2.2   2.5e-18   5.2e-16       2      54 .]     164     215 ..     163     215 .. 0.93
+   2 ?    0.3   1.2       8.4   1.7e+03       9      25 ..     243     260 ..     242     269 .. 0.70
+
+  Alignments for each domain:
+  == domain 1  score: 59.6 bits;  conditional E-value: 2.5e-18
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     ++rGVr+++ wg+++Ae ++ n  rk +r++lg+++t  eAara+++a++kl+gs
+  XP_011076436.1 164 HYRGVRQRP-WGKFAAEIRDpN--RKGTRVWLGTFDTaVEAARAYDRAAFKLRGS 215
+                     8********.*******98855..688*************************995 PP
+
+  == domain 2  score: 0.3 bits;  conditional E-value: 8.4
+             AP2   9 dkkwgrWvAewse.ngkr 25 
+                     +k++  W++e +e + ++
+  XP_011076436.1 243 RKRKTEWECEEREkKEVK 260
+                     678899****87733333 PP
+
+>> XP_011096383.1  LOW QUALITY PROTEIN: pathogenesis-related genes transcriptional activator PTI5-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   58.9   2.8   4.1e-18   8.5e-16       2      53 ..      59     109 ..      58     110 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 58.9 bits;  conditional E-value: 4.1e-18
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr+++ wg+++Ae ++++ r+ +r++lg++ t eeAa+a+++a+++++g
+  XP_011096383.1  59 NYRGVRRRP-WGKFAAEIRDSN-RQGARIWLGTFETaEEAALAYDKAAFRMRG 109
+                     79*******.*******99976.788*************************98 PP
+
+>> XP_011080300.1  ethylene-responsive transcription factor ERF096-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   58.7   3.8   4.7e-18   9.8e-16       2      53 ..      21      71 ..      20      72 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 58.7 bits;  conditional E-value: 4.7e-18
+             AP2  2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr+++ wg+++Ae ++ n+  + +r++lg++ t eeAara+++a+++++g
+  XP_011080300.1 21 RFRGVRRRP-WGKFAAEIRDsNN--HGARVWLGTFATaEEAARAYDRAAYTMRG 71
+                    79*******.*******999666..77*************************98 PP
+
+>> XP_011096448.1  ethylene-responsive transcription factor ERF091 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   58.1   2.6   7.6e-18   1.6e-15       2      53 ..     119     169 ..     118     170 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 58.1 bits;  conditional E-value: 7.6e-18
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr+++ wg+++Ae +++  rk +r++lg++ t eeAa+a+++a+l+++g
+  XP_011096448.1 119 HYRGVRRRP-WGKYAAEIRDS-TRKGARIWLGTFETaEEAAMAYDKAALRIRG 169
+                     8********.*******9885.4889*************************98 PP
+
+>> XP_011094665.1  ethylene-responsive transcription factor ERF087-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   59.2   0.5   3.5e-18   7.3e-16       2      53 ..      26      75 ..      25      76 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 59.2 bits;  conditional E-value: 3.5e-18
+             AP2  2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++ GVr+++ +grWvAe +++   ++ r +lg+y+t eeAara++ea+++l+g
+  XP_011094665.1 26 RFVGVRQRP-SGRWVAEIKDSS--QRVRLWLGTYDTpEEAARAYDEAARALRG 75
+                    689******.9******99854..69*************************98 PP
+
+>> XP_011086885.1  ethylene-responsive transcription factor ERF113 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   58.1   1.8   7.3e-18   1.5e-15       2      53 ..      35      84 ..      34      85 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 58.1 bits;  conditional E-value: 7.3e-18
+             AP2  2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr+++ wg+W+Ae ++   +k +r++lg+++t e+Aa+a++ea+l+  g
+  XP_011086885.1 35 HYRGVRQRP-WGKWAAEIRDP--KKAARVWLGTFDTaEDAALAYDEAALRFKG 84
+                    8********.*******8773..367**********************99876 PP
+
+>> XP_011080643.1  pathogenesis-related genes transcriptional activator PTI6 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   58.1   1.1   7.3e-18   1.5e-15       2      53 ..     105     154 ..     104     155 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 58.1 bits;  conditional E-value: 7.3e-18
+             AP2   2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k+rGVr+++ wgrW+Ae ++  +g    kr++lg+y+t eeAa  +++a+ kl g
+  XP_011080643.1 105 KFRGVRQRP-WGRWAAEIRDptRG----KRVWLGTYDTpEEAAAVYDRAAVKLKG 154
+                     89*******.*******8776455....**********************99987 PP
+
+>> XP_011093630.1  ethylene-responsive transcription factor TINY-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   58.0   0.6   8.3e-18   1.7e-15       1      53 [.      55     105 ..      55     106 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 58.0 bits;  conditional E-value: 8.3e-18
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     p++rGVr ++ wg+Wv+e +e   rkk+r++lg++ t e+Aara++ a+l++ g
+  XP_011093630.1  55 PVYRGVRMRA-WGKWVTEIRE--PRKKSRIWLGTFATpEMAARAHDVAALAIKG 105
+                     79********.*******876..3579************************988 PP
+
+>> XP_011086884.1  ethylene-responsive transcription factor ERF113 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.9   1.8   8.8e-18   1.8e-15       2      53 ..      61     110 ..      60     111 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 57.9 bits;  conditional E-value: 8.8e-18
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr+++ wg+W+Ae ++   +k +r++lg+++t e+Aa+a++ea+l+  g
+  XP_011086884.1  61 HYRGVRQRP-WGKWAAEIRDP--KKAARVWLGTFDTaEDAALAYDEAALRFKG 110
+                     8********.*******8773..367**********************99876 PP
+
+>> XP_011076437.2  LOW QUALITY PROTEIN: ethylene-responsive transcription factor 2-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.6   3.8   1.1e-17   2.2e-15       2      54 .]     108     159 ..     107     159 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 57.6 bits;  conditional E-value: 1.1e-17
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     ++rGVr+++ wg+++Ae   + +ng    +r++lg+y t eeAa+a+++a++k++gs
+  XP_011076437.2 108 HYRGVRRRP-WGKFAAEirdPAKNG----ARVWLGTYETaEEAALAYDRAAYKMRGS 159
+                     8********.*******55555588....**************************95 PP
+
+>> XP_011085905.1  ethylene-responsive transcription factor 1B-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.6   1.4   1.1e-17   2.3e-15       2      53 ..      25      75 ..      24      76 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 57.6 bits;  conditional E-value: 1.1e-17
+             AP2  2 kirGVrydkkwgrWvAewse...ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +++GVr ++ wg+++Ae ++   n     kr++lg+++t eeAa+a+++a+++ +g
+  XP_011085905.1 25 RYIGVRKRP-WGKYAAEIRDstrN----GKRVWLGTFNTeEEAALAYDQAAFATRG 75
+                    89*******.*******7663324....5***********************9887 PP
+
+>> XP_011091185.1  ethylene-responsive transcription factor TINY [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.2   0.2   1.5e-17     3e-15       1      53 [.      66     116 ..      66     117 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 57.2 bits;  conditional E-value: 1.5e-17
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     p++rGVr +  wg+Wv+e +e   rkk+r++lg++ t e+Aara++ a+l++ g
+  XP_011091185.1  66 PVYRGVRMRN-WGKWVSEIRE--PRKKSRIWLGTFPTpEMAARAHDVAALSIKG 116
+                     79********.*******876..3579***********************9987 PP
+
+>> XP_011094418.1  ethylene-responsive transcription factor 13-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.5   1.9   1.1e-17   2.3e-15       2      53 ..      83     133 ..      82     134 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 57.5 bits;  conditional E-value: 1.1e-17
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr+++ wg+++Ae   ++    +k +r +lg+y t eeAa+a+++a++kl+g
+  XP_011094418.1  83 RYRGVRRRP-WGKFAAEirdPV----KKGSRMWLGTYETpEEAALAYDRAAFKLRG 133
+                     8********.*******55544....455*************************98 PP
+
+>> XP_020553968.1  ethylene-responsive transcription factor 4-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.5   1.3   1.2e-17   2.5e-15       2      53 ..      19      68 ..      18      69 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 57.5 bits;  conditional E-value: 1.2e-17
+             AP2  2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr ++ wgr++Ae ++ g  kk+r++lg+++t eeAara++ a+++ +g
+  XP_020553968.1 19 HFRGVRKRP-WGRYAAEIRDPG--KKSRVWLGTFDTaEEAARAYDNAARQFRG 68
+                    69*******.*******99956..79***********************9998 PP
+
+>> XP_020550603.1  ethylene-responsive transcription factor 13-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.3   1.2   1.3e-17   2.8e-15       2      53 ..      49      99 ..      48     100 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 57.3 bits;  conditional E-value: 1.3e-17
+             AP2  2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr+++ wg+++Ae +++  +k +r++lg+y t e+Aa+a+++a++ l+g
+  XP_020550603.1 49 RYRGVRRRP-WGKFAAEIRDSA-KKATRIWLGTYETpEDAALAYDQAAFDLRG 99
+                    7********.*******99865.788***********************9998 PP
+
+>> XP_011094429.2  ethylene-responsive transcription factor 1-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.3   1.5   1.4e-17   2.8e-15       2      54 .]      84     135 ..      83     135 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 57.3 bits;  conditional E-value: 1.4e-17
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     ++rGVr+++ wg+++Ae   ++    +k +r +lg+y t eeAa+a+++a++kl+gs
+  XP_011094429.2  84 RYRGVRRRP-WGKFAAEirdPV----KKGSRMWLGTYETpEEAALAYDKAAFKLRGS 135
+                     7********.*******55544....455*************************995 PP
+
+>> XP_011092575.1  ethylene-responsive transcription factor ERF109-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.1   2.9   1.6e-17   3.3e-15       2      53 ..     124     173 ..     123     174 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 57.1 bits;  conditional E-value: 1.6e-17
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr+++ wg+W+Ae ++   r+ +r++lg++ t e+Aara+++a+ + +g
+  XP_011092575.1 124 NYRGVRQRP-WGKWAAEIRDP--RRAQRVWLGTFETaEDAARAYDRAAIEFRG 173
+                     79*******.*******8762..568***********************9998 PP
+
+>> XP_011085852.1  ethylene-responsive transcription factor 3-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.8   0.3     2e-17   4.1e-15       2      53 ..      38      87 ..      37      88 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 56.8 bits;  conditional E-value: 2e-17
+             AP2  2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++ GVr+++ +grWvAe +++   +k r++lg+++t eeAara++ea++ l+g
+  XP_011085852.1 38 RFVGVRQRP-SGRWVAEIKDT--IQKIRVWLGTFDTaEEAARAYDEAACLLRG 87
+                    789******.9******9886..478**********************99987 PP
+
+>> XP_011081645.1  ethylene-responsive transcription factor TINY-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.3   0.3   2.7e-17   5.5e-15       1      53 [.      44      94 ..      44      95 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 56.3 bits;  conditional E-value: 2.7e-17
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    p++rGVr +  wg+Wv+e ++   r+ +r++lg+y t e+Aara++ a+l++ g
+  XP_011081645.1 44 PVYRGVRMRS-WGKWVCEIRQ--PRMNSRIWLGTYSTaEMAARAHDSAALSIKG 94
+                    79********.*******854..4688***********************9988 PP
+
+>> XP_011076647.1  dehydration-responsive element-binding protein 2A-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.4   1.4   1.2e-17   2.5e-15       2      53 ..      90     139 ..      89     140 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 57.4 bits;  conditional E-value: 1.2e-17
+             AP2   2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr++  wg+WvAe +e  +g    +r +lg++gt  eAa+a++ea+++++g
+  XP_011076647.1  90 NYRGVRQRT-WGKWVAEIREphRG----SRLWLGTFGTaLEAALAYDEAAKAMYG 139
+                     7********.*******9886565....*************************87 PP
+
+>> XP_011072408.1  dehydration-responsive element-binding protein 3 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.1   0.4   3.2e-17   6.6e-15       1      53 [.      41      91 ..      41      92 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 56.1 bits;  conditional E-value: 3.2e-17
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    p++rGVr +  wg+Wv+e +    rkk+r++lg+y t e+Aara++ a+l++ g
+  XP_011072408.1 41 PVYRGVRMRS-WGKWVSEIR--HPRKKSRIWLGTYPTaEMAARAHDVAALSIKG 91
+                    79********.*******63..34789***********************9976 PP
+
+>> XP_011101098.1  ethylene-responsive transcription factor 5 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.4   2.7   1.3e-17   2.6e-15       2      53 ..     109     159 ..     108     160 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 57.4 bits;  conditional E-value: 1.3e-17
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr+++ wg+++Ae ++ +  rk +r++lg+++t  eAa+a+++a++kl+g
+  XP_011101098.1 109 HYRGVRQRP-WGKFAAEIRDpT--RKGTRVWLGTFDTaVEAAKAYDRAAFKLRG 159
+                     8********.*******77743..577*************************98 PP
+
+>> XP_011098777.1  ethylene-responsive transcription factor 10-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.6   0.3   2.3e-17   4.7e-15       2      53 ..      49      98 ..      48      99 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 56.6 bits;  conditional E-value: 2.3e-17
+             AP2  2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++ GVr+++ +grWvAe +++   +k r++lg+++t eeAara++ea++ l+g
+  XP_011098777.1 49 RFVGVRQRP-SGRWVAEIKDT--IQKIRVWLGTFDTaEEAARAYDEAACLLRG 98
+                    789******.9******9886..478**********************99987 PP
+
+>> XP_011090520.1  ethylene-responsive transcription factor ERF060 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.5   1.7   2.4e-17   4.9e-15       2      53 ..     123     172 ..     122     173 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 56.5 bits;  conditional E-value: 2.4e-17
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr++  wg+WvAe   +  ++   ++r +lg+++t eeAa+a+++a++kl+g
+  XP_011090520.1 123 LYRGVRQRH-WGKWVAEirlP--KN---RTRLWLGTFDTaEEAALAYDKAAYKLRG 172
+                     59*******.*******7666..34...7*************************98 PP
+
+>> XP_011090449.1  ethylene-responsive transcription factor ABR1-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.5   4.9   2.3e-17   4.7e-15       2      53 ..     178     227 ..     177     228 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 56.5 bits;  conditional E-value: 2.3e-17
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr+++ wg+W+Ae ++     k +r++lg+++t eeAara++ea+l+ +g
+  XP_011090449.1 178 RYRGVRQRP-WGKWAAEIRDpY---KAARVWLGTFDTaEEAARAYDEAALRFRG 227
+                     7********.*******65532...36***********************9998 PP
+
+>> XP_011073364.1  ethylene-responsive transcription factor ERF084 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.5   5.1   2.4e-17     5e-15       2      53 ..     135     184 ..     134     185 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 56.5 bits;  conditional E-value: 2.4e-17
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr ++ wgrW Ae +++   +++r +lg+++t eeAara+++a+++l+g
+  XP_011073364.1 135 SYRGVRKRP-WGRWSAEIRDR--IGRCRHWLGTFDTaEEAARAYDAAARRLRG 184
+                     69*******.*******9874..579*************************98 PP
+
+>> XP_011088263.1  ethylene-responsive transcription factor ERF109 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.3   3.2   2.8e-17   5.8e-15       2      53 ..     129     178 ..     128     179 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 56.3 bits;  conditional E-value: 2.8e-17
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr+++ wg+W+Ae ++   rk +r++lg++ t e+Aara+++a+ + +g
+  XP_011088263.1 129 NYRGVRQRP-WGKWAAEIRDP--RKAARVWLGTFETaEDAARAYDRAAIEFRG 178
+                     79*******.*******8762..568***********************9998 PP
+
+>> XP_011091224.1  ethylene-responsive transcription factor ERF096 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.7   5.7     2e-17   4.2e-15       2      54 .]      16      67 ..      15      67 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 56.7 bits;  conditional E-value: 2e-17
+             AP2  2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlklegs 54
+                    k+rGVr ++ wg+++Ae +++  r+ +r++lg+++t eeAara+++a+++++g+
+  XP_011091224.1 16 KYRGVRKRP-WGKYAAEIRDSA-RQGARVWLGTFNTaEEAARAYDKAAYAMRGH 67
+                    8********.*******99854.778**************************96 PP
+
+>> XP_011075213.1  dehydration-responsive element-binding protein 2F [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.5   2.1   2.4e-17     5e-15       2      53 ..      29      78 ..      28      79 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 56.5 bits;  conditional E-value: 2.4e-17
+             AP2  2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                     +rGVr++  wg+WvAe +e n+   ++r +lg + t eeAa+a++ea+++l+g
+  XP_011075213.1 29 EYRGVRQRT-WGKWVAEIREpNK---RTRLWLGSFATaEEAAMAYDEAARRLYG 78
+                    59*******.*******999665...9***********************9998 PP
+
+>> XP_011081035.1  dehydration-responsive element-binding protein 1D-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   57.0   0.1   1.6e-17   3.4e-15       1      53 [.      46      96 ..      46      97 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 57.0 bits;  conditional E-value: 1.6e-17
+             AP2  1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    p++rGVr++  +++Wv+e +e +   k+kr++lg y t e+Aara++ a+l+l+g
+  XP_011081035.1 46 PVYRGVRRRN-SNKWVCELREpS---KQKRIWLGSYPTpEMAARAHDVAALALRG 96
+                    79********.9******65533...68*************************98 PP
+
+>> XP_011084760.1  ethylene-responsive transcription factor RAP2-2-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.7   1.8   8.9e-17   1.8e-14       3      53 ..      59     107 ..      57     108 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 54.7 bits;  conditional E-value: 8.9e-17
+             AP2   3 irGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGVr++  wg+WvAe +e n   + +r++lg+++t  eAa+a++ a+++l+g
+  XP_011084760.1  59 YRGVRQRT-WGKWVAEIREpN---RGARVWLGTFNTsLEAAQAYDDAARRLYG 107
+                     9*******.*******99974...46************************998 PP
+
+>> XP_011101230.1  ethylene-responsive transcription factor ABR1-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   55.8   4.4   3.9e-17   8.1e-15       2      53 ..     212     261 ..     211     262 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 55.8 bits;  conditional E-value: 3.9e-17
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k+rGVr+++ wg+W+Ae ++   +k +r++lg+++t e Aara++ea+l+ +g
+  XP_011101230.1 212 KYRGVRQRP-WGKWAAEIRDP--HKAARVWLGTFDTaEAAARAYDEAALRFRG 261
+                     8********.*******8763..357***********************9998 PP
+
+>> XP_011101099.1  ethylene-responsive transcription factor ERF107 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.3   3.4   2.7e-17   5.7e-15       2      53 ..     130     180 ..     129     181 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 56.3 bits;  conditional E-value: 2.7e-17
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr+++ wg+++Ae ++ +  rk +r++lg+y+t  +Aara++ a++k++g
+  XP_011101099.1 130 HYRGVRRRP-WGKYAAEIRDpT--RKGSRVWLGTYDTdVDAARAYDCAAFKMRG 180
+                     8********.*******77743..577*************************98 PP
+
+>> XP_011080301.1  ethylene-responsive transcription factor ERF098-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.1   2.8   3.1e-17   6.4e-15       2      54 .]      16      67 ..      15      67 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 56.1 bits;  conditional E-value: 3.1e-17
+             AP2  2 kirGVrydkkwgrWvAewse...ngkrkkkrfslgkygt.eeAaraAiearlklegs 54
+                    k+rG+r+++ wg+++Ae ++   ng    +r +lg++ t eeAara+++a+++l+g+
+  XP_011080301.1 16 KYRGIRRRP-WGKFAAEIRDpnrNG----ARLWLGTFETaEEAARAYDRAAYALRGH 67
+                    8********.*******66642255....*************************996 PP
+
+>> XP_011078266.1  ethylene-responsive transcription factor TINY [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   55.6   0.7   4.6e-17   9.5e-15       2      53 ..      71     120 ..      70     121 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 55.6 bits;  conditional E-value: 4.6e-17
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr ++ wg+Wv+e +e   rkk+r++lg++ t e+Aara++ a+l++ g
+  XP_011078266.1  71 VYRGVRMRA-WGKWVSEIRE--PRKKSRIWLGTFATpEMAARAHDVAALAIKG 120
+                     79*******.*******876..3579************************988 PP
+
+>> XP_011098323.1  ethylene-responsive transcription factor RAP2-13-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   55.6   1.0   4.4e-17   9.2e-15       2      53 ..     178     227 ..     177     228 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 55.6 bits;  conditional E-value: 4.4e-17
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr++  wg+WvAe   +  ++   ++r +lg+++t eeAa+a+++a+++l+g
+  XP_011098323.1 178 LYRGVRQRH-WGKWVAEirlP--KN---RTRLWLGTFDTaEEAALAYDKAAYQLRG 227
+                     59*******.*******7666..34...7************************997 PP
+
+>> XP_011081304.1  ethylene-responsive transcription factor 5-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   55.3   5.3   5.6e-17   1.2e-14       2      54 .]     127     178 ..     126     178 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 55.3 bits;  conditional E-value: 5.6e-17
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     ++rGVr+++ wg+++Ae ++   r+ +r++lg+++t  eAa+a+++a++k++gs
+  XP_011081304.1 127 RYRGVRRRP-WGKYAAEIRDP-ARRGSRVWLGTFDTaVEAAKAYDRAAFKMRGS 178
+                     7********.*******8773.3677**************************95 PP
+
+>> XP_011091214.1  ethylene-responsive transcription factor 1B [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   55.5   0.9   4.9e-17     1e-14       2      53 ..      99     149 ..      98     150 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 55.5 bits;  conditional E-value: 4.9e-17
+             AP2   2 kirGVrydkkwgrWvAewse...ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr ++ wg+++Ae ++   n      r++lg+++t e Aa+a+++a+++++g
+  XP_011091214.1  99 SFRGVRKRP-WGKFAAEIRDstrN----GVRVWLGTFDTaEAAAMAYDQAAFAMRG 149
+                     58*******.*******7663324....5*************************98 PP
+
+>> XP_011074161.1  ethylene-responsive transcription factor RAP2-13 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   56.2   1.4     3e-17   6.3e-15       2      53 ..     158     207 ..     157     208 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 56.2 bits;  conditional E-value: 3e-17
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr++  wg+WvAe   +  ++   ++r +lg+++t eeAa+a+++a++kl+g
+  XP_011074161.1 158 LYRGVRQRH-WGKWVAEirlP--KN---RTRLWLGTFDTaEEAALAYDKAAYKLRG 207
+                     59*******.*******7666..34...7*************************98 PP
+
+>> XP_011082648.1  ethylene-responsive transcription factor 14 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   55.5   1.7   4.9e-17     1e-14       1      53 [.      25      75 ..      25      76 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 55.5 bits;  conditional E-value: 4.9e-17
+             AP2  1 pkirGVrydkkwgrWvAe....wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    p +rGVr ++ wgr++Ae    w      kk+r +lg+++t eeAa+a++ea+++l+g
+  XP_011082648.1 25 PQFRGVRKRP-WGRYAAEirdpW------KKTRKWLGTFDTaEEAALAYDEAARNLRG 75
+                    689*******.*******77766......489************************98 PP
+
+>> XP_011081306.2  ethylene-responsive transcription factor ERF039-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.8   2.4     8e-17   1.6e-14       2      53 ..      80     129 ..      79     130 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 54.8 bits;  conditional E-value: 8e-17
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr++  wg+Wv+e +e   rkk+r++lg++ t e+Aara+++a+ ++ g
+  XP_011081306.2  80 TFRGVRRRS-WGKWVSEIRE--PRKKSRIWLGTFATaEMAARAHDAAAIAIKG 129
+                     58*******.*******876..3579***********************9987 PP
+
+>> XP_011096343.1  ethylene-responsive transcription factor 12 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   55.2   1.6     6e-17   1.2e-14       2      53 ..       8      57 ..       7      58 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 55.2 bits;  conditional E-value: 6e-17
+             AP2  2 kirGVrydkkwgrWvAe....wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr ++ wgr++Ae    w      kk+r++lg+++t eeAa+a++ a+++l+g
+  XP_011096343.1  8 HYRGVRKRP-WGRYAAEirdpW------KKTRVWLGTFDTpEEAALAYDGAARSLRG 57
+                    7********.*******77766......58*************************98 PP
+
+>> XP_011081402.2  ethylene-responsive transcription factor 1A-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   55.3   2.7   5.6e-17   1.2e-14       2      54 .]     120     171 ..     119     171 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 55.3 bits;  conditional E-value: 5.6e-17
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     ++rGVr+++ wg+++Ae   + +ng    +r++lg+y t e+Aa+a+++a+++++gs
+  XP_011081402.2 120 HYRGVRQRP-WGKFAAEirdPAKNG----ARVWLGTYETaEDAALAYDRAAYRMRGS 171
+                     8********.*******55555588....*************************995 PP
+
+>> XP_011076435.1  ethylene-responsive transcription factor ERF106-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   55.0   3.9     7e-17   1.5e-14       2      54 .]     141     192 ..     140     192 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 55.0 bits;  conditional E-value: 7e-17
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     ++rGVr+++ wg+++Ae ++  +rk +r++lg+y+t  +Aara++ a++k++gs
+  XP_011076435.1 141 RYRGVRRRP-WGKYAAEIRD-PIRKGSRVWLGTYDTaVDAARAYDCAAFKMRGS 192
+                     7********.*******877.46889**************************95 PP
+
+>> XP_011084481.1  ethylene-responsive transcription factor CRF4-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.8   0.7   8.3e-17   1.7e-14       2      53 ..     122     171 ..     121     172 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 54.8 bits;  conditional E-value: 8.3e-17
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k+rGVr+++ wg+W+Ae ++ +   ++ r +lg+y+t eeAa+ ++ a+ kl+g
+  XP_011084481.1 122 KFRGVRQRP-WGKWAAEIRDpS---RRVRLWLGTYDTaEEAAMVYDNAAIKLRG 171
+                     79*******.*******87743...69*************************98 PP
+
+>> XP_011076033.1  ethylene-responsive transcription factor CRF4-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.6   0.7   9.2e-17   1.9e-14       2      53 ..     130     179 ..     129     180 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 54.6 bits;  conditional E-value: 9.2e-17
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k+rGVr+++ wg+W+Ae ++ +   ++ r +lg+y+t eeAa+ ++ a+ kl+g
+  XP_011076033.1 130 KFRGVRQRP-WGKWAAEIRDpS---RRVRLWLGTYDTaEEAAMVYDNAAIKLRG 179
+                     79*******.*******87743...69*************************98 PP
+
+>> XP_011080034.1  ethylene-responsive transcription factor 1B-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.6   2.1   9.5e-17     2e-14       2      53 ..      96     146 ..      95     147 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 54.6 bits;  conditional E-value: 9.5e-17
+             AP2   2 kirGVrydkkwgrWvAewse...ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr+++ wg+++Ae ++   n      r++lg++++ e Aa+a+++a+++++g
+  XP_011080034.1  96 SYRGVRRRP-WGKFAAEIRDstrN----GVRVWLGTFDSaEAAALAYDQAAFAMRG 146
+                     69*******.*******7663324....5*************************98 PP
+
+>> XP_011094793.1  pathogenesis-related genes transcriptional activator PTI6 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.6   2.0   9.4e-17   1.9e-14       2      53 ..     115     164 ..     114     165 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 54.6 bits;  conditional E-value: 9.4e-17
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k+rGVr++  wg+W+Ae ++     +++r++lg+y+t eeAa+ +++a+ +++g
+  XP_011094793.1 115 KFRGVRQRT-WGKWAAEIRDpV---RRTRVWLGTYDTaEEAAMVYDRAAIQIRG 164
+                     89*******.*******77742...47*************************98 PP
+
+>> XP_011097593.1  ethylene-responsive transcription factor RAP2-4 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.4   1.4   1.1e-16   2.3e-14       2      53 ..     172     221 ..     171     222 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 54.4 bits;  conditional E-value: 1.1e-16
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr++  wg+WvAe   +  ++   ++r +lg+++t e+Aa+a+++a++kl+g
+  XP_011097593.1 172 LYRGVRQRH-WGKWVAEirlP--KN---RTRLWLGTFDTaEDAALAYDKAAYKLRG 221
+                     59*******.*******7666..34...7*************************98 PP
+
+>> XP_011089231.1  ethylene-responsive transcription factor RAP2-11-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.3   0.1   1.2e-16   2.4e-14       2      53 ..      29      78 ..      28      79 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 54.3 bits;  conditional E-value: 1.2e-16
+             AP2  2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    k+ GVr+++ +g+WvAe ++    +k r +lg+++t eeAa+a++ea++ l+g
+  XP_011089231.1 29 KFVGVRQRP-SGKWVAEIKN--TTQKIRMWLGTFDTaEEAAQAYDEAACLLRG 78
+                    799******.9******854..3468**********************99988 PP
+
+>> XP_011075059.1  ethylene-responsive transcription factor RAP2-11-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.2   0.2   1.2e-16   2.5e-14       2      53 ..      32      81 ..      31      82 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 54.2 bits;  conditional E-value: 1.2e-16
+             AP2  2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    k+ GVr+++ +grWvAe +++   +k r +lg++ t eeAara++ea++ l+g
+  XP_011075059.1 32 KFVGVRQRP-SGRWVAEIKDTT--QKIRMWLGTFETaEEAARAYDEAACLLRG 81
+                    799******.9******98843..58**********************99988 PP
+
+>> XP_011098959.1  ethylene-responsive transcription factor ERF022 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.5   0.2     1e-16   2.1e-14       1      53 [.      12      62 ..      12      63 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 54.5 bits;  conditional E-value: 1e-16
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GVr +k  grWv+e +e g  kk+r++lg ++t e+Aa a+++a+l+l+g
+  XP_011098959.1 12 SKYIGVRKRK-YGRWVSEIREPG--KKTRIWLGSFDTpEMAAAAYDAAALQLRG 62
+                    69********.9******99966..79*************************98 PP
+
+>> XP_011073204.1  ethylene-responsive transcription factor ERF113 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.2   2.7   1.3e-16   2.6e-14       2      53 ..      64     113 ..      63     114 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 54.2 bits;  conditional E-value: 1.3e-16
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr+++ wg+W+Ae ++   +k +r++lg++++ e Aa+a++ea+l+  g
+  XP_011073204.1  64 HYRGVRQRP-WGKWAAEIRDP--KKAARVWLGTFDSaEAAALAYDEAALRFKG 113
+                     8********.*******8773..367**********************99877 PP
+
+>> XP_011095450.1  ethylene-responsive transcription factor 3-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   54.2   1.6   1.2e-16   2.5e-14       2      53 ..      29      78 ..      28      79 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 54.2 bits;  conditional E-value: 1.2e-16
+             AP2  2 kirGVrydkkwgrWvAe....wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr ++ wgr++Ae    w      kk+r++lg++++ eeAara++ a+++l+g
+  XP_011095450.1 29 RFRGVRKRP-WGRFAAEirdpW------KKTRVWLGTFDSaEEAARAYDSAARSLRG 78
+                    69*******.*******77766......58*************************98 PP
+
+>> XP_011084866.1  dehydration-responsive element-binding protein 2C-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   53.1   2.0   2.8e-16   5.7e-14       2      54 .]      83     133 ..      82     133 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 53.1 bits;  conditional E-value: 2.8e-16
+             AP2   2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     ++rGVr++  wg+Wv+e +e  +g    +r +lg++ t +eAa+a++ea+++++g+
+  XP_011084866.1  83 NYRGVRQRT-WGKWVSEIREphRG----SRLWLGTFKTaNEAALAYDEAARAMYGH 133
+                     7********.*******9886565....*************************996 PP
+
+>> XP_020550945.1  dehydration-responsive element-binding protein 2C-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   53.1   2.0   2.8e-16   5.7e-14       2      54 .]      83     133 ..      82     133 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 53.1 bits;  conditional E-value: 2.8e-16
+             AP2   2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     ++rGVr++  wg+Wv+e +e  +g    +r +lg++ t +eAa+a++ea+++++g+
+  XP_020550945.1  83 NYRGVRQRT-WGKWVSEIREphRG----SRLWLGTFKTaNEAALAYDEAARAMYGH 133
+                     7********.*******9886565....*************************996 PP
+
+>> XP_020552687.1  ethylene-responsive transcription factor RAP2-3 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   53.3   2.5   2.4e-16   4.9e-14       3      53 ..      74     122 ..      72     123 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 53.3 bits;  conditional E-value: 2.4e-16
+             AP2   3 irGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rG+r+++ wg+W+Ae ++ +   k  r++lg++ t e+Aara++ea+++++g
+  XP_020552687.1  74 YRGIRQRP-WGKWAAEIRDpR---KGVRVWLGTFSTaEQAARAYDEAAKRIRG 122
+                     9*******.*******87642...57************************997 PP
+
+>> XP_011073519.1  ethylene-responsive transcription factor 1B-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   53.2   1.1   2.6e-16   5.4e-14       2      53 ..      98     148 ..      97     149 .. 0.87
+
+  Alignments for each domain:
+  == domain 1  score: 53.2 bits;  conditional E-value: 2.6e-16
+             AP2   2 kirGVrydkkwgrWvAewse...ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr+++ wg+++Ae ++   n      r++lg+++t e Aa+a+++a+l+ +g
+  XP_011073519.1  98 AYRGVRRRP-WGKFAAEIRDstrN----GIRVWLGTFDTaEAAALAYDQAALSTRG 148
+                     59*******.*******7663324....5**********************98776 PP
+
+>> XP_011085351.2  ethylene-responsive transcription factor ERF054-like, partial [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   52.9   1.2   3.2e-16   6.6e-14       2      53 ..     160     209 ..     159     210 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 52.9 bits;  conditional E-value: 3.2e-16
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr++  wg+WvAe   +  ++   ++r +lg+++t eeAa+a+++ ++kl+g
+  XP_011085351.2 160 LYRGVRQRH-WGKWVAEirlP--RN---RTRLWLGTFDTaEEAALAYDREAFKLRG 209
+                     59*******.*******6555..45...8*************************98 PP
+
+>> XP_011097839.1  ethylene-responsive transcription factor 3-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   52.6   2.1     4e-16   8.4e-14       2      53 ..      30      79 ..      29      80 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 52.6 bits;  conditional E-value: 4e-16
+             AP2  2 kirGVrydkkwgrWvAe....wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr ++ wgr++Ae    w      kk+r++lg++++ eeAara++ a+++l+g
+  XP_011097839.1 30 RFRGVRKRP-WGRYAAEirdpW------KKTRVWLGTFDSaEEAARAYDTAARSLRG 79
+                    69*******.*******77766......58*************************98 PP
+
+>> XP_011094407.1  ethylene-responsive transcription factor ERF024-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   52.4   0.1   4.4e-16   9.1e-14       2      53 ..      37      87 ..      36      88 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 52.4 bits;  conditional E-value: 4.4e-16
+             AP2  2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                     +rGVr++k++g+Wv+e +e +   +  r++lg++ t e+Aa a++ a+++l g
+  XP_011094407.1 37 MYRGVRRRKSSGKWVSEIREpR---TPNRIWLGTFPTpEMAAVAYDVAAFALKG 87
+                    59***************76632...359**********************9987 PP
+
+>> XP_020553677.1  ethylene-responsive transcription factor ERF023-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   52.8   1.4   3.4e-16     7e-14       1      54 []      31      82 ..      31      82 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 52.8 bits;  conditional E-value: 3.4e-16
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlklegs 54
+                    p++rGVr ++ wg+Wv+e +e   +kk+r++lg +   e+Aara++ a+++l g+
+  XP_020553677.1 31 PVYRGVRKRR-WGKWVSEIREP--KKKTRIWLGSFPApEMAARAYDVAAYCLKGH 82
+                    79********.*******8773..479************************9986 PP
+
+>> XP_011080873.1  ethylene-responsive transcription factor CRF2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.6   0.3   7.8e-16   1.6e-13       2      53 ..     147     196 ..     146     197 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 51.6 bits;  conditional E-value: 7.8e-16
+             AP2   2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k+rGVr+++ wg+W+Ae ++  +    + r +lg+y+t eeAa+ ++ a+ +l+g
+  XP_011080873.1 147 KFRGVRQRP-WGKWAAEIRDplR----RVRLWLGTYDTaEEAAMVYDHAAIQLRG 196
+                     89*******.*******988644....7*************************98 PP
+
+>> XP_011070810.1  ethylene-responsive transcription factor ERF118-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.8   2.9     7e-16   1.5e-13       2      53 ..     111     160 ..     110     161 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 51.8 bits;  conditional E-value: 7e-16
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k+rGVr++k wg+W+Ae ++    k+kr++lg+y+t eeA ra+++ rl+ e+
+  XP_011070810.1 111 KYRGVRQRK-WGKWAAEIRDP--IKHKRVWLGTYNTaEEASRAYELKRLEFEA 160
+                     8********.*******8663..589*******************99998875 PP
+
+>> XP_011079396.1  ethylene-responsive transcription factor RAP2-12-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.5   3.4   8.7e-16   1.8e-13       2      53 ..     119     168 ..     118     169 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 51.5 bits;  conditional E-value: 8.7e-16
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rG+r+++ wg+W+Ae ++ +   k  r++lg+++t eeAa+a++ a++k++g
+  XP_011079396.1 119 QYRGIRQRP-WGKWAAEIRDpR---KGVRVWLGTFNTaEEAAKAYDTAARKIRG 168
+                     69*******.*******87642...57*************************98 PP
+
+>> XP_011079401.1  ethylene-responsive transcription factor RAP2-12-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.5   3.4   8.7e-16   1.8e-13       2      53 ..     119     168 ..     118     169 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 51.5 bits;  conditional E-value: 8.7e-16
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rG+r+++ wg+W+Ae ++ +   k  r++lg+++t eeAa+a++ a++k++g
+  XP_011079401.1 119 QYRGIRQRP-WGKWAAEIRDpR---KGVRVWLGTFNTaEEAAKAYDTAARKIRG 168
+                     69*******.*******87642...57*************************98 PP
+
+>> XP_011094406.1  ethylene-responsive transcription factor 1-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.7   2.0   7.5e-16   1.6e-13       2      54 .]     107     158 ..     106     158 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 51.7 bits;  conditional E-value: 7.5e-16
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlklegs 54 
+                     ++rGVr+++ wg ++Ae ++   +k +r++lg+y t eeAa a+++a++kl+gs
+  XP_011094406.1 107 RYRGVRRRP-WGTFAAEMRDPA-KKGSRIWLGTYETpEEAAVAYDRAAFKLRGS 158
+                     7********.*******65522.456*************************995 PP
+
+>> XP_011083628.1  dehydration-responsive element-binding protein 2D-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.7   1.2   7.6e-16   1.6e-13       3      53 ..      40      88 ..      38      89 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 51.7 bits;  conditional E-value: 7.6e-16
+             AP2  3 irGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++GVr++  wg+WvAe +e n   + +r++lg+++t  +Aa a++ a++kl+g
+  XP_011083628.1 40 YKGVRQRT-WGKWVAEIREpN---RGSRVWLGTFDTsYDAAVAYDTAARKLYG 88
+                    9*******.*******99974...46************************998 PP
+
+>> XP_011073588.1  ethylene-responsive transcription factor CRF2-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.5   0.2   8.6e-16   1.8e-13       2      53 ..     121     170 ..     120     171 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 51.5 bits;  conditional E-value: 8.6e-16
+             AP2   2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k+rGVr+++ wg+W+Ae ++  +    + r +lg+y+t eeAa+ ++ a+ +l+g
+  XP_011073588.1 121 KFRGVRQRP-WGKWAAEIRDplR----RVRLWLGTYDTaEEAAMVYDHAAIQLRG 170
+                     79*******.*******988644....7*************************98 PP
+
+>> XP_011076896.1  ethylene-responsive transcription factor ERF118 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.3   2.3   9.8e-16     2e-13       2      53 ..     111     160 ..     110     161 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 51.3 bits;  conditional E-value: 9.8e-16
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k+rGVr++k wg+W+Ae ++    ++kr++lg+y+t eeA ra+++ rl+ e+
+  XP_011076896.1 111 KYRGVRQRK-WGKWAAEIRDP--IQHKRVWLGTYNTaEEASRAYELKRLEFEA 160
+                     8********.*******8772..459*******************99998875 PP
+
+>> XP_011081716.1  ethylene-responsive transcription factor WIN1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   51.2   1.2   1.1e-15   2.2e-13       2      48 ..       6      50 ..       5      56 .. 0.86
+
+  Alignments for each domain:
+  == domain 1  score: 51.2 bits;  conditional E-value: 1.1e-15
+             AP2  2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiear 48
+                    k+rGVr++  wg+Wv+e +        k+r++lg+++t eeAara++ea+
+  XP_011081716.1  6 KYRGVRQRH-WGSWVSEIRHplL----KRRVWLGTFDTaEEAARAYDEAA 50
+                    8********.*******743321....5*********************8 PP
+
+>> XP_011073756.1  ethylene-responsive transcription factor ERF061-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   50.0   4.5   2.6e-15   5.3e-13       2      53 ..     105     154 ..     104     155 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 50.0 bits;  conditional E-value: 2.6e-15
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGVr++  wg+WvAe   +  ++   + r++lg+y t e Aa+a+++a++kl+g
+  XP_011073756.1 105 LYRGVRQRH-WGKWVAEirlP--QN---RIRVWLGTYETaEAAAYAYDRAAYKLRG 154
+                     59*******.*******6555..55...8*************************98 PP
+
+>> XP_011079624.1  ethylene-responsive transcription factor ERF071 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   49.6   4.0   3.4e-15   6.9e-13       3      53 ..      71     119 ..      69     120 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 49.6 bits;  conditional E-value: 3.4e-15
+             AP2   3 irGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rG+r+++ wg+W+Ae ++ +   k  r++lg+y+t eeAara+++ ++k++g
+  XP_011079624.1  71 YRGIRQRP-WGKWAAEIRDpR---KGVRVWLGTYNTaEEAARAYDREARKIRG 119
+                     9*******.*******87642...57********************9999997 PP
+
+>> XP_011069555.1  ethylene-responsive transcription factor ERF014 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   47.6   0.3   1.4e-14   2.9e-12       2      53 ..      34      83 ..      33      84 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 47.6 bits;  conditional E-value: 1.4e-14
+             AP2  2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    k++GVr +  wg+Wv+e +  n+   k+r++lg y t e Aara+++a l+l g
+  XP_011069555.1 34 KYKGVRMRS-WGSWVSEIRApNQ---KTRIWLGSYSTpEAAARAYDAALLCLKG 83
+                    8********.*******877676...9***********************9988 PP
+
+>> XP_020552608.1  dehydration-responsive element-binding protein 1D-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   49.3   0.1   4.2e-15   8.6e-13       1      53 [.      21      71 ..      21      72 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 49.3 bits;  conditional E-value: 4.2e-15
+             AP2  1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    p++rGVr++  +g+Wv+e +e n+   k+ ++lg++   e+Aa a++ a+l+l+g
+  XP_020552608.1 21 PVYRGVRRRS-RGKWVCEVREpNK---KSKIWLGTFSNpEMAAVAHDVAALALRG 71
+                    79********.9******999665...9************************997 PP
+
+>> XP_011090930.1  ethylene-responsive transcription factor ERF086 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   48.4   0.3   8.1e-15   1.7e-12       4      53 ..      54     101 ..      51     102 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 48.4 bits;  conditional E-value: 8.1e-15
+             AP2   4 rGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      GVr+++ wgr++Ae ++ +   +k r +lg+++t  eAa+a+++a+l++ g
+  XP_011090930.1  54 LGVRRRP-WGRYAAEIRDpT---TKERHWLGTFDTaQEAALAYDRAALSIKG 101
+                     5******.*******77754...38***********************9988 PP
+
+>> XP_011076671.1  ethylene-responsive transcription factor ABI4 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   48.5   4.7   7.4e-15   1.5e-12       2      53 ..      68     117 ..      67     118 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 48.5 bits;  conditional E-value: 7.4e-15
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++rGVr++  wg+WvAe +e   rk++r +lg++ t e+Aara+++a+  l+g
+  XP_011076671.1  68 RYRGVRQRS-WGKWVAEIRE--PRKRTRRWLGTFSTaEDAARAYDRAAIILYG 117
+                     79*******.*******876..3579*********************987665 PP
+
+>> XP_020550490.1  LOW QUALITY PROTEIN: AP2-like ethylene-responsive transcription factor PLT2, partial [Sesamum indicum
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   43.5   4.7   2.8e-13   5.8e-11       3      53 ..     162     219 ..     160     220 .. 0.85
+   2 !   11.1   5.4    0.0035      0.72       3      53 ..     264     316 ..     262     317 .. 0.83
+
+  Alignments for each domain:
+  == domain 1  score: 43.5 bits;  conditional E-value: 2.8e-13
+             AP2   3 irGVrydkkwgrWvAe.wse.....ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+ w +     ++ rk ++++lg y+  e+Aara+++a+lk++g
+  XP_020550490.1 162 YRGVTRHRWTGRYEAHlWDNscrreGQSRKGRQVYLGGYDKeEKAARAYDLAALKYWG 219
+                     9****************66644453444555*************************98 PP
+
+  == domain 2  score: 11.1 bits;  conditional E-value: 0.0035
+             AP2   3 irGVrydkkwgrWvAewsengkrkkkrfslgky.....gt.eeAaraAiearlkleg 53 
+                     +rGV+++   grW A++     + + ++++ +      gt eeAa+a++ a+ k +g
+  XP_020550490.1 264 YRGVTRHHQHGRWQARN----LQIYIYIYIYTLlpldpGTeEEAAEAYDIAAIKFRG 316
+                     9***************6....23456666666688888****************998 PP
+
+>> XP_020552605.1  ethylene-responsive transcription factor RAP2-7 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   39.2   2.3   5.8e-12   1.2e-09       2      53 ..     160     208 ..     159     209 .. 0.93
+   2 !   12.0   0.4    0.0018      0.38       1      36 [.     251     299 ..     251     302 .. 0.63
+
+  Alignments for each domain:
+  == domain 1  score: 39.2 bits;  conditional E-value: 5.8e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t   Aara+++a+ k +g
+  XP_020552605.1 160 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaLAAARAYDRAAIKFRG 208
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 12.0 bits;  conditional E-value: 0.0018
+             AP2   1 pkirGVrydkkwgrWvAe.........wse.....ngkrkkkrfslgkyg 36 
+                     +k+rGV+ +k  grW+A+         + +     ng+   + f + +y+
+  XP_020552605.1 251 SKYRGVTLHK-CGRWEARmgqflgkkaYDKaaikcNGRDAVTNFEPSTYD 299
+                     69********.6******77766666533333333553333666666666 PP
+
+>> XP_011071299.1  ethylene-responsive transcription factor ESR2-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   47.5   3.0   1.5e-14   3.1e-12       2      53 ..      50      99 ..      49     100 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 47.5 bits;  conditional E-value: 1.5e-14
+             AP2  2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr+++ wgr++Ae ++ +   +k r +lg+++t eeAa a++ a+++++g
+  XP_011071299.1 50 RYRGVRRRP-WGRYAAEIRDpQ---TKERRWLGTFDTaEEAACAYDCAARAMRG 99
+                    79*******.*******87754...58*************************97 PP
+
+>> XP_011091699.1  ethylene-responsive transcription factor ERF062 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   47.4   1.2   1.6e-14   3.4e-12       3      53 ..     246     294 ..     244     295 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 47.4 bits;  conditional E-value: 1.6e-14
+             AP2   3 irGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGVr++  wg+WvAe   +  ++   ++r++lg+++t eeAa a++ a++ l+g
+  XP_011091699.1 246 FRGVRQRH-WGKWVAEirlP--RN---RTRVWLGTFDTaEEAAFAYDTAAYILRG 294
+                     8*******.*******6555..45...8*********************987665 PP
+
+>> XP_011086646.1  ethylene-responsive transcription factor ESR2-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   47.4   2.9   1.7e-14   3.5e-12       2      53 ..      49      98 ..      48      99 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 47.4 bits;  conditional E-value: 1.7e-14
+             AP2  2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr+++ wgr++Ae ++ +    k r +lg+++t eeAa a++ a+++++g
+  XP_011086646.1 49 RYRGVRRRP-WGRYAAEIRDpQS---KERRWLGTFDTaEEAACAYDCAARAMRG 98
+                    79*******.*******988665...89************************97 PP
+
+>> XP_011073438.1  ethylene-responsive transcription factor WIN1-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   47.7   1.1   1.4e-14   2.8e-12       2      48 ..       6      50 ..       5      56 .. 0.86
+
+  Alignments for each domain:
+  == domain 1  score: 47.7 bits;  conditional E-value: 1.4e-14
+             AP2  2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiear 48
+                    k+rGVr++  wg+Wv+e +        k+r++lg++ t eeAara++ea+
+  XP_011073438.1  6 KFRGVRQRH-WGSWVSEIRHplL----KRRVWLGTFETaEEAARAYDEAA 50
+                    89*******.*******743321....5*********************8 PP
+
+>> XP_011077024.1  AP2-like ethylene-responsive transcription factor TOE3 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   40.4   2.7   2.5e-12   5.1e-10       2      53 ..     163     211 ..     162     212 .. 0.93
+   2 !   10.4   0.8    0.0058       1.2       1      21 [.     254     273 ..     254     290 .. 0.79
+
+  Alignments for each domain:
+  == domain 1  score: 40.4 bits;  conditional E-value: 2.5e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_011077024.1 163 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAIKFRG 211
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 10.4 bits;  conditional E-value: 0.0058
+             AP2   1 pkirGVrydkkwgrWvAewse 21 
+                     +k+rGV+ +k  grW+A+  +
+  XP_011077024.1 254 SKYRGVTLHK-CGRWEARMGQ 273
+                     69********.6*****9544 PP
+
+>> XP_011096751.1  AP2-like ethylene-responsive transcription factor At2g41710 isoform X3 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   47.4   3.1   1.7e-14   3.5e-12       3      53 ..      70     127 ..      68     128 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 47.4 bits;  conditional E-value: 1.7e-14
+             AP2   3 irGVrydkkwgrWvAe......wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+      w++n+ +k k+++lg y+  e Aara+++a+lk++g
+  XP_011096751.1  70 YRGVTRHRWTGRYEAHlwdkstWNQNQNKKGKQVYLGAYDDeEAAARAYDLAALKYWG 127
+                     9****************99888888888999*************************98 PP
+
+>> XP_011082170.1  ethylene-responsive transcription factor ERF003-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.6   0.3   2.9e-14     6e-12       2      53 ..       7      56 ..       6      57 .. 0.87
+
+  Alignments for each domain:
+  == domain 1  score: 46.6 bits;  conditional E-value: 2.9e-14
+             AP2  2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr++  wg+Wv+e +        k+r++lg++ t e+Aa+a++ea++ ++g
+  XP_011082170.1  7 RYRGVRQRH-WGSWVSEIRHplL----KTRIWLGTFETaEDAAKAYDEAARIMCG 56
+                    79*******.*******743321....4**********************98876 PP
+
+>> XP_011073356.1  ethylene-responsive transcription factor ERF003-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.7   0.3   2.7e-14   5.5e-12       2      53 ..       7      56 ..       6      57 .. 0.87
+
+  Alignments for each domain:
+  == domain 1  score: 46.7 bits;  conditional E-value: 2.7e-14
+             AP2  2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    ++rGVr++  wg+Wv+e +        k+r++lg++ t e+Aa+a++ea++ ++g
+  XP_011073356.1  7 RYRGVRQRH-WGSWVSEIRHplL----KTRIWLGTFETaEDAAKAYDEAARIMCG 56
+                    79*******.*******743321....4**********************98876 PP
+
+>> XP_011096749.1  AP2-like ethylene-responsive transcription factor At2g41710 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   47.3   3.1   1.8e-14   3.7e-12       3      53 ..      70     127 ..      68     128 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 47.3 bits;  conditional E-value: 1.8e-14
+             AP2   3 irGVrydkkwgrWvAe......wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+      w++n+ +k k+++lg y+  e Aara+++a+lk++g
+  XP_011096749.1  70 YRGVTRHRWTGRYEAHlwdkstWNQNQNKKGKQVYLGAYDDeEAAARAYDLAALKYWG 127
+                     9****************99888888888999*************************98 PP
+
+>> XP_011096748.1  AP2-like ethylene-responsive transcription factor At2g41710 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   47.3   3.1   1.8e-14   3.7e-12       3      53 ..      70     127 ..      68     128 .. 0.93
+
+  Alignments for each domain:
+  == domain 1  score: 47.3 bits;  conditional E-value: 1.8e-14
+             AP2   3 irGVrydkkwgrWvAe......wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     +rGV++++++gr++A+      w++n+ +k k+++lg y+  e Aara+++a+lk++g
+  XP_011096748.1  70 YRGVTRHRWTGRYEAHlwdkstWNQNQNKKGKQVYLGAYDDeEAAARAYDLAALKYWG 127
+                     9****************99888888888999*************************98 PP
+
+>> XP_011076239.2  LOW QUALITY PROTEIN: ethylene-responsive transcription factor ERF025 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.8   0.0   2.5e-14   5.3e-12       1      53 [.      33      82 ..      33      83 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 46.8 bits;  conditional E-value: 2.5e-14
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    p++rG+r +   g+Wv+e +e   rk++r++lg+y t e+Aa a++ a+l+l g
+  XP_011076239.2 33 PVYRGIRCRS--GKWVSEIRE--PRKTTRVWLGTYPTpEMAAAAYDVAALALKG 82
+                    79*****999..******876..3579************************987 PP
+
+>> XP_011081566.1  ethylene-responsive transcription factor WIN1-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   47.1   0.3     2e-14   4.2e-12       2      51 ..       7      54 ..       6      57 .. 0.86
+
+  Alignments for each domain:
+  == domain 1  score: 47.1 bits;  conditional E-value: 2e-14
+             AP2  2 kirGVrydkkwgrWvAewse..ngkrkkkrfslgkygt.eeAaraAiearlkl 51
+                    k+rGVr++  wg+Wv+e +        kkr++lg++ t e Aara++ea+  +
+  XP_011081566.1  7 KFRGVRQRQ-WGSWVSEIRHplL----KKRIWLGTFETaEAAARAYDEAAILM 54
+                    79*******.*******743321....5*********************9866 PP
+
+>> XP_011081953.2  ethylene-responsive transcription factor ERF018-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.9   0.5   4.9e-14     1e-11       2      53 ..      51     100 ..      50     101 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 45.9 bits;  conditional E-value: 4.9e-14
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     k++GVr +k wg++v+e   +  n    + r++lg y+t e+Aara ++a ++l+g
+  XP_011081953.2  51 KYKGVRKRK-WGKYVSEirlP--NS---RERIWLGSYDTaEKAARAFDAALFCLRG 100
+                     8********.*******6555..65...8*************************98 PP
+
+>> XP_020548105.1  ethylene-responsive transcription factor RAP2-12-like isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.9   3.3   4.8e-14   9.8e-12       2      53 ..     114     163 ..     113     164 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 45.9 bits;  conditional E-value: 4.8e-14
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rG+r+++ wg+W+Ae ++ +   k  r++lg+++t eeAara++  +++++g
+  XP_020548105.1 114 QYRGIRQRP-WGKWAAEIRDpR---KGVRVWLGTFNTaEEAARAYDTEARRIRG 163
+                     69*******.*******87642...57*******************88877776 PP
+
+>> XP_011072679.1  ethylene-responsive transcription factor RAP2-12-like isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.9   3.3   4.8e-14     1e-11       2      53 ..     119     168 ..     118     169 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 45.9 bits;  conditional E-value: 4.8e-14
+             AP2   2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rG+r+++ wg+W+Ae ++ +   k  r++lg+++t eeAara++  +++++g
+  XP_011072679.1 119 QYRGIRQRP-WGKWAAEIRDpR---KGVRVWLGTFNTaEEAARAYDTEARRIRG 168
+                     69*******.*******87642...57*******************88877776 PP
+
+>> XP_011078131.1  ethylene-responsive transcription factor ERF017-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.3   2.1   3.7e-14   7.7e-12       1      53 [.      27      77 ..      27      78 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 46.3 bits;  conditional E-value: 3.7e-14
+             AP2  1 pkirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GVr +k wg++v+e   +  n    ++r++lg y+t e+Aara ++a ++l+g
+  XP_011078131.1 27 CKYKGVRKRK-WGKYVSEirlP--NS---RARIWLGSYDTaEKAARAFDAALFCLRG 77
+                    69********.*******6555..65...8*************************98 PP
+
+>> XP_011089376.1  ethylene-responsive transcription factor RAP2-7-like isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   39.3   2.3   5.7e-12   1.2e-09       2      53 ..     149     197 ..     148     198 .. 0.93
+   2 !   10.7   0.7    0.0049         1       1      21 [.     240     259 ..     240     288 .. 0.75
+
+  Alignments for each domain:
+  == domain 1  score: 39.3 bits;  conditional E-value: 5.7e-12
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t   Aara+++a+ k +g
+  XP_011089376.1 149 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaLAAARAYDRAAIKFRG 197
+                     7****************992.....36***********************9987 PP
+
+  == domain 2  score: 10.7 bits;  conditional E-value: 0.0049
+             AP2   1 pkirGVrydkkwgrWvAewse 21 
+                     +k+rGV+ +k  grW+A+  +
+  XP_011089376.1 240 SKYRGVTLHK-CGRWEARMGQ 259
+                     69********.6*****9544 PP
+
+>> XP_011093871.1  ethylene-responsive transcription factor ERF017-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.0   1.4   4.4e-14   9.1e-12       1      53 [.      22      72 ..      22      73 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 46.0 bits;  conditional E-value: 4.4e-14
+             AP2  1 pkirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GVr +k wg++v+e   +  n+   + r++lg y+t e+Aara ++a ++l+g
+  XP_011093871.1 22 CKYKGVRKRK-WGKYVSEirlP--NC---RERIWLGSYDTaEKAARAFDAALFCLRG 72
+                    69********.*******5554..65...9*************************98 PP
+
+>> XP_011074400.1  ethylene-responsive transcription factor ERF008-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.7   0.8   5.6e-14   1.1e-11       3      53 ..      32      80 ..      30      81 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 45.7 bits;  conditional E-value: 5.6e-14
+             AP2  3 irGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +rG+r +k wg+WvAe +e n+   ++r++lg y +   Aara++ a ++l+g
+  XP_011074400.1 32 YRGIRMRK-WGKWVAEIREpNK---RSRIWLGSYSSpVAAARAYDTALFYLRG 80
+                    9*******.*******999665...9*************************98 PP
+
+>> XP_020551266.1  dehydration-responsive element-binding protein 1D-like, partial [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   46.2   0.1   3.9e-14   8.2e-12       1      53 [.      48      98 ..      48      99 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 46.2 bits;  conditional E-value: 3.9e-14
+             AP2  1 pkirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    p++rGVr++  + +Wv+e +e +   k+kr++lg   t e+Aara++ a+l+l+g
+  XP_020551266.1 48 PVYRGVRRRN-SDKWVCELREpS---KQKRIWLGGVPTaEMAARAHDVAALALRG 98
+                    79********.9******65533...68*************************98 PP
+
+>> XP_011069739.1  ethylene-responsive transcription factor ERF011-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.2   1.1   7.9e-14   1.6e-11       3      53 ..      30      78 ..      28      79 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 45.2 bits;  conditional E-value: 7.9e-14
+             AP2  3 irGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +rG+r +k wg+WvAe +e n+   ++r++lg y +   Aara++ a ++l+g
+  XP_011069739.1 30 YRGIRMRK-WGKWVAEIREpNK---RSRIWLGSYSSpVAAARAYDTAVFYLRG 78
+                    9*******.*******999665...9*************************98 PP
+
+>> XP_011073782.1  ethylene-responsive transcription factor ERF062-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.0   0.8   9.4e-14     2e-11       3      53 ..     189     237 ..     187     238 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 45.0 bits;  conditional E-value: 9.4e-14
+             AP2   3 irGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      rGVr++  wg+WvAe   +  ++   ++r++lg+++t e+Aa a++ a++ l+g
+  XP_011073782.1 189 SRGVRQRH-WGKWVAEirlP--RN---RTRVWLGTFDTaEDAAFAYDTAAYILRG 237
+                     69******.*******6555..45...8*********************987665 PP
+
+>> XP_011074860.1  ethylene-responsive transcription factor ERF014 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   45.0   0.5   9.3e-14   1.9e-11       2      53 ..      23      72 ..      22      73 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 45.0 bits;  conditional E-value: 9.3e-14
+             AP2  2 kirGVrydkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    k++GVr +  wg+Wv+e +  n+   k+r++lg y t e Aara+++a  +l g
+  XP_011074860.1 23 KYKGVRMRS-WGSWVSEIRApNQ---KTRIWLGSYSTpEAAARAYDAALVCLKG 72
+                    8********.*******877676...9********************9888776 PP
+
+>> XP_011072131.1  ethylene-responsive transcription factor ERF027 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   42.0   0.0   8.1e-13   1.7e-10       2      53 ..      73     121 ..      72     122 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 42.0 bits;  conditional E-value: 8.1e-13
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rG+r +   g+Wv+e +e   rk++r++lg+y + e+Aa a++ a+l+l g
+  XP_011072131.1  73 IYRGIRSRS--GKWVSEIRE--PRKTTRIWLGTYPSpEMAAAAYDVAALALKG 121
+                     588888888..******876..3579************************988 PP
+
+>> XP_011102173.1  ethylene-responsive transcription factor RAP2-7 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   37.6   3.3   1.8e-11   3.8e-09       2      53 ..     158     206 ..     157     207 .. 0.91
+   2 ?    6.5   0.1     0.097        20      22      41 ..     246     265 ..     238     266 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 37.6 bits;  conditional E-value: 1.8e-11
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_011102173.1 158 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAVKFRG 206
+                     7****************992.....36*********************988876 PP
+
+  == domain 2  score: 6.5 bits;  conditional E-value: 0.097
+             AP2  22 ngkrkkkrfslgkygteeAa 41 
+                     +g +k++ +sl kyg +eA+
+  XP_011102173.1 246 RGSSKYRGVSLHKYGLREAH 265
+                     677899**********9997 PP
+
+>> XP_011102159.1  ethylene-responsive transcription factor RAP2-7 isoform X2 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   37.6   3.3   1.8e-11   3.8e-09       2      53 ..     158     206 ..     157     207 .. 0.91
+   2 ?    6.5   0.1     0.097        20      22      41 ..     246     265 ..     238     266 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 37.6 bits;  conditional E-value: 1.8e-11
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_011102159.1 158 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAVKFRG 206
+                     7****************992.....36*********************988876 PP
+
+  == domain 2  score: 6.5 bits;  conditional E-value: 0.097
+             AP2  22 ngkrkkkrfslgkygteeAa 41 
+                     +g +k++ +sl kyg +eA+
+  XP_011102159.1 246 RGSSKYRGVSLHKYGLREAH 265
+                     677899**********9997 PP
+
+>> XP_011102172.1  ethylene-responsive transcription factor RAP2-7 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   37.5   3.3     2e-11   4.2e-09       2      53 ..     158     206 ..     157     207 .. 0.91
+   2 ?    6.4   0.1      0.11        22      22      41 ..     246     265 ..     238     266 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 37.5 bits;  conditional E-value: 2e-11
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_011102172.1 158 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAVKFRG 206
+                     7****************992.....36*********************988876 PP
+
+  == domain 2  score: 6.4 bits;  conditional E-value: 0.11
+             AP2  22 ngkrkkkrfslgkygteeAa 41 
+                     +g +k++ +sl kyg +eA+
+  XP_011102172.1 246 RGSSKYRGVSLHKYGLREAH 265
+                     677899**********9997 PP
+
+>> XP_011102158.1  ethylene-responsive transcription factor RAP2-7 isoform X1 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   37.5   3.3     2e-11   4.2e-09       2      53 ..     158     206 ..     157     207 .. 0.91
+   2 ?    6.4   0.1      0.11        22      22      41 ..     246     265 ..     238     266 .. 0.84
+
+  Alignments for each domain:
+  == domain 1  score: 37.5 bits;  conditional E-value: 2e-11
+             AP2   2 kirGVrydkkwgrWvAe.wsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rGV++++++grW+++ w      + k+++lg ++t + Aara+++a+ k +g
+  XP_011102158.1 158 QYRGVTFYRRTGRWESHiWD-----CGKQVYLGGFDTaHAAARAYDRAAVKFRG 206
+                     7****************992.....36*********************988876 PP
+
+  == domain 2  score: 6.4 bits;  conditional E-value: 0.11
+             AP2  22 ngkrkkkrfslgkygteeAa 41 
+                     +g +k++ +sl kyg +eA+
+  XP_011102158.1 246 RGSSKYRGVSLHKYGLREAH 265
+                     677899**********9997 PP
+
+>> XP_011081034.1  ethylene-responsive transcription factor ERF026 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   41.0   0.0   1.7e-12   3.5e-10       2      53 ..      87     135 ..      86     136 .. 0.89
+
+  Alignments for each domain:
+  == domain 1  score: 41.0 bits;  conditional E-value: 1.7e-12
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                      +rG+r +   g+Wv+e +e   +k++r++lg+y + e+Aa a++ a+l+l g
+  XP_011081034.1  87 LYRGIRSRS--GKWVSEIREP--KKTTRIWLGTYPSpEMAAAAYDVAALALKG 135
+                     689999888..******8773..479***********************9987 PP
+
+>> XP_011077234.1  AP2/ERF and B3 domain-containing transcription factor RAV1-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   38.4   0.8   1.1e-11   2.3e-09       1      53 [.      56     104 ..      56     105 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 38.4 bits;  conditional E-value: 1.1e-11
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++++GV   +  grW A+ +e    k++r++lg+++  eeAara++ a+++ +g
+  XP_011077234.1  56 SRFKGVVPQP-NGRWGAQIYE----KHQRVWLGTFNEeEEAARAYDTAAQRFRG 104
+                     5799******.7******877....58***********************9998 PP
+
+>> XP_011070834.1  AP2/ERF and B3 domain-containing transcription factor RAV1-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   38.3   0.8   1.2e-11   2.5e-09       1      53 [.      60     108 ..      60     109 .. 0.92
+
+  Alignments for each domain:
+  == domain 1  score: 38.3 bits;  conditional E-value: 1.2e-11
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53 
+                     ++++GV   +  grW A+ +e    k++r++lg+++  eeAara++ a+++ +g
+  XP_011070834.1  60 SRFKGVVPQP-NGRWGAQIYE----KHQRVWLGTFNEeEEAARAYDTAAQRFRG 108
+                     5799******.7******877....58***********************9998 PP
+
+>> XP_020554228.1  ethylene-responsive transcription factor ERF008-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   38.0   1.3   1.5e-11     3e-09       9      53 ..       2      44 ..       1      45 [. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 38.0 bits;  conditional E-value: 1.5e-11
+             AP2  9 dkkwgrWvAewse.ngkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    + kwg+WvAe +e n+   ++r++lg y t   Aara++ a ++l+g
+  XP_020554228.1  2 R-KWGKWVAEIREpNK---RSRIWLGSYSTaVAAARAYDTAVYYLRG 44
+                    4.5*******999665...9***********************9998 PP
+
+>> XP_011070807.1  ethylene-responsive transcription factor ERF069 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   37.6   1.1   1.9e-11     4e-09       1      45 [.      79     121 ..      79     129 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 37.6 bits;  conditional E-value: 1.9e-11
+             AP2   1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAi 45 
+                     +k+ GVr++  wg++ Ae ++   + kkr++lg++ t eeA ra+ 
+  XP_011070807.1  79 TKFVGVRRRN-WGKYSAEIRD--PFAKKRVWLGTFSTaEEASRAYL 121
+                     689*******.*******765..2678*****************96 PP
+
+>> XP_011076875.2  ethylene-responsive transcription factor ERF118-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   36.3   0.5   4.9e-11     1e-08       2      52 ..      81     129 ..      80     131 .. 0.88
+
+  Alignments for each domain:
+  == domain 1  score: 36.3 bits;  conditional E-value: 4.9e-11
+             AP2   2 kirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkle 52 
+                     k+ GVr++k +g++++e ++     kkr++lg++ t e+A ra+ + +++++
+  XP_011076875.2  81 KFVGVRRRK-SGKYASEIRDP--IIKKRVWLGTFATpEQASRAYLAKKKEID 129
+                     899******.9******8663..468******************98888876 PP
+
+>> XP_011095709.1  ethylene-responsive transcription factor ERF020 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   35.8   0.3   6.7e-11   1.4e-08       2      54 .]      22      72 ..      21      72 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 35.8 bits;  conditional E-value: 6.7e-11
+             AP2  2 kirGVrydkkwgrWvAewsengkrkk.krfslgkygt.eeAaraAiearlklegs 54
+                    k++G+r++k wg+Wv+e +  g   + +r +lg y   e Aa a++ a ++l+g+
+  XP_011095709.1 22 KFKGIRRRK-WGKWVSEIRVPG---TpQRLWLGSYAPpEAAAVAHDVAFYCLRGN 72
+                    89*******.*******76646...56***********************99985 PP
+
+>> XP_011101035.1  LOW QUALITY PROTEIN: ethylene-responsive transcription factor ERF061 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.5   2.2   1.3e-08   2.7e-06       2      42 ..     100     138 ..      99     143 .. 0.83
+
+  Alignments for each domain:
+  == domain 1  score: 28.5 bits;  conditional E-value: 1.3e-08
+             AP2   2 kirGVrydkkwgrWvAe...wsengkrkkkrfslgkygt.eeAar 42 
+                      +rGVr++  wg+WvAe   +  ++   + r++lg+y    +Aa+
+  XP_011101035.1 100 LYRGVRQRH-WGKWVAEirlP--QN---RMRVWLGTYXAyDKAAY 138
+                     59*******.*******6555..55...8********87777776 PP
+
+>> XP_011083994.1  AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.7   0.2   1.1e-08   2.3e-06       1      53 [.      42      90 ..      42      91 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 28.7 bits;  conditional E-value: 1.1e-08
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GV      g W A+ + n    ++r++lg++ +  eAa+a++ a+ kl++
+  XP_011083994.1 42 SKFKGVVSQQ-NGHWGAQIYAN----HQRVWLGTFKSeVEAAMAYDSAAIKLRS 90
+                    5889999999.79*****8887....7************************985 PP
+
+>> XP_011083995.1  AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.7   0.2   1.1e-08   2.3e-06       1      53 [.      42      90 ..      42      91 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 28.7 bits;  conditional E-value: 1.1e-08
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GV      g W A+ + n    ++r++lg++ +  eAa+a++ a+ kl++
+  XP_011083995.1 42 SKFKGVVSQQ-NGHWGAQIYAN----HQRVWLGTFKSeVEAAMAYDSAAIKLRS 90
+                    5889999999.79*****8887....7************************985 PP
+
+>> XP_011083998.1  AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.7   0.2   1.1e-08   2.3e-06       1      53 [.      42      90 ..      42      91 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 28.7 bits;  conditional E-value: 1.1e-08
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GV      g W A+ + n    ++r++lg++ +  eAa+a++ a+ kl++
+  XP_011083998.1 42 SKFKGVVSQQ-NGHWGAQIYAN----HQRVWLGTFKSeVEAAMAYDSAAIKLRS 90
+                    5889999999.79*****8887....7************************985 PP
+
+>> XP_011083999.1  AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.7   0.2   1.1e-08   2.3e-06       1      53 [.      42      90 ..      42      91 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 28.7 bits;  conditional E-value: 1.1e-08
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GV      g W A+ + n    ++r++lg++ +  eAa+a++ a+ kl++
+  XP_011083999.1 42 SKFKGVVSQQ-NGHWGAQIYAN----HQRVWLGTFKSeVEAAMAYDSAAIKLRS 90
+                    5889999999.79*****8887....7************************985 PP
+
+>> XP_020550901.1  AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.7   0.2   1.1e-08   2.3e-06       1      53 [.      42      90 ..      42      91 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 28.7 bits;  conditional E-value: 1.1e-08
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GV      g W A+ + n    ++r++lg++ +  eAa+a++ a+ kl++
+  XP_020550901.1 42 SKFKGVVSQQ-NGHWGAQIYAN----HQRVWLGTFKSeVEAAMAYDSAAIKLRS 90
+                    5889999999.79*****8887....7************************985 PP
+
+>> XP_020550902.1  AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.7   0.2   1.1e-08   2.3e-06       1      53 [.      42      90 ..      42      91 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 28.7 bits;  conditional E-value: 1.1e-08
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GV      g W A+ + n    ++r++lg++ +  eAa+a++ a+ kl++
+  XP_020550902.1 42 SKFKGVVSQQ-NGHWGAQIYAN----HQRVWLGTFKSeVEAAMAYDSAAIKLRS 90
+                    5889999999.79*****8887....7************************985 PP
+
+>> XP_020550903.1  AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.7   0.2   1.1e-08   2.3e-06       1      53 [.      42      90 ..      42      91 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 28.7 bits;  conditional E-value: 1.1e-08
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GV      g W A+ + n    ++r++lg++ +  eAa+a++ a+ kl++
+  XP_020550903.1 42 SKFKGVVSQQ-NGHWGAQIYAN----HQRVWLGTFKSeVEAAMAYDSAAIKLRS 90
+                    5889999999.79*****8887....7************************985 PP
+
+>> XP_020550904.1  AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   28.7   0.2   1.1e-08   2.3e-06       1      53 [.      42      90 ..      42      91 .. 0.91
+
+  Alignments for each domain:
+  == domain 1  score: 28.7 bits;  conditional E-value: 1.1e-08
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    +k++GV      g W A+ + n    ++r++lg++ +  eAa+a++ a+ kl++
+  XP_020550904.1 42 SKFKGVVSQQ-NGHWGAQIYAN----HQRVWLGTFKSeVEAAMAYDSAAIKLRS 90
+                    5889999999.79*****8887....7************************985 PP
+
+>> XP_011078371.1  ethylene-responsive transcription factor 10-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   29.2   0.2   8.1e-09   1.7e-06       3      45 ..      15      55 ..      13      60 .. 0.87
+
+  Alignments for each domain:
+  == domain 1  score: 29.2 bits;  conditional E-value: 8.1e-09
+             AP2  3 irGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAi 45
+                    ++GV+++k +g+++A+ +     +kkr +lg + t eeA++a+ 
+  XP_011078371.1 15 FIGVSRRK-SGKYAARITH--PLMKKRLWLGSFSTpEEAYKAYL 55
+                    79******.9******754..2478*****************95 PP
+
+>> XP_011089199.1  dehydration-responsive element-binding protein 1D-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   27.3   0.0     3e-08   6.3e-06       1      53 [.      49      93 ..      49      94 .. 0.90
+
+  Alignments for each domain:
+  == domain 1  score: 27.3 bits;  conditional E-value: 3e-08
+             AP2  1 pkirGVrydkkwgrWvAewsengkrkkkrfslgkygt.eeAaraAiearlkleg 53
+                    p+++GVr++    r   e+  n   kk+r++lg++   e Aa a++ a+l+l+g
+  XP_011089199.1 49 PVYKGVRRKS-EVR---EP--N---KKSRIWLGTFPDpETAAIAHDVAALALRG 93
+                    79*****999.666...67..4...69*************************98 PP
+
+>> XP_011094016.1  ethylene-responsive transcription factor ERF017-like [Sesamum indicum]
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   26.5   0.0   5.6e-08   1.2e-05      27      53 ..      58      85 ..      56      86 .. 0.94
+
+  Alignments for each domain:
+  == domain 1  score: 26.5 bits;  conditional E-value: 5.6e-08
+             AP2 27 kkrfslgkygt.eeAaraAiearlkleg 53
+                    + r++lg y t eeAara+++a ++l+g
+  XP_011094016.1 58 RDRIWLGSYETaEEAARAYDAAVFCLRG 85
+                    589***********************98 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (54 nodes)
+Target sequences:                      35410  (16623990 residues searched)
+Passed MSV filter:                      1341  (0.0378707); expected 708.2 (0.02)
+Passed bias filter:                     1086  (0.0306693); expected 708.2 (0.02)
+Passed Vit filter:                       247  (0.00697543); expected 35.4 (0.001)
+Passed Fwd filter:                       182  (0.00513979); expected 0.4 (1e-05)
+Initial search space (Z):              35410  [actual number of targets]
+Domain search space  (domZ):             171  [number of targets reported over threshold]
+# CPU time: 0.10u 0.06s 00:00:00.16 Elapsed: 00:00:00.63
+# Mc/sec: 1404.14
+//
+[ok]

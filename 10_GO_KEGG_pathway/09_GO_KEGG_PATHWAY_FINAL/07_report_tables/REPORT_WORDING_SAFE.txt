@@ -1,0 +1,13 @@
+Sesame GO/KEGG Pathway Analysis — SAFE INTERPRETATION NOTES
+===========================================================
+
+Primary enrichment background: genes retained in the final expression/VST universe AND annotated by the corresponding database.
+GO source: UniProtKB Sesamum indicum (NCBI taxonomy 4182) GeneID-linked GO annotations downloaded at run time.
+KEGG source: KEGG REST organism code 'sind'.
+Fisher's exact test (greater) + Benjamini-Hochberg correction is used.
+Candidate-associated pathway support uses co-expressed genes that also show WT differential expression or genotype×treatment FDR support; it is supportive association, not direct TF regulation.
+
+GO_UniProtKB coverage: 16312/20861 (78.2%).
+KEGG_pathway coverage: 4979/20861 (23.9%).
+
+Do NOT call the 17 pre-pathway candidates final genes. Final 2 bZIP + 2 WRKY + 2 ERF/AP2 should be locked only after reviewing Expression + ML + marker + GO/KEGG evidence together.

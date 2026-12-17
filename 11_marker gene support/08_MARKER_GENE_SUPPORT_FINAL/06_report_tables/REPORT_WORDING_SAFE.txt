@@ -1,0 +1,2 @@
+Safe report wording:
+Curated waterlogging/stress-related marker genes were identified from the NCBI Sesamum indicum GFF functional product annotations. Candidate TF–marker associations were evaluated using Spearman co-expression across the 12 RNA-seq samples, with BH-FDR correction and concordance checks in the tolerant-genotype subset. These associations were treated as supportive co-expression evidence and were not interpreted as direct transcriptional regulation.

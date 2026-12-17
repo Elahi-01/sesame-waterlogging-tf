@@ -1,0 +1,6 @@
+2026-08-19 02:26:29,030 | INFO | Starting Sesame expression FINAL pipeline
+2026-08-19 02:26:30,679 | INFO | Input/QC complete. Group counts: {'WS_CK0': 3, 'WS_S36': 3, 'WT_CK0': 3, 'WT_S36': 3}
+2026-08-19 02:26:31,894 | INFO | Running WS DE: 6 samples x 20861 genes
+2026-08-19 02:26:51,095 | INFO | Running WT DE: 6 samples x 20861 genes
+2026-08-19 02:27:13,488 | INFO | Running all-sample 2x2 interaction model: 12 samples x 20861 genes
+2026-08-19 02:27:45,473 | INFO | Pipeline completed successfully

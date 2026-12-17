@@ -1,0 +1,31 @@
+Family	Motif_ID	Total_genes	Genes_with_motif	Conservation_percent	Conservation_level
+bZIP	Motif1	67	67	100.00	Core/highly conserved
+bZIP	Motif2	67	12	17.91	Accessory/low-frequency
+bZIP	Motif3	67	12	17.91	Accessory/low-frequency
+bZIP	Motif4	67	12	17.91	Accessory/low-frequency
+bZIP	Motif5	67	66	98.51	Core/highly conserved
+bZIP	Motif6	67	8	11.94	Accessory/low-frequency
+bZIP	Motif7	67	34	50.75	Conserved
+bZIP	Motif8	67	13	19.40	Accessory/low-frequency
+bZIP	Motif9	67	10	14.93	Accessory/low-frequency
+bZIP	Motif10	67	8	11.94	Accessory/low-frequency
+WRKY	Motif1	76	76	100.00	Core/highly conserved
+WRKY	Motif2	76	75	98.68	Core/highly conserved
+WRKY	Motif3	76	13	17.11	Accessory/low-frequency
+WRKY	Motif4	76	38	50.00	Conserved
+WRKY	Motif5	76	15	19.74	Accessory/low-frequency
+WRKY	Motif6	76	14	18.42	Accessory/low-frequency
+WRKY	Motif7	76	15	19.74	Accessory/low-frequency
+WRKY	Motif8	76	11	14.47	Accessory/low-frequency
+WRKY	Motif9	76	4	5.26	Accessory/low-frequency
+WRKY	Motif10	76	74	97.37	Core/highly conserved
+ERF_AP2	Motif1	140	140	100.00	Core/highly conserved
+ERF_AP2	Motif2	140	137	97.86	Core/highly conserved
+ERF_AP2	Motif3	140	25	17.86	Accessory/low-frequency
+ERF_AP2	Motif4	140	130	92.86	Core/highly conserved
+ERF_AP2	Motif5	140	131	93.57	Core/highly conserved
+ERF_AP2	Motif6	140	14	10.00	Accessory/low-frequency
+ERF_AP2	Motif7	140	22	15.71	Accessory/low-frequency
+ERF_AP2	Motif8	140	7	5.00	Accessory/low-frequency
+ERF_AP2	Motif9	140	22	15.71	Accessory/low-frequency
+ERF_AP2	Motif10	140	11	7.86	Accessory/low-frequency

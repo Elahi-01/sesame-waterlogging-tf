@@ -1,0 +1,4 @@
+gff	D:\L-4,S-2\CSM 4232 ICT Industrial Attachment(internship)\BINA works\sesame_project\00_genome\sesame_annotation.gff
+genome	D:\L-4,S-2\CSM 4232 ICT Industrial Attachment(internship)\BINA works\sesame_project\00_genome\sesame_genome.fna
+cds	D:\L-4,S-2\CSM 4232 ICT Industrial Attachment(internship)\BINA works\sesame_project\00_genome\sesame_cds.fna
+protein	D:\L-4,S-2\CSM 4232 ICT Industrial Attachment(internship)\BINA works\sesame_project\00_genome\sesame_protein.faa

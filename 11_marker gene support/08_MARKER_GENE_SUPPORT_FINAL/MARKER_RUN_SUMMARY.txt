@@ -1,0 +1,42 @@
+Sesame Marker-Gene Support Analysis — RUN SUMMARY
+=================================================
+GFF annotation: D:\L-4,S-2\CSM 4232 ICT Industrial Attachment(internship)\BINA works\sesame_project\11_marker gene support\08_MARKER_GENE_SUPPORT_FINAL\00_input\sesame_annotation.gff
+VST expression matrix: 20861 genes x 12 samples
+Candidate TFs tested: 17
+Curated marker genes annotated: 73
+Curated marker genes present in VST: 70
+Responsive curated marker genes used for correlation: 58
+All candidate-marker tests: 986
+Robust support edges: 321
+Strict WT-FDR exploratory edges: 167
+
+Marker-group counts (annotated / expressed / responsive):
+  ADH: 3 / 3 / 3
+  PDC: 4 / 2 / 2
+  SOD: 8 / 8 / 4
+  APX: 8 / 8 / 4
+  HSP: 39 / 38 / 35
+  PIP: 11 / 11 / 10
+
+Primary robust edge definition:
+  |global Spearman rho| >= 0.7, global BH-FDR < 0.05,
+  |WT-only rho| >= 0.7, and global/WT correlation directions agree.
+
+Important interpretation:
+  These are co-expression/correlation supports, NOT evidence of direct TF regulation.
+  WT-only correlations use only 6 samples and are therefore supportive/exploratory.
+  Broad POD/peroxidase annotations are exported separately but excluded from the primary marker score because the annotation class is heterogeneous.
+
+Top candidates by marker-group breadth (NOT final candidate ranking):
+ New_name  Family  Supported_marker_group_count  Mean_robust_edge_fraction_across_marker_groups  Robust_edge_count  Strict_WT_FDR_edge_count  ML_consensus_rank
+ SiERF116 ERF_AP2                             6                                        0.825000                 53                        36                 21
+SiWRKY028    WRKY                             6                                        0.674206                 45                        33                 26
+ SiERF125 ERF_AP2                             6                                        0.533730                 18                         2                 27
+SibZIP050    bZIP                             6                                        0.525397                 19                         5                 64
+SiWRKY003    WRKY                             6                                        0.501587                 19                         5                 32
+SiWRKY012    WRKY                             6                                        0.441270                 17                         8                 92
+SiWRKY027    WRKY                             6                                        0.347222                 15                         7                 24
+ SiERF075 ERF_AP2                             5                                        0.528175                 44                        29                 22
+SibZIP005    bZIP                             5                                        0.404365                 17                         1                 95
+SibZIP039    bZIP                             5                                        0.312698                 14                         1                 55
+

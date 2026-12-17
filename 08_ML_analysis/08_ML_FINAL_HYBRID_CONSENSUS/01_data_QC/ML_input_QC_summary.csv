@@ -1,0 +1,2 @@
+n_samples,n_TF_features_used,n_constant_features_removed,classes,class_counts,missing_values,min_expression,max_expression
+12,260,0,WS_CK0;WS_S36;WT_CK0;WT_S36,WS_CK0:3;WS_S36:3;WT_CK0:3;WT_S36:3,0,2.830815710095007,15.122477813388263

@@ -1,0 +1,6 @@
+Fig01_curated_marker_gene_counts.png/pdf
+Fig02_responsive_marker_expression_heatmap.png/pdf
+Fig03_candidate_marker_group_median_correlation.png/pdf
+Fig04_candidate_marker_robust_edge_fraction.png/pdf
+Fig05_top_robust_candidate_marker_edges.png/pdf
+Fig06_TF_marker_group_support_network.png/pdf

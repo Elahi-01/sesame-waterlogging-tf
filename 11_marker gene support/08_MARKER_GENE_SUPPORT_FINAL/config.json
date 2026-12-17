@@ -1,0 +1,22 @@
+{
+  "deg_padj_cutoff": 0.05,
+  "deg_abs_log2fc_cutoff": 1.0,
+  "global_abs_rho_cutoff": 0.7,
+  "global_fdr_cutoff": 0.05,
+  "wt_abs_rho_cutoff": 0.7,
+  "wt_exploratory_fdr_cutoff": 0.1,
+  "add_interaction_fdr_rescue_candidates": true,
+  "interaction_fdr_cutoff": 0.05,
+  "top_marker_genes_per_group_for_heatmap": 3,
+  "top_edges_for_dotplot": 30,
+  "figure_dpi": 600,
+  "primary_marker_groups": [
+    "ADH",
+    "PDC",
+    "SOD",
+    "APX",
+    "HSP",
+    "PIP"
+  ],
+  "network_group_fraction_cutoff": 0.75
+}

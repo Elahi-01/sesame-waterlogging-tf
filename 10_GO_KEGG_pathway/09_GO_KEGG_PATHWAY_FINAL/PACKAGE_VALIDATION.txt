@@ -1,0 +1,5 @@
+Package construction validation:
+- Upstream inputs copied from the completed 08_MARKER_GENE_SUPPORT_FINAL result supplied by the user.
+- Python script syntax checked before packaging.
+- Offline enrichment-engine smoke test performed with synthetic GO/KEGG mappings.
+- Full biological GO/KEGG run cannot be executed in the packaging sandbox because the final annotations are intentionally fetched live from UniProtKB/KEGG on the user's first run.

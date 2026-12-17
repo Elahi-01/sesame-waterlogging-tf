@@ -1,0 +1,11 @@
+FINAL CANDIDATE INTEGRATION SUMMARY
+===================================
+Candidate pool integrated: 17
+Final selected: 6 (2 per TF family)
+Final candidates: SiERF075, SiERF137, SiWRKY027, SiWRKY012, SibZIP039, SibZIP050
+
+Evidence modules: expression, genotype×treatment interaction, hybrid ML consensus, curated marker-gene co-expression support, and curated GO/KEGG support.
+Final score is the mean of three prespecified weighting schemes rather than a single arbitrary weighting.
+GO/KEGG relevance is recalculated from FDR<0.05 term names using the fixed keyword list in config.json; prior automatic Stress_theme_tags are not used.
+All candidates were already domain-validated TFs; domain validation is recorded but not scored because it is constant across candidates.
+The integrated score is a prioritization heuristic, not a statistical probability or biological validation. qRT-PCR / experimental validation remains required.

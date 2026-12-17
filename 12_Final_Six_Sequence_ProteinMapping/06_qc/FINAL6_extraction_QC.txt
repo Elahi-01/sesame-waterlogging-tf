@@ -1,0 +1,20 @@
+FINAL 6 SEQUENCE EXTRACTION QC
+========================================
+GFF:     D:\L-4,S-2\CSM 4232 ICT Industrial Attachment(internship)\BINA works\sesame_project\00_genome\sesame_annotation.gff
+Genome:  D:\L-4,S-2\CSM 4232 ICT Industrial Attachment(internship)\BINA works\sesame_project\00_genome\sesame_genome.fna
+CDS:     D:\L-4,S-2\CSM 4232 ICT Industrial Attachment(internship)\BINA works\sesame_project\00_genome\sesame_cds.fna
+Protein: D:\L-4,S-2\CSM 4232 ICT Industrial Attachment(internship)\BINA works\sesame_project\00_genome\sesame_protein.faa
+
+SibZIP039  LOC105165863 bZIP    | GFF=OK | genomic=OK | CDS_isoforms=1 | protein_isoforms=1 | representative=OK | CDS/protein_length=OK
+SibZIP050  LOC105170011 bZIP    | GFF=OK | genomic=OK | CDS_isoforms=3 | protein_isoforms=3 | representative=OK | CDS/protein_length=OK
+SiWRKY027  LOC105163040 WRKY    | GFF=OK | genomic=OK | CDS_isoforms=1 | protein_isoforms=1 | representative=OK | CDS/protein_length=OK
+SiWRKY012  LOC105156719 WRKY    | GFF=OK | genomic=OK | CDS_isoforms=3 | protein_isoforms=3 | representative=OK | CDS/protein_length=OK
+SiERF075   LOC105164363 ERF_AP2 | GFF=OK | genomic=OK | CDS_isoforms=1 | protein_isoforms=1 | representative=OK | CDS/protein_length=OK
+SiERF137   LOC105179201 ERF_AP2 | GFF=OK | genomic=OK | CDS_isoforms=1 | protein_isoforms=1 | representative=OK | CDS/protein_length=OK
+
+STATUS: PASS - all 6 genes extracted successfully.
+
+NOTE:
+Representative CDS/protein = longest sequence among NCBI isoforms mapped to the Gene_ID.
+This matches the project's longest-isoform gene-level strategy unless an earlier master table
+explicitly chose a different representative accession. If so, compare accessions before qRT-PCR use.

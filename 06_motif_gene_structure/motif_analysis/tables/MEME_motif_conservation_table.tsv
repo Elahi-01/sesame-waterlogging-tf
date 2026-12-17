@@ -1,0 +1,133 @@
+Family	Motif_ID	Total_genes	Genes_with_motif	Conservation_percent	Conservation_level
+bZIP	Motif1	67	67	100.00	Core/highly conserved
+bZIP	Motif2	67	12	17.91	Accessory/low-frequency
+bZIP	Motif3	67	12	17.91	Accessory/low-frequency
+bZIP	Motif4	67	12	17.91	Accessory/low-frequency
+bZIP	Motif5	67	66	98.51	Core/highly conserved
+bZIP	Motif6	67	8	11.94	Accessory/low-frequency
+bZIP	Motif7	67	34	50.75	Conserved
+bZIP	Motif8	67	13	19.40	Accessory/low-frequency
+bZIP	Motif9	67	10	14.93	Accessory/low-frequency
+bZIP	Motif10	67	8	11.94	Accessory/low-frequency
+bZIP	Motif11	67	9	13.43	Accessory/low-frequency
+bZIP	Motif12	67	9	13.43	Accessory/low-frequency
+bZIP	Motif13	67	6	8.96	Accessory/low-frequency
+bZIP	Motif14	67	4	5.97	Accessory/low-frequency
+bZIP	Motif15	67	4	5.97	Accessory/low-frequency
+bZIP	Motif16	67	9	13.43	Accessory/low-frequency
+bZIP	Motif17	67	10	14.93	Accessory/low-frequency
+bZIP	Motif18	67	4	5.97	Accessory/low-frequency
+bZIP	Motif19	67	4	5.97	Accessory/low-frequency
+bZIP	Motif20	67	6	8.96	Accessory/low-frequency
+bZIP	Motif21	67	5	7.46	Accessory/low-frequency
+bZIP	Motif22	67	4	5.97	Accessory/low-frequency
+bZIP	Motif23	67	6	8.96	Accessory/low-frequency
+bZIP	Motif24	67	2	2.99	Accessory/low-frequency
+bZIP	Motif25	67	2	2.99	Accessory/low-frequency
+bZIP	Motif26	67	2	2.99	Accessory/low-frequency
+bZIP	Motif27	67	3	4.48	Accessory/low-frequency
+bZIP	Motif28	67	5	7.46	Accessory/low-frequency
+bZIP	Motif29	67	4	5.97	Accessory/low-frequency
+bZIP	Motif30	67	2	2.99	Accessory/low-frequency
+bZIP	Motif31	67	2	2.99	Accessory/low-frequency
+bZIP	Motif32	67	6	8.96	Accessory/low-frequency
+bZIP	Motif33	67	2	2.99	Accessory/low-frequency
+bZIP	Motif34	67	3	4.48	Accessory/low-frequency
+bZIP	Motif35	67	2	2.99	Accessory/low-frequency
+bZIP	Motif36	67	4	5.97	Accessory/low-frequency
+bZIP	Motif37	67	3	4.48	Accessory/low-frequency
+bZIP	Motif38	67	3	4.48	Accessory/low-frequency
+WRKY	Motif1	76	76	100.00	Core/highly conserved
+WRKY	Motif2	76	75	98.68	Core/highly conserved
+WRKY	Motif3	76	13	17.11	Accessory/low-frequency
+WRKY	Motif4	76	38	50.00	Conserved
+WRKY	Motif5	76	15	19.74	Accessory/low-frequency
+WRKY	Motif6	76	14	18.42	Accessory/low-frequency
+WRKY	Motif7	76	15	19.74	Accessory/low-frequency
+WRKY	Motif8	76	11	14.47	Accessory/low-frequency
+WRKY	Motif9	76	74	97.37	Core/highly conserved
+WRKY	Motif10	76	10	13.16	Accessory/low-frequency
+WRKY	Motif11	76	4	5.26	Accessory/low-frequency
+WRKY	Motif12	76	19	25.00	Moderately conserved
+WRKY	Motif13	76	4	5.26	Accessory/low-frequency
+WRKY	Motif14	76	6	7.89	Accessory/low-frequency
+WRKY	Motif15	76	5	6.58	Accessory/low-frequency
+WRKY	Motif16	76	6	7.89	Accessory/low-frequency
+WRKY	Motif17	76	7	9.21	Accessory/low-frequency
+WRKY	Motif18	76	4	5.26	Accessory/low-frequency
+WRKY	Motif19	76	7	9.21	Accessory/low-frequency
+WRKY	Motif20	76	3	3.95	Accessory/low-frequency
+WRKY	Motif21	76	11	14.47	Accessory/low-frequency
+WRKY	Motif22	76	9	11.84	Accessory/low-frequency
+WRKY	Motif23	76	5	6.58	Accessory/low-frequency
+WRKY	Motif24	76	2	2.63	Accessory/low-frequency
+WRKY	Motif25	76	2	2.63	Accessory/low-frequency
+WRKY	Motif26	76	5	6.58	Accessory/low-frequency
+WRKY	Motif27	76	4	5.26	Accessory/low-frequency
+WRKY	Motif28	76	4	5.26	Accessory/low-frequency
+WRKY	Motif29	76	7	9.21	Accessory/low-frequency
+WRKY	Motif30	76	3	3.95	Accessory/low-frequency
+WRKY	Motif31	76	6	7.89	Accessory/low-frequency
+WRKY	Motif32	76	2	2.63	Accessory/low-frequency
+WRKY	Motif33	76	2	2.63	Accessory/low-frequency
+WRKY	Motif34	76	2	2.63	Accessory/low-frequency
+WRKY	Motif35	76	4	5.26	Accessory/low-frequency
+WRKY	Motif36	76	5	6.58	Accessory/low-frequency
+ERF_AP2	Motif1	140	140	100.00	Core/highly conserved
+ERF_AP2	Motif2	140	137	97.86	Core/highly conserved
+ERF_AP2	Motif3	140	25	17.86	Accessory/low-frequency
+ERF_AP2	Motif4	140	130	92.86	Core/highly conserved
+ERF_AP2	Motif5	140	131	93.57	Core/highly conserved
+ERF_AP2	Motif6	140	14	10.00	Accessory/low-frequency
+ERF_AP2	Motif7	140	22	15.71	Accessory/low-frequency
+ERF_AP2	Motif8	140	7	5.00	Accessory/low-frequency
+ERF_AP2	Motif9	140	22	15.71	Accessory/low-frequency
+ERF_AP2	Motif10	140	11	7.86	Accessory/low-frequency
+ERF_AP2	Motif11	140	8	5.71	Accessory/low-frequency
+ERF_AP2	Motif12	140	23	16.43	Accessory/low-frequency
+ERF_AP2	Motif13	140	4	2.86	Accessory/low-frequency
+ERF_AP2	Motif14	140	7	5.00	Accessory/low-frequency
+ERF_AP2	Motif15	140	3	2.14	Accessory/low-frequency
+ERF_AP2	Motif16	140	6	4.29	Accessory/low-frequency
+ERF_AP2	Motif17	140	4	2.86	Accessory/low-frequency
+ERF_AP2	Motif18	140	4	2.86	Accessory/low-frequency
+ERF_AP2	Motif19	140	3	2.14	Accessory/low-frequency
+ERF_AP2	Motif20	140	6	4.29	Accessory/low-frequency
+ERF_AP2	Motif21	140	7	5.00	Accessory/low-frequency
+ERF_AP2	Motif22	140	7	5.00	Accessory/low-frequency
+ERF_AP2	Motif23	140	9	6.43	Accessory/low-frequency
+ERF_AP2	Motif24	140	4	2.86	Accessory/low-frequency
+ERF_AP2	Motif25	140	15	10.71	Accessory/low-frequency
+ERF_AP2	Motif26	140	4	2.86	Accessory/low-frequency
+ERF_AP2	Motif27	140	5	3.57	Accessory/low-frequency
+ERF_AP2	Motif28	140	3	2.14	Accessory/low-frequency
+ERF_AP2	Motif29	140	5	3.57	Accessory/low-frequency
+ERF_AP2	Motif30	140	28	20.00	Moderately conserved
+ERF_AP2	Motif31	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif32	140	59	42.14	Moderately conserved
+ERF_AP2	Motif33	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif34	140	4	2.86	Accessory/low-frequency
+ERF_AP2	Motif35	140	4	2.86	Accessory/low-frequency
+ERF_AP2	Motif36	140	8	5.71	Accessory/low-frequency
+ERF_AP2	Motif37	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif38	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif39	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif40	140	6	4.29	Accessory/low-frequency
+ERF_AP2	Motif41	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif42	140	8	5.71	Accessory/low-frequency
+ERF_AP2	Motif43	140	10	7.14	Accessory/low-frequency
+ERF_AP2	Motif44	140	4	2.86	Accessory/low-frequency
+ERF_AP2	Motif45	140	5	3.57	Accessory/low-frequency
+ERF_AP2	Motif46	140	8	5.71	Accessory/low-frequency
+ERF_AP2	Motif47	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif48	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif49	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif50	140	4	2.86	Accessory/low-frequency
+ERF_AP2	Motif51	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif52	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif53	140	3	2.14	Accessory/low-frequency
+ERF_AP2	Motif54	140	2	1.43	Accessory/low-frequency
+ERF_AP2	Motif55	140	7	5.00	Accessory/low-frequency
+ERF_AP2	Motif56	140	4	2.86	Accessory/low-frequency
+ERF_AP2	Motif57	140	8	5.71	Accessory/low-frequency
+ERF_AP2	Motif58	140	5	3.57	Accessory/low-frequency

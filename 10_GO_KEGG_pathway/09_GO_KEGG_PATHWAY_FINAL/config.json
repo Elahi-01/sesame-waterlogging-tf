@@ -1,0 +1,23 @@
+{
+  "species_name": "Sesamum indicum",
+  "ncbi_taxid": 4182,
+  "kegg_organism": "sind",
+  "deg_padj": 0.05,
+  "deg_abs_log2fc": 1.0,
+  "interaction_fdr": 0.05,
+  "interaction_strict_abs_log2fc": 1.0,
+  "candidate_corr_abs_rho_global": 0.85,
+  "candidate_corr_global_fdr": 0.05,
+  "candidate_corr_abs_rho_wt": 0.7,
+  "enrichment_fdr": 0.05,
+  "exploratory_fdr": 0.1,
+  "min_term_background_genes": 5,
+  "max_go_term_background_genes": 5000,
+  "max_kegg_term_background_genes": 3000,
+  "min_overlap_genes": 2,
+  "min_candidate_associated_genes_for_enrichment": 10,
+  "figure_dpi": 600,
+  "max_terms_per_dotplot": 15,
+  "internet_timeout_seconds": 180,
+  "candidate_assoc_require_tolerance_pool": true
+}

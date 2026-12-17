@@ -1,0 +1,4 @@
+Family	Total_genes	Min_gene_length_bp	Max_gene_length_bp	Mean_gene_length_bp	Min_exon_count	Max_exon_count	Mean_exon_count	Min_intron_count	Max_intron_count	Mean_intron_count	Intronless_genes
+ERF_AP2	140	474	10780	1889.66	1	10	2.67	0	9	1.67	83
+WRKY	76	887	7357	2829.75	2	6	3.82	1	5	2.82	0
+bZIP	67	731	7483	3745.87	1	13	5.42	0	12	4.42	12

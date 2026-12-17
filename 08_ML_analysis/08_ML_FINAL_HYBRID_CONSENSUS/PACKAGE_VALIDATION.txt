@@ -1,0 +1,12 @@
+Package validation
+==================
+
+The pipeline was syntax-checked and a QUICK TEST was successfully executed against the included user-derived inputs during package construction.
+
+Validated input dimensions:
+- samples: 12
+- classes: WS_CK0=3, WS_S36=3, WT_CK0=3, WT_S36=3
+- expressed TF features used by ML: 260
+- gene-level TF annotation master list: 283
+
+Quick-test biological rankings are intentionally NOT included in the final clean package because the final report must use publication-mode results from RUN_ME_WINDOWS.bat.

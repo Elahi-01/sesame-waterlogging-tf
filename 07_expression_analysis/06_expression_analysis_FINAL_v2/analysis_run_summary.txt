@@ -1,0 +1,27 @@
+Sesame expression FINAL pipeline summary
+========================================
+Python: 3.12.8
+PyDESeq2: 0.5.4
+Samples: 12
+Genes before low-count filter: 25907
+Genes after low-count filter: 20861
+Low-count rule: count >= 10 in >= 3 samples
+Gene-level TFs in master table: 283
+
+WS significant DEGs: 10592
+WS up: 4738
+WS down: 5854
+WT significant DEGs: 10876
+WT up: 4838
+WT down: 6038
+Interaction significant genes: 306
+Unique responsive TF genes: 178
+  Common: 146
+  WS-specific: 11
+  WT-specific: 21
+Interaction-significant TFs (all 283): 0
+WT differential-response-supported responsive TFs: 0
+
+Pairwise DEG threshold: padj < alpha AND |log2FC| > lfc_cutoff
+Interaction threshold: padj < alpha AND |difference-of-differences log2FC| > interaction_lfc_cutoff
+Interaction contrast: (WT_S36-WT_CK0) - (WS_S36-WS_CK0)

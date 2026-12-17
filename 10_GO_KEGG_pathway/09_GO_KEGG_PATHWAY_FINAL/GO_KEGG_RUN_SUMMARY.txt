@@ -1,0 +1,25 @@
+Sesame FINAL GO/KEGG Pathway Pipeline — RUN SUMMARY
+=================================================
+Expression universe: 20861 genes
+Candidate TFs: 17
+
+Key gene sets:
+  WS_significant_DEGs: 10592
+  WT_significant_DEGs: 10876
+  WT_specific_DEGs: 1874
+  Interaction_FDR_DEGs: 402
+  Interaction_strict_DEGs: 306
+
+Annotation coverage:
+  GO_UniProtKB: 16312/20861 (78.2%)
+  KEGG_pathway: 4979/20861 (23.9%)
+
+Main outputs:
+  03_GO_enrichment/
+  04_KEGG_enrichment/
+  05_candidate_pathway_support/candidate_pathway_support_summary_PRE_FINAL.csv
+  06_figures/ (600-dpi PNG + vector PDF)
+  07_report_tables/GO_enrichment_summary.csv
+  07_report_tables/KEGG_enrichment_summary.csv
+
+NEXT: ZIP this completed folder and send it for review. Then lock the final 2+2+2 candidate TFs using Expression + ML + marker + GO/KEGG evidence.

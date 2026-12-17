@@ -1,0 +1,70 @@
+Gene_ID,Product_annotation,Chr,Start,End,Strand,Gene_biotype
+LOC105155264,peroxidase 5-like,NW_011629932.1,304,1800,+,protein_coding
+LOC105155705,peroxidase 16,NC_026146.1,10275638,10277587,-,protein_coding
+LOC105155907,peroxidase 44,NC_026146.1,10724463,10726439,+,protein_coding
+LOC105156219,lignin-forming anionic peroxidase-like,NC_026146.1,14999942,15001479,+,protein_coding
+LOC105156220,lignin-forming anionic peroxidase,NC_026146.1,15004642,15006195,+,protein_coding
+LOC105156221,lignin-forming anionic peroxidase,NC_026146.1,15007577,15009014,-,protein_coding
+LOC105156222,lignin-forming anionic peroxidase,NC_026146.1,15015312,15016789,+,protein_coding
+LOC105156223,lignin-forming anionic peroxidase-like,NC_026146.1,15019876,15021509,+,protein_coding
+LOC105156224,lignin-forming anionic peroxidase,NC_026146.1,15027834,15029531,+,protein_coding
+LOC105156635,peroxidase 39-like,NC_026146.1,17910231,17911979,+,protein_coding
+LOC105156835,peroxidase 40,NC_026147.1,309851,311429,-,protein_coding
+LOC105159001,probable peroxidase 61,NC_026147.1,18672137,18674658,+,protein_coding
+LOC105159307,peroxidase 9,NC_026147.1,23364676,23366477,-,protein_coding
+LOC105159364,peroxidase 64,NC_026147.1,23754091,23755576,-,protein_coding
+LOC105160267,peroxidase 5-like,NC_026148.1,8577270,8578961,+,protein_coding
+LOC105160817,peroxidase P7,NC_026148.1,12163218,12165342,-,protein_coding
+LOC105161067,"putative Peroxidase 48, transcript variant X1 | putative Peroxidase 48, transcript variant X2 | putative Peroxidase 48, transcript variant X3 | putative Peroxidase 48, transcript variant X4",NC_026148.1,14810782,14814226,+,protein_coding
+LOC105161240,peroxidase 5-like,NC_026148.1,16328654,16330182,+,protein_coding
+LOC105161241,peroxidase 5-like,NC_026148.1,16344174,16345709,+,protein_coding
+LOC105161262,peroxidase 5-like,NC_026148.1,16325516,16326870,+,protein_coding
+LOC105161263,peroxidase 5-like,NC_026148.1,16340170,16341560,+,protein_coding
+LOC105161265,peroxidase 5-like,NC_026148.1,16345855,16348226,+,protein_coding
+LOC105162056,peroxidase 64,NC_026149.1,4994731,4997357,-,protein_coding
+LOC105162057,peroxidase 64,NC_026149.1,5006658,5010427,-,protein_coding
+LOC105162172,peroxidase 25-like,NC_026149.1,5459904,5462322,+,protein_coding
+LOC105162255,peroxidase 11,NC_026145.1,10578194,10579889,-,protein_coding
+LOC105162609,peroxidase 15-like,NC_026149.1,12713099,12714915,-,protein_coding
+LOC105162642,peroxidase 3-like,NC_026149.1,14490145,14493286,-,protein_coding
+LOC105163909,peroxidase 4,NC_026150.1,6655746,6663339,-,protein_coding
+LOC105163910,peroxidase 4,NC_026150.1,6646504,6649894,-,protein_coding
+LOC105163979,cationic peroxidase 1-like,NC_026150.1,6011516,6014681,-,protein_coding
+LOC105164889,peroxidase 46,NC_026150.1,18174254,18176194,+,protein_coding
+LOC105165620,"peroxidase P7-like, transcript variant X1 | peroxidase P7-like, transcript variant X2",NC_026150.1,23430520,23433568,-,protein_coding
+LOC105165732,peroxidase N,NC_026150.1,24275260,24277252,-,protein_coding
+LOC105165752,peroxidase 72,NC_026150.1,24496720,24498335,-,protein_coding
+LOC105165788,peroxidase 47,NC_026150.1,24995591,24997111,+,protein_coding
+LOC105166002,peroxidase 64,NC_026151.1,2511417,2513602,+,protein_coding
+LOC105167693,peroxidase 31,NC_026152.1,3834989,3836347,-,protein_coding
+LOC105167987,peroxidase 42,NC_026152.1,8728567,8730311,-,protein_coding
+LOC105168207,peroxidase 6,NC_026152.1,10610639,10612217,-,protein_coding
+LOC105169185,peroxidase 43-like,NC_026152.1,17891314,17893156,+,protein_coding
+LOC105169211,"cationic peroxidase 2-like, transcript variant X1 | cationic peroxidase 2-like, transcript variant X2",NC_026152.1,18032762,18034594,-,protein_coding
+LOC105169899,peroxidase 10,NC_026152.1,19827804,19829758,-,protein_coding
+LOC105170229,peroxidase 60,NC_026153.1,743154,744955,+,protein_coding
+LOC105171593,peroxidase 24,NC_026154.1,1047079,1048584,+,protein_coding
+LOC105172108,probable peroxidase 26,NC_026154.1,5742934,5746837,-,protein_coding
+LOC105172589,peroxidase 43-like,NC_026154.1,14707344,14710521,+,protein_coding
+LOC105172805,peroxidase 5-like,NC_026154.1,13442527,13444592,+,protein_coding
+LOC105174327,peroxidase 21,NC_026155.1,13459068,13461004,+,protein_coding
+LOC105174640,cationic peroxidase 1,NC_026155.1,15140686,15142588,+,protein_coding
+LOC105174641,cationic peroxidase 1-like,NC_026155.1,15144165,15145538,+,protein_coding
+LOC105175345,peroxidase 42-like,NC_026156.1,3305255,3307261,+,protein_coding
+LOC105175398,peroxidase 7-like,NC_026156.1,2432345,2434061,-,protein_coding
+LOC105175601,"peroxidase 19, transcript variant X1 | peroxidase 19, transcript variant X2",NC_026156.1,4620863,4623538,-,protein_coding
+LOC105175960,peroxidase 7,NC_026156.1,6286486,6287926,+,protein_coding
+LOC105176241,peroxidase 51,NC_026157.1,3162487,3164343,-,protein_coding
+LOC105176439,peroxidase 17,NC_026157.1,4388157,4390528,-,protein_coding
+LOC105177169,peroxidase 31,NC_026159.1,530850,532188,+,protein_coding
+LOC105177177,peroxidase 29,NC_026159.1,563733,565085,+,protein_coding
+LOC105177673,peroxidase 10,NC_026159.1,3188852,3191073,-,protein_coding
+LOC105177799,peroxidase 73,NC_026159.1,4027009,4029056,+,protein_coding
+LOC105178505,peroxidase 3,NC_026160.1,957325,959584,-,protein_coding
+LOC105178605,peroxidase 27-like,NC_026160.1,967250,970663,-,protein_coding
+LOC105178606,peroxidase 27-like,NC_026160.1,981195,991536,-,protein_coding
+LOC105178883,peroxidase 29,NW_011628044.1,436693,438571,-,protein_coding
+LOC105179251,"peroxidase 66, transcript variant X1 | peroxidase 66, transcript variant X2",NW_011628055.1,436206,437863,-,protein_coding
+LOC105179252,peroxidase 66,NW_011628055.1,439117,440989,-,protein_coding
+LOC105179284,peroxidase 12,NC_026146.1,4067865,4069707,-,protein_coding
+LOC110012114,peroxidase 4-like,NC_026150.1,5999248,6002541,-,protein_coding

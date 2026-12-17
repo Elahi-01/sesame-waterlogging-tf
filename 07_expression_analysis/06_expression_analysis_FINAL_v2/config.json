@@ -1,0 +1,12 @@
+{
+  "alpha": 0.05,
+  "lfc_cutoff": 1.0,
+  "interaction_lfc_cutoff": 1.0,
+  "low_count_min_count": 10,
+  "low_count_min_samples": 3,
+  "n_cpus": 2,
+  "top_n_heatmap": 30,
+  "expected_sample_count": 12,
+  "expected_replicates_per_group": 3,
+  "expected_tf_gene_count": 283
+}

@@ -1,0 +1,481 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="strongest_marker" attr.type="string" />
+  <key id="d5" for="edge" attr.name="strongest_rho" attr.type="double" />
+  <key id="d4" for="edge" attr.name="robust_edge_count" attr.type="long" />
+  <key id="d3" for="node" attr.name="biological_meaning" attr.type="string" />
+  <key id="d2" for="node" attr.name="gene_id" attr.type="string" />
+  <key id="d1" for="node" attr.name="family" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="SiWRKY012">
+      <data key="d0">TF</data>
+      <data key="d1">WRKY</data>
+      <data key="d2">LOC105156719</data>
+    </node>
+    <node id="SibZIP051">
+      <data key="d0">TF</data>
+      <data key="d1">bZIP</data>
+      <data key="d2">LOC105170948</data>
+    </node>
+    <node id="SiERF132">
+      <data key="d0">TF</data>
+      <data key="d1">ERF_AP2</data>
+      <data key="d2">LOC105177600</data>
+    </node>
+    <node id="SiERF137">
+      <data key="d0">TF</data>
+      <data key="d1">ERF_AP2</data>
+      <data key="d2">LOC105179201</data>
+    </node>
+    <node id="SiERF116">
+      <data key="d0">TF</data>
+      <data key="d1">ERF_AP2</data>
+      <data key="d2">LOC105173834</data>
+    </node>
+    <node id="SiERF075">
+      <data key="d0">TF</data>
+      <data key="d1">ERF_AP2</data>
+      <data key="d2">LOC105164363</data>
+    </node>
+    <node id="SiERF125">
+      <data key="d0">TF</data>
+      <data key="d1">ERF_AP2</data>
+      <data key="d2">LOC105176328</data>
+    </node>
+    <node id="SiWRKY015">
+      <data key="d0">TF</data>
+      <data key="d1">WRKY</data>
+      <data key="d2">LOC105158311</data>
+    </node>
+    <node id="SiWRKY027">
+      <data key="d0">TF</data>
+      <data key="d1">WRKY</data>
+      <data key="d2">LOC105163040</data>
+    </node>
+    <node id="SiWRKY028">
+      <data key="d0">TF</data>
+      <data key="d1">WRKY</data>
+      <data key="d2">LOC105163383</data>
+    </node>
+    <node id="SiWRKY046">
+      <data key="d0">TF</data>
+      <data key="d1">WRKY</data>
+      <data key="d2">LOC105168680</data>
+    </node>
+    <node id="SiWRKY003">
+      <data key="d0">TF</data>
+      <data key="d1">WRKY</data>
+      <data key="d2">LOC105156062</data>
+    </node>
+    <node id="SibZIP034">
+      <data key="d0">TF</data>
+      <data key="d1">bZIP</data>
+      <data key="d2">LOC105164593</data>
+    </node>
+    <node id="SibZIP045">
+      <data key="d0">TF</data>
+      <data key="d1">bZIP</data>
+      <data key="d2">LOC105167594</data>
+    </node>
+    <node id="SibZIP039">
+      <data key="d0">TF</data>
+      <data key="d1">bZIP</data>
+      <data key="d2">LOC105165863</data>
+    </node>
+    <node id="SibZIP050">
+      <data key="d0">TF</data>
+      <data key="d1">bZIP</data>
+      <data key="d2">LOC105170011</data>
+    </node>
+    <node id="SibZIP005">
+      <data key="d0">TF</data>
+      <data key="d1">bZIP</data>
+      <data key="d2">LOC105161689</data>
+    </node>
+    <node id="ADH">
+      <data key="d0">Marker_group</data>
+      <data key="d3">Anaerobic fermentation / hypoxia response</data>
+    </node>
+    <node id="PDC">
+      <data key="d0">Marker_group</data>
+      <data key="d3">Anaerobic fermentation / pyruvate decarboxylation</data>
+    </node>
+    <node id="SOD">
+      <data key="d0">Marker_group</data>
+      <data key="d3">ROS detoxification / superoxide removal</data>
+    </node>
+    <node id="APX">
+      <data key="d0">Marker_group</data>
+      <data key="d3">ROS detoxification / ascorbate-peroxidase pathway</data>
+    </node>
+    <node id="HSP">
+      <data key="d0">Marker_group</data>
+      <data key="d3">Protein protection / stress response</data>
+    </node>
+    <node id="PIP">
+      <data key="d0">Marker_group</data>
+      <data key="d3">Aquaporin-mediated water transport</data>
+    </node>
+    <edge source="SiWRKY012" target="ADH">
+      <data key="d4">1</data>
+      <data key="d5">-0.7178626459739169</data>
+      <data key="d6">LOC105159420</data>
+    </edge>
+    <edge source="SiWRKY012" target="PDC">
+      <data key="d4">1</data>
+      <data key="d5">0.9090909090909092</data>
+      <data key="d6">LOC105174592</data>
+    </edge>
+    <edge source="SiWRKY012" target="SOD">
+      <data key="d4">2</data>
+      <data key="d5">-0.8041958041958043</data>
+      <data key="d6">LOC105159637</data>
+    </edge>
+    <edge source="SiWRKY012" target="APX">
+      <data key="d4">2</data>
+      <data key="d5">-0.8881118881118882</data>
+      <data key="d6">LOC105155173</data>
+    </edge>
+    <edge source="SiWRKY012" target="HSP">
+      <data key="d4">4</data>
+      <data key="d5">-0.8111888111888113</data>
+      <data key="d6">LOC105161577</data>
+    </edge>
+    <edge source="SiWRKY012" target="PIP">
+      <data key="d4">7</data>
+      <data key="d5">-0.9440559440559443</data>
+      <data key="d6">LOC105160903</data>
+    </edge>
+    <edge source="SiERF132" target="APX">
+      <data key="d4">1</data>
+      <data key="d5">0.7132867132867133</data>
+      <data key="d6">LOC105155173</data>
+    </edge>
+    <edge source="SiERF132" target="PIP">
+      <data key="d4">1</data>
+      <data key="d5">0.7552447552447553</data>
+      <data key="d6">LOC105164080</data>
+    </edge>
+    <edge source="SiERF137" target="PDC">
+      <data key="d4">1</data>
+      <data key="d5">-0.8391608391608393</data>
+      <data key="d6">LOC105174592</data>
+    </edge>
+    <edge source="SiERF137" target="SOD">
+      <data key="d4">2</data>
+      <data key="d5">0.7132867132867133</data>
+      <data key="d6">LOC105168242</data>
+    </edge>
+    <edge source="SiERF137" target="APX">
+      <data key="d4">1</data>
+      <data key="d5">0.9510489510489512</data>
+      <data key="d6">LOC105155173</data>
+    </edge>
+    <edge source="SiERF137" target="HSP">
+      <data key="d4">2</data>
+      <data key="d5">0.7552447552447553</data>
+      <data key="d6">LOC105161577</data>
+    </edge>
+    <edge source="SiERF137" target="PIP">
+      <data key="d4">3</data>
+      <data key="d5">0.8671328671328673</data>
+      <data key="d6">LOC105173026</data>
+    </edge>
+    <edge source="SiERF116" target="ADH">
+      <data key="d4">3</data>
+      <data key="d5">-0.7972027972027973</data>
+      <data key="d6">LOC105178021</data>
+    </edge>
+    <edge source="SiERF116" target="PDC">
+      <data key="d4">1</data>
+      <data key="d5">-0.8181818181818183</data>
+      <data key="d6">LOC105174592</data>
+    </edge>
+    <edge source="SiERF116" target="SOD">
+      <data key="d4">4</data>
+      <data key="d5">0.8321678321678322</data>
+      <data key="d6">LOC105171443</data>
+    </edge>
+    <edge source="SiERF116" target="APX">
+      <data key="d4">3</data>
+      <data key="d5">-0.8321678321678322</data>
+      <data key="d6">LOC105174346</data>
+    </edge>
+    <edge source="SiERF116" target="HSP">
+      <data key="d4">35</data>
+      <data key="d5">-0.9426479189556485</data>
+      <data key="d6">LOC105155297</data>
+    </edge>
+    <edge source="SiERF116" target="PIP">
+      <data key="d4">7</data>
+      <data key="d5">0.8741258741258742</data>
+      <data key="d6">LOC105174310</data>
+    </edge>
+    <edge source="SiERF075" target="ADH">
+      <data key="d4">1</data>
+      <data key="d5">-0.7062937062937064</data>
+      <data key="d6">LOC105179807</data>
+    </edge>
+    <edge source="SiERF075" target="SOD">
+      <data key="d4">2</data>
+      <data key="d5">0.8881118881118882</data>
+      <data key="d6">LOC105159637</data>
+    </edge>
+    <edge source="SiERF075" target="APX">
+      <data key="d4">3</data>
+      <data key="d5">0.8461538461538463</data>
+      <data key="d6">LOC105155173</data>
+    </edge>
+    <edge source="SiERF075" target="HSP">
+      <data key="d4">31</data>
+      <data key="d5">-0.8951048951048951</data>
+      <data key="d6">LOC105174508</data>
+    </edge>
+    <edge source="SiERF075" target="PIP">
+      <data key="d4">7</data>
+      <data key="d5">0.8601398601398602</data>
+      <data key="d6">LOC105173026</data>
+    </edge>
+    <edge source="SiERF125" target="ADH">
+      <data key="d4">2</data>
+      <data key="d5">-0.8556342648982042</data>
+      <data key="d6">LOC105159420</data>
+    </edge>
+    <edge source="SiERF125" target="PDC">
+      <data key="d4">1</data>
+      <data key="d5">0.8111888111888113</data>
+      <data key="d6">LOC105174592</data>
+    </edge>
+    <edge source="SiERF125" target="SOD">
+      <data key="d4">3</data>
+      <data key="d5">-0.8041958041958043</data>
+      <data key="d6">LOC105168242</data>
+    </edge>
+    <edge source="SiERF125" target="APX">
+      <data key="d4">2</data>
+      <data key="d5">0.8321678321678322</data>
+      <data key="d6">LOC105170828</data>
+    </edge>
+    <edge source="SiERF125" target="HSP">
+      <data key="d4">3</data>
+      <data key="d5">0.7762237762237763</data>
+      <data key="d6">LOC105167107</data>
+    </edge>
+    <edge source="SiERF125" target="PIP">
+      <data key="d4">7</data>
+      <data key="d5">-0.8391608391608393</data>
+      <data key="d6">LOC105172689</data>
+    </edge>
+    <edge source="SiWRKY015" target="SOD">
+      <data key="d4">1</data>
+      <data key="d5">-0.7062937062937064</data>
+      <data key="d6">LOC105159637</data>
+    </edge>
+    <edge source="SiWRKY027" target="ADH">
+      <data key="d4">1</data>
+      <data key="d5">-0.7342657342657343</data>
+      <data key="d6">LOC105178021</data>
+    </edge>
+    <edge source="SiWRKY027" target="PDC">
+      <data key="d4">1</data>
+      <data key="d5">-0.8951048951048951</data>
+      <data key="d6">LOC105174592</data>
+    </edge>
+    <edge source="SiWRKY027" target="SOD">
+      <data key="d4">2</data>
+      <data key="d5">0.8951048951048951</data>
+      <data key="d6">LOC105168242</data>
+    </edge>
+    <edge source="SiWRKY027" target="APX">
+      <data key="d4">1</data>
+      <data key="d5">0.9160839160839163</data>
+      <data key="d6">LOC105155173</data>
+    </edge>
+    <edge source="SiWRKY027" target="HSP">
+      <data key="d4">7</data>
+      <data key="d5">0.8531468531468532</data>
+      <data key="d6">LOC105161577</data>
+    </edge>
+    <edge source="SiWRKY027" target="PIP">
+      <data key="d4">3</data>
+      <data key="d5">0.8671328671328673</data>
+      <data key="d6">LOC105160903</data>
+    </edge>
+    <edge source="SiWRKY028" target="ADH">
+      <data key="d4">2</data>
+      <data key="d5">-0.7272727272727274</data>
+      <data key="d6">LOC105178021</data>
+    </edge>
+    <edge source="SiWRKY028" target="PDC">
+      <data key="d4">1</data>
+      <data key="d5">-0.9090909090909092</data>
+      <data key="d6">LOC105174592</data>
+    </edge>
+    <edge source="SiWRKY028" target="SOD">
+      <data key="d4">3</data>
+      <data key="d5">0.7832167832167832</data>
+      <data key="d6">LOC105168242</data>
+    </edge>
+    <edge source="SiWRKY028" target="APX">
+      <data key="d4">2</data>
+      <data key="d5">0.8391608391608393</data>
+      <data key="d6">LOC105155173</data>
+    </edge>
+    <edge source="SiWRKY028" target="HSP">
+      <data key="d4">29</data>
+      <data key="d5">-0.8701365405744448</data>
+      <data key="d6">LOC105155297</data>
+    </edge>
+    <edge source="SiWRKY028" target="PIP">
+      <data key="d4">8</data>
+      <data key="d5">0.9510489510489512</data>
+      <data key="d6">LOC105160903</data>
+    </edge>
+    <edge source="SiWRKY046" target="SOD">
+      <data key="d4">1</data>
+      <data key="d5">-0.7692307692307694</data>
+      <data key="d6">LOC105159637</data>
+    </edge>
+    <edge source="SiWRKY046" target="HSP">
+      <data key="d4">3</data>
+      <data key="d5">-0.7412587412587414</data>
+      <data key="d6">LOC105161577</data>
+    </edge>
+    <edge source="SiWRKY003" target="ADH">
+      <data key="d4">2</data>
+      <data key="d5">0.8041958041958043</data>
+      <data key="d6">LOC105178021</data>
+    </edge>
+    <edge source="SiWRKY003" target="PDC">
+      <data key="d4">1</data>
+      <data key="d5">0.8251748251748254</data>
+      <data key="d6">LOC105174592</data>
+    </edge>
+    <edge source="SiWRKY003" target="SOD">
+      <data key="d4">3</data>
+      <data key="d5">-0.8531468531468532</data>
+      <data key="d6">LOC105168242</data>
+    </edge>
+    <edge source="SiWRKY003" target="APX">
+      <data key="d4">1</data>
+      <data key="d5">-0.8461538461538463</data>
+      <data key="d6">LOC105155173</data>
+    </edge>
+    <edge source="SiWRKY003" target="HSP">
+      <data key="d4">5</data>
+      <data key="d5">0.8121274378694818</data>
+      <data key="d6">LOC105155297</data>
+    </edge>
+    <edge source="SiWRKY003" target="PIP">
+      <data key="d4">7</data>
+      <data key="d5">-0.8181818181818183</data>
+      <data key="d6">LOC105160903</data>
+    </edge>
+    <edge source="SibZIP034" target="PIP">
+      <data key="d4">5</data>
+      <data key="d5">0.8181818181818183</data>
+      <data key="d6">LOC105164080</data>
+    </edge>
+    <edge source="SibZIP045" target="SOD">
+      <data key="d4">4</data>
+      <data key="d5">-0.8881118881118882</data>
+      <data key="d6">LOC105159637</data>
+    </edge>
+    <edge source="SibZIP045" target="APX">
+      <data key="d4">2</data>
+      <data key="d5">-0.7692307692307694</data>
+      <data key="d6">LOC105164521</data>
+    </edge>
+    <edge source="SibZIP045" target="HSP">
+      <data key="d4">27</data>
+      <data key="d5">0.8951048951048951</data>
+      <data key="d6">LOC105174508</data>
+    </edge>
+    <edge source="SibZIP045" target="PIP">
+      <data key="d4">6</data>
+      <data key="d5">-0.8391608391608393</data>
+      <data key="d6">LOC105160904</data>
+    </edge>
+    <edge source="SibZIP039" target="ADH">
+      <data key="d4">1</data>
+      <data key="d5">-0.7342657342657343</data>
+      <data key="d6">LOC105178021</data>
+    </edge>
+    <edge source="SibZIP039" target="SOD">
+      <data key="d4">2</data>
+      <data key="d5">0.8391608391608393</data>
+      <data key="d6">LOC105159637</data>
+    </edge>
+    <edge source="SibZIP039" target="APX">
+      <data key="d4">2</data>
+      <data key="d5">0.8041958041958043</data>
+      <data key="d6">LOC105155173</data>
+    </edge>
+    <edge source="SibZIP039" target="HSP">
+      <data key="d4">5</data>
+      <data key="d5">-0.8846388162506856</data>
+      <data key="d6">LOC105155297</data>
+    </edge>
+    <edge source="SibZIP039" target="PIP">
+      <data key="d4">4</data>
+      <data key="d5">0.7622377622377624</data>
+      <data key="d6">LOC105173026</data>
+    </edge>
+    <edge source="SibZIP050" target="ADH">
+      <data key="d4">2</data>
+      <data key="d5">-0.8321678321678322</data>
+      <data key="d6">LOC105178021</data>
+    </edge>
+    <edge source="SibZIP050" target="PDC">
+      <data key="d4">1</data>
+      <data key="d5">-0.8951048951048951</data>
+      <data key="d6">LOC105174592</data>
+    </edge>
+    <edge source="SibZIP050" target="SOD">
+      <data key="d4">2</data>
+      <data key="d5">0.7692307692307694</data>
+      <data key="d6">LOC105168242</data>
+    </edge>
+    <edge source="SibZIP050" target="APX">
+      <data key="d4">2</data>
+      <data key="d5">-0.7762237762237763</data>
+      <data key="d6">LOC105170828</data>
+    </edge>
+    <edge source="SibZIP050" target="HSP">
+      <data key="d4">3</data>
+      <data key="d5">-0.7342657342657343</data>
+      <data key="d6">LOC105164435</data>
+    </edge>
+    <edge source="SibZIP050" target="PIP">
+      <data key="d4">9</data>
+      <data key="d5">0.8321678321678322</data>
+      <data key="d6">LOC105172689</data>
+    </edge>
+    <edge source="SibZIP005" target="ADH">
+      <data key="d4">1</data>
+      <data key="d5">0.8193785757076022</data>
+      <data key="d6">LOC105159420</data>
+    </edge>
+    <edge source="SibZIP005" target="PDC">
+      <data key="d4">1</data>
+      <data key="d5">-0.8391608391608393</data>
+      <data key="d6">LOC105174592</data>
+    </edge>
+    <edge source="SibZIP005" target="APX">
+      <data key="d4">3</data>
+      <data key="d5">-0.8181818181818183</data>
+      <data key="d6">LOC105170828</data>
+    </edge>
+    <edge source="SibZIP005" target="HSP">
+      <data key="d4">5</data>
+      <data key="d5">0.7762237762237763</data>
+      <data key="d6">LOC105161577</data>
+    </edge>
+    <edge source="SibZIP005" target="PIP">
+      <data key="d4">7</data>
+      <data key="d5">0.8601398601398602</data>
+      <data key="d6">LOC105173026</data>
+    </edge>
+  </graph>
+</graphml>

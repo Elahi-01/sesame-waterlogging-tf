@@ -1,0 +1,2 @@
+Inputs are copied from the user's completed FINAL expression analysis, completed FINAL hybrid ML analysis, and uploaded NCBI Sesamum indicum GFF annotation.
+No DNA/CDS/protein FASTA is required for this marker-support analysis.

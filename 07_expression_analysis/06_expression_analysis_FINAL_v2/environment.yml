@@ -1,0 +1,13 @@
+name: sesame_expression_final
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - pydeseq2==0.5.4
+      - pandas>=2.2.0
+      - numpy>=2.0.0
+      - matplotlib>=3.9.0
+      - scikit-learn>=1.4.0
+      - scipy>=1.12.0

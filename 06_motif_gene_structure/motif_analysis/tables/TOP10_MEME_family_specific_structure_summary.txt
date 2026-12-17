@@ -1,0 +1,22 @@
+Top 10 MEME motif conservation and family-specific structure summary
+===========================================================================
+
+bZIP: 67 sesame proteins were analysed, and the top 10 MEME motifs were retained for structural comparison.
+Core/highly conserved motifs: Motif1 (100.00%), Motif5 (98.51%).
+Additional conserved motifs: Motif7 (50.75%).
+Low-frequency/accessory motifs: Motif2 (17.91%), Motif3 (17.91%), Motif4 (17.91%), Motif6 (11.94%), Motif8 (19.40%), Motif9 (14.93%), Motif10 (11.94%).
+The presence of shared motifs across most members indicates conserved family-level structure, while variable motif combinations suggest subgroup-specific diversification.
+
+WRKY: 76 sesame proteins were analysed, and the top 10 MEME motifs were retained for structural comparison.
+Core/highly conserved motifs: Motif1 (100.00%), Motif2 (98.68%), Motif10 (97.37%).
+Additional conserved motifs: Motif4 (50.00%).
+Low-frequency/accessory motifs: Motif3 (17.11%), Motif5 (19.74%), Motif6 (18.42%), Motif7 (19.74%), Motif8 (14.47%), Motif9 (5.26%).
+The presence of shared motifs across most members indicates conserved family-level structure, while variable motif combinations suggest subgroup-specific diversification.
+
+ERF_AP2: 140 sesame proteins were analysed, and the top 10 MEME motifs were retained for structural comparison.
+Core/highly conserved motifs: Motif1 (100.00%), Motif2 (97.86%), Motif4 (92.86%), Motif5 (93.57%).
+Low-frequency/accessory motifs: Motif3 (17.86%), Motif6 (10.00%), Motif7 (15.71%), Motif8 (5.00%), Motif9 (15.71%), Motif10 (7.86%).
+The presence of shared motifs across most members indicates conserved family-level structure, while variable motif combinations suggest subgroup-specific diversification.
+
+Interpretation note:
+Highly conserved motifs likely represent core structural or DNA-binding related features of each transcription factor family. Moderately conserved or low-frequency motifs may indicate subgroup-specific functional divergence among sesame TF proteins.

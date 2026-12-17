@@ -1,0 +1,7 @@
+metric,value
+samples,12
+genes_before_filter,25907
+genes_after_filter,20861
+genes_removed,5046
+min_count,10
+min_samples,3

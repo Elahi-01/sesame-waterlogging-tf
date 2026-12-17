@@ -1,0 +1,579 @@
+#Batch CD-search tool	NIH/NLM/NCBI
+#cdsid	QM3-qcdsearch-1EAFC55B6C22FAD8-180BD037AE1DFDEC
+#datatype	hitsConcise Results
+#status	0
+#Start time	2026-06-15T02:37:53	Run time	0:00:03:03
+#status	success
+
+Query	Hit type	PSSM-ID	From	To	E-Value	Bitscore	Accession	Short name	Incomplete	Superfamily
+Q#1 - >XP_011069597.1 transcription factor HY5 [Sesamum indicum]	specific	269852	87	138	1.74779e-18	74.1478	cd14704	bZIP_HY5-like	 - 	cl21462
+Q#2 - >XP_011069985.1 ABSCISIC ACID-INSENSITIVE 5-like protein 2 [Sesamum indicum]	specific	269855	265	313	4.25773e-25	95.4576	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#3 - >XP_011073675.1 basic leucine zipper 4 [Sesamum indicum]	specific	269850	82	131	6.58988e-19	76.0333	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#3 - >XP_011073675.1 basic leucine zipper 4 [Sesamum indicum]	superfamily	215187	24	99	0.00032674	40.7454	cl33466	PLN02328 superfamily	C	 - 
+Q#4 - >XP_011073882.1 probable transcription factor PosF21 [Sesamum indicum]	specific	269851	231	280	3.57313e-23	91.4824	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#4 - >XP_011073882.1 probable transcription factor PosF21 [Sesamum indicum]	superfamily	461455	255	310	0.000111865	43.8608	cl25919	HAP1_N superfamily	N	 - 
+Q#5 - >XP_011074053.1 bZIP transcription factor 60 [Sesamum indicum]	specific	269852	184	235	8.17956e-15	67.9846	cd14704	bZIP_HY5-like	 - 	cl21462
+Q#6 - >XP_011074426.1 bZIP transcription factor 23 [Sesamum indicum]	specific	269855	355	409	3.3593e-27	102.776	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#7 - >XP_011074427.1 bZIP transcription factor 23 [Sesamum indicum]	specific	269855	355	409	3.3593e-27	102.776	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#8 - >XP_011074593.1 bZIP transcription factor 16 [Sesamum indicum]	specific	406895	136	262	7.33044e-54	175.053	pfam16596	MFMR_assoc	 - 	cl24974
+Q#8 - >XP_011074593.1 bZIP transcription factor 16 [Sesamum indicum]	specific	400228	1	97	3.25061e-34	122.468	pfam07777	MFMR	 - 	cl06693
+Q#8 - >XP_011074593.1 bZIP transcription factor 16 [Sesamum indicum]	specific	197664	304	368	3.54112e-25	97.2495	smart00338	BRLZ	 - 	cl21462
+Q#9 - >XP_011074646.1 transcription factor RF2b [Sesamum indicum]	specific	269851	319	369	2.33934e-23	92.2528	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#9 - >XP_011074646.1 transcription factor RF2b [Sesamum indicum]	superfamily	274008	287	416	9.15218e-07	51.5959	cl37069	SMC_prok_B superfamily	NC	 - 
+Q#10 - >XP_011074987.2 bZIP transcription factor 44-like [Sesamum indicum]	specific	269850	6	56	3.76244e-13	59.855	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#11 - >XP_011075008.1 LOW QUALITY PROTEIN: transcription factor VIP1-like, partial [Sesamum indicum]	specific	269851	154	203	3.82103e-23	88.4008	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#11 - >XP_011075008.1 LOW QUALITY PROTEIN: transcription factor VIP1-like, partial [Sesamum indicum]	specific	442308	178	243	1.57017e-05	41.8811	COG3074	ZapB	C	cl43780
+Q#12 - >XP_011075176.1 bZIP transcription factor TGA10 [Sesamum indicum]	specific	464092	305	379	6.00661e-37	130.737	pfam14144	DOG1	 - 	cl16653
+Q#12 - >XP_011075176.1 bZIP transcription factor TGA10 [Sesamum indicum]	specific	269856	215	267	2.0351e-22	90.0511	cd14708	bZIP_HBP1b-like	 - 	cl21462
+Q#13 - >XP_011075425.1 transcription factor TGA2.3 isoform X1 [Sesamum indicum]	specific	464092	265	339	1.12407e-38	134.589	pfam14144	DOG1	 - 	cl16653
+Q#13 - >XP_011075425.1 transcription factor TGA2.3 isoform X1 [Sesamum indicum]	specific	269856	183	235	6.46937e-23	91.2067	cd14708	bZIP_HBP1b-like	 - 	cl21462
+Q#14 - >XP_011075426.1 TGACG-sequence-specific DNA-binding protein TGA-2.1 isoform X3 [Sesamum indicum]	specific	464092	265	339	3.69899e-40	138.055	pfam14144	DOG1	 - 	cl16653
+Q#14 - >XP_011075426.1 TGACG-sequence-specific DNA-binding protein TGA-2.1 isoform X3 [Sesamum indicum]	specific	269856	183	235	1.00412e-24	96.2143	cd14708	bZIP_HBP1b-like	 - 	cl21462
+Q#15 - >XP_011075851.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	126	200	3.39565e-38	130.351	pfam14144	DOG1	 - 	cl16653
+Q#15 - >XP_011075851.1 transcription factor TGA2.2 [Sesamum indicum]	superfamily	473870	44	96	2.37668e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#16 - >XP_011075852.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	126	200	3.39565e-38	130.351	pfam14144	DOG1	 - 	cl16653
+Q#16 - >XP_011075852.1 transcription factor TGA2.2 [Sesamum indicum]	superfamily	473870	44	96	2.37668e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#17 - >XP_011075853.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	126	200	3.39565e-38	130.351	pfam14144	DOG1	 - 	cl16653
+Q#17 - >XP_011075853.1 transcription factor TGA2.2 [Sesamum indicum]	superfamily	473870	44	96	2.37668e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#18 - >XP_011075855.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	126	200	3.39565e-38	130.351	pfam14144	DOG1	 - 	cl16653
+Q#18 - >XP_011075855.1 transcription factor TGA2.2 [Sesamum indicum]	superfamily	473870	44	96	2.37668e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#19 - >XP_011075856.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	126	200	3.39565e-38	130.351	pfam14144	DOG1	 - 	cl16653
+Q#19 - >XP_011075856.1 transcription factor TGA2.2 [Sesamum indicum]	superfamily	473870	44	96	2.37668e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#20 - >XP_011075857.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	126	200	3.39565e-38	130.351	pfam14144	DOG1	 - 	cl16653
+Q#20 - >XP_011075857.1 transcription factor TGA2.2 [Sesamum indicum]	superfamily	473870	44	96	2.37668e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#21 - >XP_011075979.1 basic leucine zipper 9-like [Sesamum indicum]	specific	269850	169	219	1.31397e-06	44.8322	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#22 - >XP_011076587.1 transcription factor RF2b [Sesamum indicum]	specific	269851	156	205	1.01404e-22	89.5564	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#22 - >XP_011076587.1 transcription factor RF2b [Sesamum indicum]	superfamily	442308	180	245	0.00917638	34.9475	cl43780	ZapB superfamily	C	 - 
+Q#23 - >XP_011076864.1 uncharacterized protein At4g06598 isoform X1 [Sesamum indicum]	specific	269851	185	229	1.45346e-12	61.4368	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#24 - >XP_011076865.1 uncharacterized protein At4g06598 isoform X1 [Sesamum indicum]	specific	269851	185	229	1.45346e-12	61.4368	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#25 - >XP_011076866.1 uncharacterized protein At4g06598 isoform X1 [Sesamum indicum]	specific	269851	185	229	1.45346e-12	61.4368	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#26 - >XP_011076867.1 uncharacterized protein At4g06598 isoform X1 [Sesamum indicum]	specific	269851	185	229	1.45346e-12	61.4368	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#27 - >XP_011076869.1 uncharacterized protein LOC105161014 isoform X3 [Sesamum indicum]	specific	269851	152	196	3.3336e-12	59.896	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#28 - >XP_011077152.1 transcription factor HBP-1b(c38)-like [Sesamum indicum]	specific	464092	273	347	9.84264e-36	126.885	pfam14144	DOG1	 - 	cl16653
+Q#28 - >XP_011077152.1 transcription factor HBP-1b(c38)-like [Sesamum indicum]	specific	269856	189	241	4.17703e-20	83.5027	cd14708	bZIP_HBP1b-like	 - 	cl21462
+Q#29 - >XP_011077776.1 basic leucine zipper 43 [Sesamum indicum]	specific	269850	84	135	3.85539e-20	79.5001	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#30 - >XP_011077881.1 uncharacterized protein LOC105161771 isoform X1 [Sesamum indicum]	specific	269850	125	171	4.04829e-08	49.4546	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#31 - >XP_011077882.1 uncharacterized protein LOC105161771 isoform X3 [Sesamum indicum]	specific	269850	47	93	6.05744e-08	48.6842	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#32 - >XP_011077885.1 uncharacterized protein LOC105161771 isoform X4 [Sesamum indicum]	specific	269850	44	90	1.49025e-08	50.225	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#33 - >XP_011078853.1 bZIP transcription factor TGA10 [Sesamum indicum]	specific	464092	327	401	8.44915e-35	125.344	pfam14144	DOG1	 - 	cl16653
+Q#33 - >XP_011078853.1 bZIP transcription factor TGA10 [Sesamum indicum]	specific	269856	236	288	8.50836e-21	85.8139	cd14708	bZIP_HBP1b-like	 - 	cl21462
+Q#34 - >XP_011079069.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	265	339	9.1419e-37	129.581	pfam14144	DOG1	 - 	cl16653
+Q#34 - >XP_011079069.1 transcription factor TGA2.2 [Sesamum indicum]	specific	269856	183	235	1.6504e-21	87.3547	cd14708	bZIP_HBP1b-like	 - 	cl21462
+Q#35 - >XP_011079088.1 bZIP transcription factor 17 [Sesamum indicum]	specific	269852	288	339	2.06184e-21	87.6298	cd14704	bZIP_HY5-like	 - 	cl21462
+Q#36 - >XP_011079132.1 ABSCISIC ACID-INSENSITIVE 5-like protein 2 [Sesamum indicum]	specific	269855	263	308	3.75404e-25	95.8428	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#37 - >XP_011079554.1 bZIP transcription factor 53 [Sesamum indicum]	specific	269850	18	68	1.97641e-18	73.3369	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#38 - >XP_011080483.1 ABSCISIC ACID-INSENSITIVE 5-like protein 2 [Sesamum indicum]	specific	269855	199	236	8.50248e-14	64.2564	cd14707	bZIP_plant_BZIP46	C	cl21462
+Q#39 - >XP_011080484.1 ABSCISIC ACID-INSENSITIVE 5-like protein 2 [Sesamum indicum]	specific	269855	199	236	8.50248e-14	64.2564	cd14707	bZIP_plant_BZIP46	C	cl21462
+Q#40 - >XP_011080726.1 uncharacterized protein LOC105163901 [Sesamum indicum]	specific	269851	102	149	6.16826e-11	56.8144	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#41 - >XP_011081579.1 transcription factor HY5 isoform X1 [Sesamum indicum]	specific	269852	88	139	1.61864e-17	71.4514	cd14704	bZIP_HY5-like	 - 	cl21462
+Q#42 - >XP_011082101.2 basic leucine zipper 9 [Sesamum indicum]	superfamily	473870	155	205	3.20745e-05	40.595	cl21462	bZIP superfamily	 - 	 - 
+Q#43 - >XP_011082307.1 bZIP transcription factor 16-like isoform X1 [Sesamum indicum]	specific	406895	139	273	1.61475e-50	166.193	pfam16596	MFMR_assoc	 - 	cl24974
+Q#43 - >XP_011082307.1 bZIP transcription factor 16-like isoform X1 [Sesamum indicum]	specific	400228	1	100	1.95524e-32	117.46	pfam07777	MFMR	 - 	cl06693
+Q#43 - >XP_011082307.1 bZIP transcription factor 16-like isoform X1 [Sesamum indicum]	specific	197664	306	370	1.34292e-26	101.101	smart00338	BRLZ	 - 	cl21462
+Q#44 - >XP_011082308.1 bZIP transcription factor 16-like isoform X1 [Sesamum indicum]	specific	406895	139	273	1.61475e-50	166.193	pfam16596	MFMR_assoc	 - 	cl24974
+Q#44 - >XP_011082308.1 bZIP transcription factor 16-like isoform X1 [Sesamum indicum]	specific	400228	1	100	1.95524e-32	117.46	pfam07777	MFMR	 - 	cl06693
+Q#44 - >XP_011082308.1 bZIP transcription factor 16-like isoform X1 [Sesamum indicum]	specific	197664	306	370	1.34292e-26	101.101	smart00338	BRLZ	 - 	cl21462
+Q#45 - >XP_011082309.1 bZIP transcription factor 16-like isoform X1 [Sesamum indicum]	specific	406895	139	273	1.61475e-50	166.193	pfam16596	MFMR_assoc	 - 	cl24974
+Q#45 - >XP_011082309.1 bZIP transcription factor 16-like isoform X1 [Sesamum indicum]	specific	400228	1	100	1.95524e-32	117.46	pfam07777	MFMR	 - 	cl06693
+Q#45 - >XP_011082309.1 bZIP transcription factor 16-like isoform X1 [Sesamum indicum]	specific	197664	306	370	1.34292e-26	101.101	smart00338	BRLZ	 - 	cl21462
+Q#46 - >XP_011082310.1 bZIP transcription factor 16-like isoform X2 [Sesamum indicum]	specific	406895	136	270	2.42864e-50	165.808	pfam16596	MFMR_assoc	 - 	cl24974
+Q#46 - >XP_011082310.1 bZIP transcription factor 16-like isoform X2 [Sesamum indicum]	specific	400228	1	97	6.00367e-34	121.698	pfam07777	MFMR	 - 	cl06693
+Q#46 - >XP_011082310.1 bZIP transcription factor 16-like isoform X2 [Sesamum indicum]	specific	197664	303	367	1.29333e-26	101.101	smart00338	BRLZ	 - 	cl21462
+Q#47 - >XP_011082422.1 bZIP transcription factor 53-like [Sesamum indicum]	specific	269850	18	68	4.04532e-19	74.8777	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#48 - >XP_011082729.1 basic leucine zipper 61 [Sesamum indicum]	specific	269851	176	226	9.39142e-23	88.786	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#49 - >XP_011083495.1 transcription factor VIP1 isoform X2 [Sesamum indicum]	specific	269851	319	370	2.55794e-21	86.86	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#49 - >XP_011083495.1 transcription factor VIP1 isoform X2 [Sesamum indicum]	superfamily	179385	307	422	0.000306035	43.4902	cl32023	PRK02224 superfamily	N	 - 
+Q#50 - >XP_011083496.1 transcription factor VIP1 isoform X1 [Sesamum indicum]	specific	269851	319	370	2.55794e-21	86.86	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#50 - >XP_011083496.1 transcription factor VIP1 isoform X1 [Sesamum indicum]	superfamily	179385	307	422	0.000306035	43.4902	cl32023	PRK02224 superfamily	N	 - 
+Q#51 - >XP_011083621.1 bZIP transcription factor 44 [Sesamum indicum]	specific	269850	31	81	5.85571e-19	75.2629	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#51 - >XP_011083621.1 bZIP transcription factor 44 [Sesamum indicum]	superfamily	460040	14	116	0.000161561	40.8669	cl20213	Vinculin superfamily	C	 - 
+Q#52 - >XP_011083869.1 bZIP transcription factor 23 [Sesamum indicum]	specific	269855	357	411	4.59926e-25	96.9984	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#53 - >XP_011083870.1 bZIP transcription factor 23 [Sesamum indicum]	specific	269855	357	411	4.59926e-25	96.9984	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#54 - >XP_011084590.1 transcription factor TGA2.3-like [Sesamum indicum]	specific	464092	126	200	1.15439e-36	126.499	pfam14144	DOG1	 - 	cl16653
+Q#54 - >XP_011084590.1 transcription factor TGA2.3-like [Sesamum indicum]	superfamily	473870	44	96	6.42529e-19	78.8803	cl21462	bZIP superfamily	 - 	 - 
+Q#55 - >XP_011084822.1 transcription factor RF2b [Sesamum indicum]	specific	269851	153	202	1.39386e-22	89.1712	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#55 - >XP_011084822.1 transcription factor RF2b [Sesamum indicum]	superfamily	461677	162	261	0.00143272	40.4945	cl37733	MAD superfamily	NC	 - 
+Q#56 - >XP_011085668.1 basic leucine zipper 43-like [Sesamum indicum]	specific	269850	74	124	8.58153e-17	70.2553	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#57 - >XP_011087814.1 G-box-binding factor 4 [Sesamum indicum]	specific	269855	170	217	2.81208e-20	81.2052	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#58 - >XP_011088250.1 bZIP transcription factor 23-like [Sesamum indicum]	specific	269855	349	398	9.37332e-23	90.45	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#59 - >XP_011088251.1 bZIP transcription factor 23-like [Sesamum indicum]	specific	269855	349	398	9.37332e-23	90.45	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#60 - >XP_011088252.1 bZIP transcription factor 23-like [Sesamum indicum]	specific	269855	349	398	9.37332e-23	90.45	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#61 - >XP_011088545.1 uncharacterized protein LOC105169746 [Sesamum indicum]	specific	269851	428	479	5.22677e-24	94.9492	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#61 - >XP_011088545.1 uncharacterized protein LOC105169746 [Sesamum indicum]	specific	443500	437	545	0.000384493	42.967	COG4372	COG4372	NC	cl34756
+Q#62 - >XP_011088546.1 uncharacterized protein LOC105169746 [Sesamum indicum]	specific	269851	428	479	5.22677e-24	94.9492	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#62 - >XP_011088546.1 uncharacterized protein LOC105169746 [Sesamum indicum]	specific	443500	437	545	0.000384493	42.967	COG4372	COG4372	NC	cl34756
+Q#63 - >XP_011088608.1 basic leucine zipper 23 isoform X2 [Sesamum indicum]	specific	197664	102	168	4.99646e-13	62.5815	smart00338	BRLZ	 - 	cl21462
+Q#64 - >XP_011088884.1 transcription factor TGA9 isoform X2 [Sesamum indicum]	specific	464092	264	338	5.25749e-40	138.826	pfam14144	DOG1	 - 	cl16653
+Q#64 - >XP_011088884.1 transcription factor TGA9 isoform X2 [Sesamum indicum]	superfamily	473870	183	229	2.65822e-19	81.1915	cl21462	bZIP superfamily	 - 	 - 
+Q#64 - >XP_011088884.1 transcription factor TGA9 isoform X2 [Sesamum indicum]	superfamily	223039	95	199	0.00548358	39.3841	cl33723	PHA03307 superfamily	NC	 - 
+Q#65 - >XP_011090204.1 ABSCISIC ACID-INSENSITIVE 5-like protein 2 isoform X1 [Sesamum indicum]	specific	269855	199	237	8.20879e-15	66.9528	cd14707	bZIP_plant_BZIP46	C	cl21462
+Q#66 - >XP_011090205.1 ABSCISIC ACID-INSENSITIVE 5-like protein 6 isoform X2 [Sesamum indicum]	specific	269855	199	241	5.22456e-17	72.3456	cd14707	bZIP_plant_BZIP46	C	cl21462
+Q#67 - >XP_011090206.1 ABSCISIC ACID-INSENSITIVE 5-like protein 3 isoform X3 [Sesamum indicum]	specific	269855	162	200	2.97334e-14	65.0268	cd14707	bZIP_plant_BZIP46	C	cl21462
+Q#68 - >XP_011090207.1 ABSCISIC ACID-INSENSITIVE 5-like protein 3 isoform X4 [Sesamum indicum]	specific	269855	161	199	2.77498e-14	65.0268	cd14707	bZIP_plant_BZIP46	C	cl21462
+Q#69 - >XP_011090575.1 transcription factor TGA1 [Sesamum indicum]	specific	464092	162	236	5.08605e-32	114.943	pfam14144	DOG1	 - 	cl16653
+Q#69 - >XP_011090575.1 transcription factor TGA1 [Sesamum indicum]	superfamily	473870	77	129	3.6531e-18	77.3395	cl21462	bZIP superfamily	 - 	 - 
+Q#70 - >XP_011090576.1 transcription factor TGA1 [Sesamum indicum]	specific	464092	162	236	5.08605e-32	114.943	pfam14144	DOG1	 - 	cl16653
+Q#70 - >XP_011090576.1 transcription factor TGA1 [Sesamum indicum]	superfamily	473870	77	129	3.6531e-18	77.3395	cl21462	bZIP superfamily	 - 	 - 
+Q#71 - >XP_011091638.1 probable transcription factor PosF21 [Sesamum indicum]	specific	269851	233	282	1.43383e-24	95.3344	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#71 - >XP_011091638.1 probable transcription factor PosF21 [Sesamum indicum]	superfamily	461455	257	312	0.000865598	41.1644	cl25919	HAP1_N superfamily	N	 - 
+Q#72 - >XP_011091639.1 probable transcription factor PosF21 [Sesamum indicum]	specific	269851	233	282	1.43383e-24	95.3344	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#72 - >XP_011091639.1 probable transcription factor PosF21 [Sesamum indicum]	superfamily	461455	257	312	0.000865598	41.1644	cl25919	HAP1_N superfamily	N	 - 
+Q#73 - >XP_011091948.1 light-inducible protein CPRF2 [Sesamum indicum]	specific	403631	293	416	8.59248e-48	159.582	pfam12498	bZIP_C	 - 	cl13879
+Q#73 - >XP_011091948.1 light-inducible protein CPRF2 [Sesamum indicum]	specific	269850	227	278	1.44715e-05	42.1358	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#74 - >XP_011092972.1 basic leucine zipper 19 isoform X1 [Sesamum indicum]	specific	462244	107	160	6.45847e-12	59.1517	pfam07716	bZIP_2	 - 	cl47987
+Q#75 - >XP_011092973.1 basic leucine zipper 19 isoform X1 [Sesamum indicum]	specific	462244	107	160	6.45847e-12	59.1517	pfam07716	bZIP_2	 - 	cl47987
+Q#76 - >XP_011092974.1 basic leucine zipper 19 isoform X2 [Sesamum indicum]	specific	462244	107	160	6.27744e-12	59.1517	pfam07716	bZIP_2	 - 	cl47987
+Q#77 - >XP_011093351.1 common plant regulatory factor 1 isoform X1 [Sesamum indicum]	specific	400228	1	100	3.37292e-44	148.662	pfam07777	MFMR	 - 	cl06693
+Q#77 - >XP_011093351.1 common plant regulatory factor 1 isoform X1 [Sesamum indicum]	specific	197664	263	327	5.28242e-22	88.7751	smart00338	BRLZ	 - 	cl21462
+Q#77 - >XP_011093351.1 common plant regulatory factor 1 isoform X1 [Sesamum indicum]	superfamily	406895	119	246	3.80263e-06	46.0111	cl24974	MFMR_assoc superfamily	 - 	 - 
+Q#78 - >XP_011093357.1 common plant regulatory factor 1 isoform X3 [Sesamum indicum]	specific	400228	1	92	3.82993e-45	150.973	pfam07777	MFMR	 - 	cl06693
+Q#78 - >XP_011093357.1 common plant regulatory factor 1 isoform X3 [Sesamum indicum]	specific	197664	255	319	6.03228e-22	88.3899	smart00338	BRLZ	 - 	cl21462
+Q#78 - >XP_011093357.1 common plant regulatory factor 1 isoform X3 [Sesamum indicum]	superfamily	406895	111	238	5.61252e-06	45.6259	cl24974	MFMR_assoc superfamily	 - 	 - 
+Q#79 - >XP_011093363.1 common plant regulatory factor 1 isoform X5 [Sesamum indicum]	specific	400228	1	59	1.07882e-29	109.756	pfam07777	MFMR	N	cl06693
+Q#79 - >XP_011093363.1 common plant regulatory factor 1 isoform X5 [Sesamum indicum]	specific	197664	222	286	1.05245e-21	87.2343	smart00338	BRLZ	 - 	cl21462
+Q#79 - >XP_011093363.1 common plant regulatory factor 1 isoform X5 [Sesamum indicum]	superfamily	406895	78	205	2.72406e-06	46.3963	cl24974	MFMR_assoc superfamily	 - 	 - 
+Q#80 - >XP_011094355.1 protein ABSCISIC ACID-INSENSITIVE 5 [Sesamum indicum]	specific	269855	314	368	1.37992e-22	89.6796	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#81 - >XP_011094356.1 protein ABSCISIC ACID-INSENSITIVE 5 [Sesamum indicum]	specific	269855	314	368	1.37992e-22	89.6796	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#82 - >XP_011097214.1 G-box-binding factor 1-like isoform X1 [Sesamum indicum]	specific	400228	1	97	1.28948e-44	148.662	pfam07777	MFMR	 - 	cl06693
+Q#82 - >XP_011097214.1 G-box-binding factor 1-like isoform X1 [Sesamum indicum]	specific	197664	265	329	1.928e-28	105.339	smart00338	BRLZ	 - 	cl21462
+Q#82 - >XP_011097214.1 G-box-binding factor 1-like isoform X1 [Sesamum indicum]	superfamily	406895	118	235	7.25922e-08	51.0187	cl24974	MFMR_assoc superfamily	 - 	 - 
+Q#83 - >XP_011097215.1 G-box-binding factor 1-like isoform X2 [Sesamum indicum]	specific	197664	194	258	7.7884e-27	99.5607	smart00338	BRLZ	 - 	cl21462
+Q#83 - >XP_011097215.1 G-box-binding factor 1-like isoform X2 [Sesamum indicum]	superfamily	400228	1	26	1.08499e-13	65.4585	cl06693	MFMR superfamily	N	 - 
+Q#83 - >XP_011097215.1 G-box-binding factor 1-like isoform X2 [Sesamum indicum]	superfamily	406895	47	164	2.76294e-08	51.7891	cl24974	MFMR_assoc superfamily	 - 	 - 
+Q#84 - >XP_011097615.1 TGACG-sequence-specific DNA-binding protein TGA-1A isoform X2 [Sesamum indicum]	specific	464092	170	244	8.8723e-32	114.558	pfam14144	DOG1	 - 	cl16653
+Q#84 - >XP_011097615.1 TGACG-sequence-specific DNA-binding protein TGA-1A isoform X2 [Sesamum indicum]	superfamily	473870	84	136	2.502e-19	80.4211	cl21462	bZIP superfamily	 - 	 - 
+Q#85 - >XP_011097616.1 TGACG-sequence-specific DNA-binding protein TGA-1A isoform X3 [Sesamum indicum]	specific	464092	164	238	7.39205e-32	114.558	pfam14144	DOG1	 - 	cl16653
+Q#85 - >XP_011097616.1 TGACG-sequence-specific DNA-binding protein TGA-1A isoform X3 [Sesamum indicum]	superfamily	473870	78	130	4.09897e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#86 - >XP_011097617.1 TGACG-sequence-specific DNA-binding protein TGA-1A isoform X4 [Sesamum indicum]	specific	464092	160	234	6.79209e-32	114.558	pfam14144	DOG1	 - 	cl16653
+Q#86 - >XP_011097617.1 TGACG-sequence-specific DNA-binding protein TGA-1A isoform X4 [Sesamum indicum]	superfamily	473870	74	126	3.39431e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#87 - >XP_011097893.1 transcription factor TGA4 isoform X1 [Sesamum indicum]	specific	464092	172	246	4.00117e-32	115.714	pfam14144	DOG1	 - 	cl16653
+Q#87 - >XP_011097893.1 transcription factor TGA4 isoform X1 [Sesamum indicum]	superfamily	473870	86	132	7.73621e-17	73.8727	cl21462	bZIP superfamily	 - 	 - 
+Q#88 - >XP_011097899.1 transcription factor TGA4 isoform X2 [Sesamum indicum]	specific	464092	171	245	4.27656e-32	115.714	pfam14144	DOG1	 - 	cl16653
+Q#88 - >XP_011097899.1 transcription factor TGA4 isoform X2 [Sesamum indicum]	superfamily	473870	86	138	6.24677e-18	76.9543	cl21462	bZIP superfamily	 - 	 - 
+Q#89 - >XP_011097907.1 transcription factor TGA1 isoform X3 [Sesamum indicum]	specific	464092	163	237	4.16853e-32	115.329	pfam14144	DOG1	 - 	cl16653
+Q#89 - >XP_011097907.1 transcription factor TGA1 isoform X3 [Sesamum indicum]	superfamily	473870	77	123	1.9865e-16	72.7171	cl21462	bZIP superfamily	 - 	 - 
+Q#90 - >XP_011099071.1 basic leucine zipper 43 [Sesamum indicum]	specific	269850	83	134	6.18558e-20	78.3445	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#91 - >XP_011099584.1 G-box-binding factor 1 [Sesamum indicum]	specific	400228	1	94	2.43017e-40	137.491	pfam07777	MFMR	 - 	cl06693
+Q#91 - >XP_011099584.1 G-box-binding factor 1 [Sesamum indicum]	specific	197664	255	319	8.95646e-28	103.413	smart00338	BRLZ	 - 	cl21462
+Q#91 - >XP_011099584.1 G-box-binding factor 1 [Sesamum indicum]	superfamily	406895	134	225	0.000458137	39.848	cl24974	MFMR_assoc superfamily	 - 	 - 
+Q#92 - >XP_011099585.1 G-box-binding factor 1 [Sesamum indicum]	specific	400228	1	94	2.43017e-40	137.491	pfam07777	MFMR	 - 	cl06693
+Q#92 - >XP_011099585.1 G-box-binding factor 1 [Sesamum indicum]	specific	197664	255	319	8.95646e-28	103.413	smart00338	BRLZ	 - 	cl21462
+Q#92 - >XP_011099585.1 G-box-binding factor 1 [Sesamum indicum]	superfamily	406895	134	225	0.000458137	39.848	cl24974	MFMR_assoc superfamily	 - 	 - 
+Q#93 - >XP_011099586.1 G-box-binding factor 1 [Sesamum indicum]	specific	400228	1	94	2.43017e-40	137.491	pfam07777	MFMR	 - 	cl06693
+Q#93 - >XP_011099586.1 G-box-binding factor 1 [Sesamum indicum]	specific	197664	255	319	8.95646e-28	103.413	smart00338	BRLZ	 - 	cl21462
+Q#93 - >XP_011099586.1 G-box-binding factor 1 [Sesamum indicum]	superfamily	406895	134	225	0.000458137	39.848	cl24974	MFMR_assoc superfamily	 - 	 - 
+Q#94 - >XP_011099889.1 protein FD [Sesamum indicum]	specific	269855	151	205	5.5197e-31	108.169	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#95 - >XP_011100223.1 basic leucine zipper 61 [Sesamum indicum]	specific	269851	211	261	1.26069e-22	89.1712	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#96 - >XP_011100775.1 bZIP transcription factor 53-like [Sesamum indicum]	specific	269850	28	79	2.18868e-10	52.9214	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#96 - >XP_011100775.1 bZIP transcription factor 53-like [Sesamum indicum]	superfamily	443969	21	134	0.000154733	40.5175	cl34844	EnvC superfamily	C	 - 
+Q#97 - >XP_011101351.1 G-box-binding factor 4 [Sesamum indicum]	specific	269855	215	261	1.19481e-15	69.6492	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#98 - >XP_011101490.1 transcription factor VIP1 [Sesamum indicum]	specific	269851	167	216	1.29306e-24	94.1788	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#98 - >XP_011101490.1 transcription factor VIP1 [Sesamum indicum]	superfamily	462536	154	261	1.46484e-05	44.9229	cl25514	ATG16 superfamily	 - 	 - 
+Q#99 - >XP_020546884.1 bZIP transcription factor 11-like [Sesamum indicum]	specific	269850	34	84	2.39575e-20	79.1149	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#100 - >XP_020547388.1 bZIP transcription factor 17 [Sesamum indicum]	specific	269852	295	346	1.28451e-20	85.7038	cd14704	bZIP_HY5-like	 - 	cl21462
+Q#101 - >XP_020547969.1 probable transcription factor PosF21 [Sesamum indicum]	specific	269851	231	280	3.57313e-23	91.4824	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#101 - >XP_020547969.1 probable transcription factor PosF21 [Sesamum indicum]	superfamily	461455	255	310	0.000111865	43.8608	cl25919	HAP1_N superfamily	N	 - 
+Q#102 - >XP_020547970.1 probable transcription factor PosF21 [Sesamum indicum]	specific	269851	231	280	3.57313e-23	91.4824	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#102 - >XP_020547970.1 probable transcription factor PosF21 [Sesamum indicum]	superfamily	461455	255	310	0.000111865	43.8608	cl25919	HAP1_N superfamily	N	 - 
+Q#103 - >XP_020547971.1 probable transcription factor PosF21 [Sesamum indicum]	specific	269851	231	280	3.57313e-23	91.4824	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#103 - >XP_020547971.1 probable transcription factor PosF21 [Sesamum indicum]	superfamily	461455	255	310	0.000111865	43.8608	cl25919	HAP1_N superfamily	N	 - 
+Q#104 - >XP_020548804.1 uncharacterized protein At4g06598 isoform X1 [Sesamum indicum]	specific	269851	185	229	1.45346e-12	61.4368	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#105 - >XP_020548805.1 uncharacterized protein LOC105161014 isoform X2 [Sesamum indicum]	specific	269851	155	199	3.68355e-12	59.896	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#106 - >XP_020549044.1 transcription factor TGA2.3 isoform X2 [Sesamum indicum]	specific	464092	233	307	3.8551e-38	132.663	pfam14144	DOG1	 - 	cl16653
+Q#106 - >XP_020549044.1 transcription factor TGA2.3 isoform X2 [Sesamum indicum]	specific	269856	151	203	1.03447e-21	87.7399	cd14708	bZIP_HBP1b-like	 - 	cl21462
+Q#107 - >XP_020549045.1 transcription factor TGA2.3 isoform X4 [Sesamum indicum]	specific	464092	186	260	9.59173e-38	130.737	pfam14144	DOG1	 - 	cl16653
+Q#107 - >XP_020549045.1 transcription factor TGA2.3 isoform X4 [Sesamum indicum]	specific	269856	104	156	4.00428e-21	85.8139	cd14708	bZIP_HBP1b-like	 - 	cl21462
+Q#108 - >XP_020549248.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	126	200	3.39565e-38	130.351	pfam14144	DOG1	 - 	cl16653
+Q#108 - >XP_020549248.1 transcription factor TGA2.2 [Sesamum indicum]	superfamily	473870	44	96	2.37668e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#109 - >XP_020549249.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	126	200	3.39565e-38	130.351	pfam14144	DOG1	 - 	cl16653
+Q#109 - >XP_020549249.1 transcription factor TGA2.2 [Sesamum indicum]	superfamily	473870	44	96	2.37668e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#110 - >XP_020549250.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	126	200	3.39565e-38	130.351	pfam14144	DOG1	 - 	cl16653
+Q#110 - >XP_020549250.1 transcription factor TGA2.2 [Sesamum indicum]	superfamily	473870	44	96	2.37668e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#111 - >XP_020549251.1 transcription factor TGA2.2 [Sesamum indicum]	specific	464092	126	200	3.39565e-38	130.351	pfam14144	DOG1	 - 	cl16653
+Q#111 - >XP_020549251.1 transcription factor TGA2.2 [Sesamum indicum]	superfamily	473870	44	96	2.37668e-19	80.0359	cl21462	bZIP superfamily	 - 	 - 
+Q#112 - >XP_020549303.1 basic leucine zipper 63 isoform X2 [Sesamum indicum]	specific	269850	86	132	4.34344e-08	49.0694	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#113 - >XP_020549304.1 basic leucine zipper 63 isoform X2 [Sesamum indicum]	specific	269850	86	132	4.34344e-08	49.0694	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#114 - >XP_020549671.1 light-inducible protein CPRF2-like [Sesamum indicum]	specific	403631	315	435	5.47428e-37	131.463	pfam12498	bZIP_C	 - 	cl13879
+Q#114 - >XP_020549671.1 light-inducible protein CPRF2-like [Sesamum indicum]	superfamily	473870	249	300	0.00185772	36.3578	cl21462	bZIP superfamily	 - 	 - 
+Q#115 - >XP_020550114.1 bZIP transcription factor 11-like [Sesamum indicum]	specific	269850	28	78	2.05977e-21	81.4261	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#116 - >XP_020550561.1 bZIP transcription factor 16-like isoform X2 [Sesamum indicum]	specific	406895	136	270	2.42864e-50	165.808	pfam16596	MFMR_assoc	 - 	cl24974
+Q#116 - >XP_020550561.1 bZIP transcription factor 16-like isoform X2 [Sesamum indicum]	specific	400228	1	97	6.00367e-34	121.698	pfam07777	MFMR	 - 	cl06693
+Q#116 - >XP_020550561.1 bZIP transcription factor 16-like isoform X2 [Sesamum indicum]	specific	197664	303	367	1.29333e-26	101.101	smart00338	BRLZ	 - 	cl21462
+Q#117 - >XP_020550562.1 bZIP transcription factor 16-like isoform X2 [Sesamum indicum]	specific	406895	136	270	2.42864e-50	165.808	pfam16596	MFMR_assoc	 - 	cl24974
+Q#117 - >XP_020550562.1 bZIP transcription factor 16-like isoform X2 [Sesamum indicum]	specific	400228	1	97	6.00367e-34	121.698	pfam07777	MFMR	 - 	cl06693
+Q#117 - >XP_020550562.1 bZIP transcription factor 16-like isoform X2 [Sesamum indicum]	specific	197664	303	367	1.29333e-26	101.101	smart00338	BRLZ	 - 	cl21462
+Q#118 - >XP_020551039.1 transcription factor VIP1 isoform X1 [Sesamum indicum]	specific	269851	319	370	2.55794e-21	86.86	cd14703	bZIP_plant_RF2	 - 	cl21462
+Q#118 - >XP_020551039.1 transcription factor VIP1 isoform X1 [Sesamum indicum]	superfamily	179385	307	422	0.000306035	43.4902	cl32023	PRK02224 superfamily	N	 - 
+Q#119 - >XP_020551515.1 common plant regulatory factor 1 isoform X2 [Sesamum indicum]	specific	400228	1	100	3.13018e-44	148.662	pfam07777	MFMR	 - 	cl06693
+Q#119 - >XP_020551515.1 common plant regulatory factor 1 isoform X2 [Sesamum indicum]	specific	197664	262	326	5.23774e-22	88.7751	smart00338	BRLZ	 - 	cl21462
+Q#119 - >XP_020551515.1 common plant regulatory factor 1 isoform X2 [Sesamum indicum]	superfamily	406895	119	245	6.75136e-06	45.2407	cl24974	MFMR_assoc superfamily	 - 	 - 
+Q#120 - >XP_020551517.1 common plant regulatory factor 1 isoform X4 [Sesamum indicum]	specific	400228	1	77	1.8154e-33	120.157	pfam07777	MFMR	 - 	cl06693
+Q#120 - >XP_020551517.1 common plant regulatory factor 1 isoform X4 [Sesamum indicum]	specific	197664	240	304	1.26812e-21	87.2343	smart00338	BRLZ	 - 	cl21462
+Q#120 - >XP_020551517.1 common plant regulatory factor 1 isoform X4 [Sesamum indicum]	superfamily	406895	96	223	1.05964e-05	44.8555	cl24974	MFMR_assoc superfamily	 - 	 - 
+Q#121 - >XP_020551600.1 basic leucine zipper 23 isoform X1 [Sesamum indicum]	specific	197664	102	168	4.89334e-13	62.5815	smart00338	BRLZ	 - 	cl21462
+Q#122 - >XP_020551601.1 basic leucine zipper 23 isoform X1 [Sesamum indicum]	specific	197664	102	168	4.89334e-13	62.5815	smart00338	BRLZ	 - 	cl21462
+Q#123 - >XP_020552198.1 transcription factor TGA9 isoform X1 [Sesamum indicum]	specific	464092	265	339	5.92242e-40	138.441	pfam14144	DOG1	 - 	cl16653
+Q#123 - >XP_020552198.1 transcription factor TGA9 isoform X1 [Sesamum indicum]	superfamily	473870	184	230	3.50977e-19	80.8063	cl21462	bZIP superfamily	 - 	 - 
+Q#123 - >XP_020552198.1 transcription factor TGA9 isoform X1 [Sesamum indicum]	superfamily	223039	96	200	0.00569132	39.3841	cl33723	PHA03307 superfamily	NC	 - 
+Q#124 - >XP_020552199.1 transcription factor TGA9 isoform X3 [Sesamum indicum]	specific	464092	250	324	6.2255e-40	138.055	pfam14144	DOG1	 - 	cl16653
+Q#124 - >XP_020552199.1 transcription factor TGA9 isoform X3 [Sesamum indicum]	superfamily	473870	169	215	2.30079e-19	81.5767	cl21462	bZIP superfamily	 - 	 - 
+Q#125 - >XP_020552714.1 basic leucine zipper 23-like [Sesamum indicum]	specific	462244	90	143	3.77328e-10	54.1441	pfam07716	bZIP_2	 - 	cl47987
+Q#126 - >XP_020552830.1 G-box-binding factor 4-like [Sesamum indicum]	specific	269855	216	263	1.21232e-22	88.524	cd14707	bZIP_plant_BZIP46	 - 	cl21462
+Q#127 - >XP_020554278.1 TGACG-sequence-specific DNA-binding protein TGA-1A isoform X1 [Sesamum indicum]	specific	464092	171	245	1.0574e-31	114.558	pfam14144	DOG1	 - 	cl16653
+Q#127 - >XP_020554278.1 TGACG-sequence-specific DNA-binding protein TGA-1A isoform X1 [Sesamum indicum]	superfamily	473870	85	137	2.49842e-19	80.4211	cl21462	bZIP superfamily	 - 	 - 
+Q#128 - >XP_020554563.1 ocs element-binding factor 1-like [Sesamum indicum]	specific	269850	121	172	2.17585e-15	67.9442	cd14702	bZIP_plant_GBF1	 - 	cl21462
+Q#129 - >XP_020554921.1 transcription factor HBP-1b(c38)-like [Sesamum indicum]	specific	464092	255	329	1.06925e-33	121.107	pfam14144	DOG1	 - 	cl16653
+Q#129 - >XP_020554921.1 transcription factor HBP-1b(c38)-like [Sesamum indicum]	superfamily	473870	171	223	1.02894e-18	79.6507	cl21462	bZIP superfamily	 - 	 - 
+Q#130 - >XP_011070058.1 probable WRKY transcription factor 30 isoform X2 [Sesamum indicum]	specific	214815	113	172	6.67994e-34	114.506	smart00774	WRKY	 - 	cl03892
+Q#131 - >XP_011070377.2 probable WRKY transcription factor 40 [Sesamum indicum]	specific	214815	99	153	1.49011e-24	92.9348	smart00774	WRKY	 - 	cl03892
+Q#132 - >XP_011070399.2 probable WRKY transcription factor 40, partial [Sesamum indicum]	specific	214815	133	187	6.42504e-28	102.565	smart00774	WRKY	 - 	cl03892
+Q#133 - >XP_011070956.1 probable WRKY transcription factor 57 isoform X2 [Sesamum indicum]	specific	214815	179	236	8.22543e-38	128.758	smart00774	WRKY	 - 	cl03892
+Q#134 - >XP_011070969.1 probable WRKY transcription factor 3 isoform X1 [Sesamum indicum]	specific	214815	403	460	8.41159e-37	129.914	smart00774	WRKY	 - 	cl03892
+Q#134 - >XP_011070969.1 probable WRKY transcription factor 3 isoform X1 [Sesamum indicum]	specific	214815	228	283	8.70784e-36	127.218	smart00774	WRKY	 - 	cl03892
+Q#135 - >XP_011070970.1 probable WRKY transcription factor 3 isoform X2 [Sesamum indicum]	specific	214815	402	459	8.48611e-37	129.914	smart00774	WRKY	 - 	cl03892
+Q#135 - >XP_011070970.1 probable WRKY transcription factor 3 isoform X2 [Sesamum indicum]	specific	214815	228	283	8.78961e-36	127.218	smart00774	WRKY	 - 	cl03892
+Q#136 - >XP_011071242.1 probable WRKY transcription factor 75 isoform X1 [Sesamum indicum]	specific	214815	105	162	7.81603e-33	111.81	smart00774	WRKY	 - 	cl03892
+Q#137 - >XP_011071373.1 probable WRKY transcription factor 48 [Sesamum indicum]	specific	214815	184	241	6.37735e-37	127.603	smart00774	WRKY	 - 	cl03892
+Q#138 - >XP_011071617.1 probable WRKY transcription factor 72 [Sesamum indicum]	specific	214815	285	342	1.51758e-34	124.906	smart00774	WRKY	 - 	cl03892
+Q#139 - >XP_011073326.1 probable WRKY transcription factor 40 [Sesamum indicum]	specific	214815	155	213	4.50127e-34	118.743	smart00774	WRKY	 - 	cl03892
+Q#140 - >XP_011074403.1 probable WRKY transcription factor 7 [Sesamum indicum]	specific	214815	263	320	4.22412e-37	127.218	smart00774	WRKY	 - 	cl03892
+Q#140 - >XP_011074403.1 probable WRKY transcription factor 7 [Sesamum indicum]	specific	463137	219	260	1.13835e-12	61.5854	pfam10533	Plant_zn_clust	 - 	cl11166
+Q#141 - >XP_011075653.2 LOW QUALITY PROTEIN: probable WRKY transcription factor 4 [Sesamum indicum]	specific	214815	376	433	8.25939e-36	126.832	smart00774	WRKY	 - 	cl03892
+Q#141 - >XP_011075653.2 LOW QUALITY PROTEIN: probable WRKY transcription factor 4 [Sesamum indicum]	specific	214815	210	265	2.64838e-32	117.588	smart00774	WRKY	 - 	cl03892
+Q#142 - >XP_011075656.2 probable WRKY transcription factor 57 isoform X1 [Sesamum indicum]	specific	214815	169	226	1.54482e-35	122.595	smart00774	WRKY	 - 	cl03892
+Q#143 - >XP_011076029.1 probable WRKY transcription factor 30 [Sesamum indicum]	specific	214815	111	171	2.06017e-36	125.677	smart00774	WRKY	 - 	cl03892
+Q#144 - >XP_011076091.1 probable WRKY transcription factor 27 isoform X2 [Sesamum indicum]	specific	214815	172	228	2.18106e-35	122.595	smart00774	WRKY	 - 	cl03892
+Q#145 - >XP_011076580.1 probable WRKY transcription factor 70 [Sesamum indicum]	specific	460808	124	181	2.22506e-32	114.494	pfam03106	WRKY	 - 	cl03892
+Q#146 - >XP_011076813.1 WRKY transcription factor 55 [Sesamum indicum]	specific	460808	167	225	9.78683e-34	118.346	pfam03106	WRKY	 - 	cl03892
+Q#147 - >XP_011077170.1 probable WRKY transcription factor 20 [Sesamum indicum]	specific	214815	492	549	1.76444e-33	122.21	smart00774	WRKY	 - 	cl03892
+Q#147 - >XP_011077170.1 probable WRKY transcription factor 20 [Sesamum indicum]	specific	214815	288	343	3.99356e-30	112.965	smart00774	WRKY	 - 	cl03892
+Q#148 - >XP_011077400.1 probable WRKY transcription factor 11 [Sesamum indicum]	specific	214815	256	314	2.66667e-35	122.595	smart00774	WRKY	 - 	cl03892
+Q#148 - >XP_011077400.1 probable WRKY transcription factor 11 [Sesamum indicum]	specific	463137	214	254	2.37692e-14	66.2078	pfam10533	Plant_zn_clust	 - 	cl11166
+Q#149 - >XP_011077504.1 LOW QUALITY PROTEIN: probable WRKY transcription factor 33 [Sesamum indicum]	specific	214815	227	282	5.84068e-31	114.506	smart00774	WRKY	 - 	cl03892
+Q#149 - >XP_011077504.1 LOW QUALITY PROTEIN: probable WRKY transcription factor 33 [Sesamum indicum]	specific	214815	395	463	1.33579e-28	107.958	smart00774	WRKY	 - 	cl03892
+Q#150 - >XP_011079007.1 probable WRKY transcription factor 31 isoform X1 [Sesamum indicum]	specific	214815	255	311	1.97389e-35	126.062	smart00774	WRKY	 - 	cl03892
+Q#151 - >XP_011079008.1 probable WRKY transcription factor 31 isoform X2 [Sesamum indicum]	specific	214815	254	310	1.95127e-35	126.062	smart00774	WRKY	 - 	cl03892
+Q#152 - >XP_011079532.1 probable WRKY transcription factor 23 [Sesamum indicum]	specific	214815	136	193	7.44241e-38	127.988	smart00774	WRKY	 - 	cl03892
+Q#153 - >XP_011079549.1 probable WRKY transcription factor 35 [Sesamum indicum]	specific	214815	51	109	7.24133e-33	114.121	smart00774	WRKY	 - 	cl03892
+Q#154 - >XP_011080000.1 probable WRKY transcription factor 21 isoform X1 [Sesamum indicum]	specific	214815	277	335	1.84502e-35	123.366	smart00774	WRKY	 - 	cl03892
+Q#154 - >XP_011080000.1 probable WRKY transcription factor 21 isoform X1 [Sesamum indicum]	specific	463137	240	275	7.95697e-14	64.667	pfam10533	Plant_zn_clust	 - 	cl11166
+Q#155 - >XP_011080757.1 probable WRKY transcription factor 25 [Sesamum indicum]	specific	214815	383	440	1.29245e-34	124.136	smart00774	WRKY	 - 	cl03892
+Q#155 - >XP_011080757.1 probable WRKY transcription factor 25 [Sesamum indicum]	specific	214815	208	263	1.48749e-31	116.047	smart00774	WRKY	 - 	cl03892
+Q#156 - >XP_011081140.1 probable WRKY transcription factor 43 [Sesamum indicum]	specific	214815	108	165	2.68478e-33	112.965	smart00774	WRKY	 - 	cl03892
+Q#157 - >XP_011081142.2 probable WRKY transcription factor 29 [Sesamum indicum]	specific	214815	155	211	1.49677e-32	115.276	smart00774	WRKY	 - 	cl03892
+Q#158 - >XP_011081639.1 probable WRKY transcription factor 50 isoform X1 [Sesamum indicum]	specific	214815	96	153	4.58707e-30	103.72	smart00774	WRKY	 - 	cl03892
+Q#159 - >XP_011081640.1 probable WRKY transcription factor 50 isoform X2 [Sesamum indicum]	superfamily	470899	98	116	1.12239e-07	45.1584	cl03892	WRKY superfamily	C	 - 
+Q#160 - >XP_011081961.1 probable WRKY transcription factor 40 [Sesamum indicum]	specific	214815	145	203	3.60955e-34	119.128	smart00774	WRKY	 - 	cl03892
+Q#161 - >XP_011082056.1 probable WRKY transcription factor 17 [Sesamum indicum]	specific	214815	263	321	1.42974e-35	123.366	smart00774	WRKY	 - 	cl03892
+Q#161 - >XP_011082056.1 probable WRKY transcription factor 17 [Sesamum indicum]	specific	463137	221	261	2.39041e-13	63.5114	pfam10533	Plant_zn_clust	 - 	cl11166
+Q#162 - >XP_011082382.1 probable WRKY transcription factor 40 [Sesamum indicum]	specific	214815	163	221	1.9752e-35	122.21	smart00774	WRKY	 - 	cl03892
+Q#163 - >XP_011082616.1 probable WRKY transcription factor 21 [Sesamum indicum]	specific	214815	268	326	7.28734e-37	126.447	smart00774	WRKY	 - 	cl03892
+Q#163 - >XP_011082616.1 probable WRKY transcription factor 21 [Sesamum indicum]	specific	463137	231	266	1.94517e-13	63.5114	pfam10533	Plant_zn_clust	 - 	cl11166
+Q#164 - >XP_011082906.1 probable WRKY transcription factor 28 [Sesamum indicum]	specific	214815	204	261	1.64636e-34	120.669	smart00774	WRKY	 - 	cl03892
+Q#165 - >XP_011083309.1 probable WRKY transcription factor 69 [Sesamum indicum]	specific	214815	74	132	2.97503e-32	112.195	smart00774	WRKY	 - 	cl03892
+Q#166 - >XP_011083976.1 probable WRKY transcription factor 32 isoform X1 [Sesamum indicum]	specific	214815	373	428	4.62603e-30	111.424	smart00774	WRKY	 - 	cl03892
+Q#166 - >XP_011083976.1 probable WRKY transcription factor 32 isoform X1 [Sesamum indicum]	specific	460808	200	254	2.93839e-22	89.8415	pfam03106	WRKY	 - 	cl03892
+Q#167 - >XP_011085118.2 LOW QUALITY PROTEIN: probable WRKY transcription factor 70 [Sesamum indicum]	specific	214815	116	175	2.37188e-29	106.032	smart00774	WRKY	 - 	cl03892
+Q#168 - >XP_011085274.1 probable WRKY transcription factor 71 [Sesamum indicum]	specific	214815	170	227	2.04976e-37	127.218	smart00774	WRKY	 - 	cl03892
+Q#169 - >XP_011085607.1 probable WRKY transcription factor 14 [Sesamum indicum]	specific	214815	142	200	2.96439e-36	125.677	smart00774	WRKY	 - 	cl03892
+Q#170 - >XP_011085627.2 LOW QUALITY PROTEIN: probable WRKY transcription factor 65 [Sesamum indicum]	specific	214815	82	140	2.93903e-34	118.743	smart00774	WRKY	 - 	cl03892
+Q#171 - >XP_011085706.1 probable WRKY transcription factor 4 isoform X1 [Sesamum indicum]	specific	214815	402	459	9.17832e-38	132.61	smart00774	WRKY	 - 	cl03892
+Q#171 - >XP_011085706.1 probable WRKY transcription factor 4 isoform X1 [Sesamum indicum]	specific	214815	233	287	2.39838e-32	117.973	smart00774	WRKY	 - 	cl03892
+Q#172 - >XP_011085707.1 probable WRKY transcription factor 4 isoform X2 [Sesamum indicum]	specific	214815	233	287	1.362e-32	118.358	smart00774	WRKY	 - 	cl03892
+Q#172 - >XP_011085707.1 probable WRKY transcription factor 4 isoform X2 [Sesamum indicum]	specific	214815	402	455	2.17482e-31	115.276	smart00774	WRKY	 - 	cl03892
+Q#173 - >XP_011086199.1 probable WRKY transcription factor 31 [Sesamum indicum]	specific	214815	301	357	6.60843e-35	125.292	smart00774	WRKY	 - 	cl03892
+Q#173 - >XP_011086199.1 probable WRKY transcription factor 31 [Sesamum indicum]	superfamily	429117	124	199	0.00598969	38.2635	cl26473	UPF0242 superfamily	N	 - 
+Q#174 - >XP_011087113.2 probable WRKY transcription factor 75 isoform X1 [Sesamum indicum]	specific	214815	105	162	1.48636e-32	111.039	smart00774	WRKY	 - 	cl03892
+Q#175 - >XP_011087283.2 probable WRKY transcription factor 61 [Sesamum indicum]	specific	214815	217	274	3.58628e-34	123.366	smart00774	WRKY	 - 	cl03892
+Q#176 - >XP_011088128.2 probable WRKY transcription factor 9 [Sesamum indicum]	specific	214815	230	287	5.81882e-35	124.521	smart00774	WRKY	 - 	cl03892
+Q#177 - >XP_011092693.2 probable WRKY transcription factor 9 [Sesamum indicum]	specific	214815	230	287	2.25804e-35	126.062	smart00774	WRKY	 - 	cl03892
+Q#178 - >XP_011092990.1 WRKY transcription factor 22 [Sesamum indicum]	specific	214815	164	220	2.36048e-34	119.899	smart00774	WRKY	 - 	cl03892
+Q#179 - >XP_011093105.1 probable WRKY transcription factor 30 [Sesamum indicum]	specific	214815	22	68	9.82443e-22	83.69	smart00774	WRKY	 - 	cl03892
+Q#180 - >XP_011093555.1 probable WRKY transcription factor 41 [Sesamum indicum]	specific	214815	133	193	2.52955e-36	125.677	smart00774	WRKY	 - 	cl03892
+Q#181 - >XP_011094753.1 WRKY transcription factor 44-like [Sesamum indicum]	specific	214815	377	432	7.45101e-34	121.054	smart00774	WRKY	 - 	cl03892
+Q#181 - >XP_011094753.1 WRKY transcription factor 44-like [Sesamum indicum]	specific	214815	186	241	9.71664e-32	115.276	smart00774	WRKY	 - 	cl03892
+Q#182 - >XP_011094754.1 WRKY transcription factor 44-like [Sesamum indicum]	specific	214815	377	432	7.45101e-34	121.054	smart00774	WRKY	 - 	cl03892
+Q#182 - >XP_011094754.1 WRKY transcription factor 44-like [Sesamum indicum]	specific	214815	186	241	9.71664e-32	115.276	smart00774	WRKY	 - 	cl03892
+Q#183 - >XP_011094877.1 probable WRKY transcription factor 49 [Sesamum indicum]	specific	214815	118	174	8.28348e-34	117.588	smart00774	WRKY	 - 	cl03892
+Q#184 - >XP_011095148.1 probable WRKY transcription factor 70 [Sesamum indicum]	specific	214815	105	164	5.23091e-34	119.128	smart00774	WRKY	 - 	cl03892
+Q#185 - >XP_011095415.1 probable WRKY transcription factor 31 [Sesamum indicum]	specific	214815	265	321	7.95651e-34	121.44	smart00774	WRKY	 - 	cl03892
+Q#186 - >XP_011095503.1 probable WRKY transcription factor 20 [Sesamum indicum]	specific	214815	400	457	1.09411e-35	127.603	smart00774	WRKY	 - 	cl03892
+Q#186 - >XP_011095503.1 probable WRKY transcription factor 20 [Sesamum indicum]	specific	214815	232	287	2.22837e-29	110.269	smart00774	WRKY	 - 	cl03892
+Q#187 - >XP_011095658.1 probable WRKY transcription factor 2 [Sesamum indicum]	specific	214815	516	573	3.28343e-34	124.521	smart00774	WRKY	 - 	cl03892
+Q#187 - >XP_011095658.1 probable WRKY transcription factor 2 [Sesamum indicum]	specific	460808	313	367	5.6319e-33	120.658	pfam03106	WRKY	 - 	cl03892
+Q#188 - >XP_011096037.1 WRKY transcription factor 6 [Sesamum indicum]	specific	214815	307	363	4.38785e-34	122.98	smart00774	WRKY	 - 	cl03892
+Q#189 - >XP_011096511.1 probable WRKY transcription factor 28 [Sesamum indicum]	specific	214815	165	222	1.41641e-31	111.81	smart00774	WRKY	 - 	cl03892
+Q#190 - >XP_011096716.1 probable WRKY transcription factor 14 [Sesamum indicum]	specific	214815	230	288	1.70748e-35	125.677	smart00774	WRKY	 - 	cl03892
+Q#191 - >XP_011097672.1 probable WRKY transcription factor 2 isoform X1 [Sesamum indicum]	specific	214815	517	574	1.01666e-34	125.677	smart00774	WRKY	 - 	cl03892
+Q#191 - >XP_011097672.1 probable WRKY transcription factor 2 isoform X1 [Sesamum indicum]	specific	460808	306	360	4.21408e-31	115.65	pfam03106	WRKY	 - 	cl03892
+Q#192 - >XP_011097673.1 probable WRKY transcription factor 2 isoform X2 [Sesamum indicum]	specific	214815	508	565	9.92846e-35	125.677	smart00774	WRKY	 - 	cl03892
+Q#192 - >XP_011097673.1 probable WRKY transcription factor 2 isoform X2 [Sesamum indicum]	specific	460808	297	351	4.14375e-31	115.65	pfam03106	WRKY	 - 	cl03892
+Q#193 - >XP_011098088.1 probable WRKY transcription factor 71 isoform X1 [Sesamum indicum]	specific	214815	186	243	8.40046e-36	123.366	smart00774	WRKY	 - 	cl03892
+Q#194 - >XP_011098090.1 probable WRKY transcription factor 71 isoform X2 [Sesamum indicum]	specific	214815	185	242	7.77868e-36	123.366	smart00774	WRKY	 - 	cl03892
+Q#195 - >XP_011098678.1 probable WRKY transcription factor 4 [Sesamum indicum]	specific	214815	397	454	2.30827e-37	131.455	smart00774	WRKY	 - 	cl03892
+Q#195 - >XP_011098678.1 probable WRKY transcription factor 4 [Sesamum indicum]	specific	214815	243	297	1.1812e-31	116.047	smart00774	WRKY	 - 	cl03892
+Q#196 - >XP_011098771.1 probable WRKY transcription factor 72 [Sesamum indicum]	specific	214815	215	272	1.07376e-33	121.054	smart00774	WRKY	 - 	cl03892
+Q#197 - >XP_011099003.1 probable WRKY transcription factor 75 [Sesamum indicum]	specific	214815	106	163	3.10809e-36	120.284	smart00774	WRKY	 - 	cl03892
+Q#198 - >XP_011099177.1 LOW QUALITY PROTEIN: probable WRKY transcription factor 7 [Sesamum indicum]	specific	214815	210	267	2.92526e-36	123.751	smart00774	WRKY	 - 	cl03892
+Q#198 - >XP_011099177.1 LOW QUALITY PROTEIN: probable WRKY transcription factor 7 [Sesamum indicum]	specific	463137	166	207	1.82278e-11	57.7334	pfam10533	Plant_zn_clust	 - 	cl11166
+Q#199 - >XP_011100410.1 WRKY transcription factor 6 isoform X2 [Sesamum indicum]	specific	214815	322	378	2.37414e-34	124.136	smart00774	WRKY	 - 	cl03892
+Q#200 - >XP_011100622.1 WRKY transcription factor 1 isoform X1 [Sesamum indicum]	specific	214815	518	575	7.54972e-33	119.899	smart00774	WRKY	 - 	cl03892
+Q#200 - >XP_011100622.1 WRKY transcription factor 1 isoform X1 [Sesamum indicum]	specific	214815	347	402	8.1444e-27	102.95	smart00774	WRKY	 - 	cl03892
+Q#201 - >XP_011100623.1 WRKY transcription factor 1 isoform X2 [Sesamum indicum]	specific	214815	518	575	9.21229e-33	119.899	smart00774	WRKY	 - 	cl03892
+Q#201 - >XP_011100623.1 WRKY transcription factor 1 isoform X2 [Sesamum indicum]	specific	214815	347	402	9.59212e-27	102.95	smart00774	WRKY	 - 	cl03892
+Q#202 - >XP_011100744.2 probable WRKY transcription factor 48, partial [Sesamum indicum]	specific	214815	162	219	5.44166e-37	126.832	smart00774	WRKY	 - 	cl03892
+Q#203 - >XP_011100913.2 probable WRKY transcription factor 13 [Sesamum indicum]	specific	214815	158	215	2.77842e-36	122.21	smart00774	WRKY	 - 	cl03892
+Q#204 - >XP_011100937.1 probable WRKY transcription factor 50 [Sesamum indicum]	specific	214815	122	179	1.4692e-32	111.039	smart00774	WRKY	 - 	cl03892
+Q#205 - >XP_011101023.1 probable WRKY transcription factor 53 [Sesamum indicum]	specific	460808	132	190	7.57211e-34	119.117	pfam03106	WRKY	 - 	cl03892
+Q#206 - >XP_011101421.1 probable WRKY transcription factor 65 [Sesamum indicum]	specific	214815	84	142	5.99977e-34	117.973	smart00774	WRKY	 - 	cl03892
+Q#207 - >XP_011101863.1 probable WRKY transcription factor 12 [Sesamum indicum]	specific	214815	165	222	6.17632e-33	113.736	smart00774	WRKY	 - 	cl03892
+Q#208 - >XP_020547504.1 probable WRKY transcription factor 30 isoform X1 [Sesamum indicum]	specific	214815	120	179	5.7132e-34	114.891	smart00774	WRKY	 - 	cl03892
+Q#209 - >XP_020547655.1 probable WRKY transcription factor 57 isoform X1 [Sesamum indicum]	specific	214815	221	278	1.08933e-36	126.832	smart00774	WRKY	 - 	cl03892
+Q#210 - >XP_020547656.1 probable WRKY transcription factor 57 isoform X1 [Sesamum indicum]	specific	214815	221	278	1.08933e-36	126.832	smart00774	WRKY	 - 	cl03892
+Q#211 - >XP_020547657.1 probable WRKY transcription factor 57 isoform X1 [Sesamum indicum]	specific	214815	221	278	1.08933e-36	126.832	smart00774	WRKY	 - 	cl03892
+Q#212 - >XP_020547776.1 probable WRKY transcription factor 3 isoform X3 [Sesamum indicum]	specific	214815	376	433	1.10514e-36	129.144	smart00774	WRKY	 - 	cl03892
+Q#212 - >XP_020547776.1 probable WRKY transcription factor 3 isoform X3 [Sesamum indicum]	specific	214815	201	256	1.17238e-35	126.447	smart00774	WRKY	 - 	cl03892
+Q#213 - >XP_020548783.1 probable WRKY transcription factor 57 isoform X2 [Sesamum indicum]	specific	214815	169	218	1.20122e-25	96.7868	smart00774	WRKY	 - 	cl03892
+Q#214 - >XP_020548861.1 probable WRKY transcription factor 27 isoform X1 [Sesamum indicum]	specific	214815	172	228	2.18865e-35	123.751	smart00774	WRKY	 - 	cl03892
+Q#215 - >XP_020551145.1 probable WRKY transcription factor 32 isoform X2 [Sesamum indicum]	specific	460808	200	254	6.62749e-23	90.9971	pfam03106	WRKY	 - 	cl03892
+Q#215 - >XP_020551145.1 probable WRKY transcription factor 32 isoform X2 [Sesamum indicum]	superfamily	470899	373	392	2.12539e-10	55.9556	cl03892	WRKY superfamily	C	 - 
+Q#216 - >XP_020551475.1 probable WRKY transcription factor 53 [Sesamum indicum]	specific	214815	127	186	6.34283e-37	127.218	smart00774	WRKY	 - 	cl03892
+Q#217 - >XP_020551498.1 probable WRKY transcription factor 3 isoform X3 [Sesamum indicum]	specific	214815	372	429	1.12522e-37	131.84	smart00774	WRKY	 - 	cl03892
+Q#217 - >XP_020551498.1 probable WRKY transcription factor 3 isoform X3 [Sesamum indicum]	specific	214815	233	287	3.04739e-32	117.202	smart00774	WRKY	 - 	cl03892
+Q#218 - >XP_020551975.1 probable WRKY transcription factor 75 isoform X2 [Sesamum indicum]	specific	214815	105	161	1.04832e-29	103.72	smart00774	WRKY	 - 	cl03892
+Q#219 - >XP_020552049.1 probable WRKY transcription factor 72 [Sesamum indicum]	specific	214815	129	187	2.63022e-31	112.965	smart00774	WRKY	 - 	cl03892
+Q#220 - >XP_020553388.1 probable WRKY transcription factor 33 [Sesamum indicum]	specific	214815	403	460	9.35631e-33	119.514	smart00774	WRKY	 - 	cl03892
+Q#220 - >XP_020553388.1 probable WRKY transcription factor 33 [Sesamum indicum]	specific	214815	243	298	4.06048e-29	109.498	smart00774	WRKY	 - 	cl03892
+Q#221 - >XP_020553423.1 WRKY transcription factor 44-like [Sesamum indicum]	specific	214815	377	432	7.45101e-34	121.054	smart00774	WRKY	 - 	cl03892
+Q#221 - >XP_020553423.1 WRKY transcription factor 44-like [Sesamum indicum]	specific	214815	186	241	9.71664e-32	115.276	smart00774	WRKY	 - 	cl03892
+Q#222 - >XP_020553424.1 WRKY transcription factor 44-like [Sesamum indicum]	specific	214815	377	432	7.45101e-34	121.054	smart00774	WRKY	 - 	cl03892
+Q#222 - >XP_020553424.1 WRKY transcription factor 44-like [Sesamum indicum]	specific	214815	186	241	9.71664e-32	115.276	smart00774	WRKY	 - 	cl03892
+Q#223 - >XP_020553657.1 probable WRKY transcription factor 12 [Sesamum indicum]	specific	214815	152	209	1.96253e-33	114.506	smart00774	WRKY	 - 	cl03892
+Q#224 - >XP_020554208.1 probable WRKY transcription factor 75 isoform X2 [Sesamum indicum]	specific	214815	105	161	6.01393e-30	104.106	smart00774	WRKY	 - 	cl03892
+Q#225 - >XP_020554209.1 probable WRKY transcription factor 75 isoform X3 [Sesamum indicum]	specific	214815	105	158	1.09698e-26	96.0164	smart00774	WRKY	 - 	cl03892
+Q#226 - >XP_020554282.1 probable WRKY transcription factor 75 isoform X1 [Sesamum indicum]	specific	214815	111	168	1.17144e-33	114.121	smart00774	WRKY	 - 	cl03892
+Q#227 - >XP_020554283.1 probable WRKY transcription factor 28 isoform X2 [Sesamum indicum]	specific	214815	111	133	4.35173e-13	60.1928	smart00774	WRKY	C	cl03892
+Q#228 - >XP_020554654.1 probable WRKY transcription factor 51 [Sesamum indicum]	specific	214815	115	171	5.93763e-31	106.802	smart00774	WRKY	 - 	cl03892
+Q#229 - >XP_020555004.1 probable WRKY transcription factor 31 isoform X1 [Sesamum indicum]	specific	214815	323	379	2.38998e-34	124.136	smart00774	WRKY	 - 	cl03892
+Q#229 - >XP_020555004.1 probable WRKY transcription factor 31 isoform X1 [Sesamum indicum]	superfamily	473870	161	205	0.00918688	34.817	cl21462	bZIP superfamily	 - 	 - 
+Q#230 - >XP_011069555.1 ethylene-responsive transcription factor ERF014 [Sesamum indicum]	specific	197689	34	94	1.44215e-21	84.6241	smart00380	AP2	 - 	cl00033
+Q#231 - >XP_011069739.1 ethylene-responsive transcription factor ERF011-like [Sesamum indicum]	specific	197689	30	87	1.86475e-31	106.966	smart00380	AP2	 - 	cl00033
+Q#232 - >XP_011069921.1 AP2-like ethylene-responsive transcription factor AIL5 isoform X1 [Sesamum indicum]	specific	197689	250	314	1.23328e-25	99.2616	smart00380	AP2	 - 	cl00033
+Q#232 - >XP_011069921.1 AP2-like ethylene-responsive transcription factor AIL5 isoform X1 [Sesamum indicum]	specific	197689	148	216	8.73536e-22	88.4761	smart00380	AP2	 - 	cl00033
+Q#233 - >XP_011069922.1 AP2-like ethylene-responsive transcription factor AIL5 isoform X2 [Sesamum indicum]	specific	197689	248	312	1.08043e-25	99.6468	smart00380	AP2	 - 	cl00033
+Q#233 - >XP_011069922.1 AP2-like ethylene-responsive transcription factor AIL5 isoform X2 [Sesamum indicum]	specific	197689	146	214	7.77238e-22	88.8613	smart00380	AP2	 - 	cl00033
+Q#234 - >XP_011070692.2 AP2-like ethylene-responsive transcription factor At1g16060 isoform X1 [Sesamum indicum]	specific	197689	171	233	1.08368e-22	90.4021	smart00380	AP2	 - 	cl00033
+Q#234 - >XP_011070692.2 AP2-like ethylene-responsive transcription factor At1g16060 isoform X1 [Sesamum indicum]	superfamily	444663	69	141	9.35442e-12	59.9713	cl00033	AP2 superfamily	 - 	 - 
+Q#235 - >XP_011070807.1 ethylene-responsive transcription factor ERF069 [Sesamum indicum]	specific	237985	79	120	5.40793e-21	82.3195	cd00018	AP2	C	cl00033
+Q#236 - >XP_011070810.1 ethylene-responsive transcription factor ERF118-like [Sesamum indicum]	specific	197689	111	171	1.22394e-25	97.7208	smart00380	AP2	 - 	cl00033
+Q#237 - >XP_011070834.1 AP2/ERF and B3 domain-containing transcription factor RAV1-like [Sesamum indicum]	specific	396783	187	290	6.93994e-32	115.933	pfam02362	B3	 - 	cl15242
+Q#237 - >XP_011070834.1 AP2/ERF and B3 domain-containing transcription factor RAV1-like [Sesamum indicum]	specific	197689	61	122	7.39814e-26	98.4912	smart00380	AP2	 - 	cl00033
+Q#238 - >XP_011071299.1 ethylene-responsive transcription factor ESR2-like [Sesamum indicum]	specific	197689	50	106	8.78689e-32	114.67	smart00380	AP2	 - 	cl00033
+Q#239 - >XP_011072131.1 ethylene-responsive transcription factor ERF027 [Sesamum indicum]	specific	197689	73	129	2.27474e-17	73.4533	smart00380	AP2	 - 	cl00033
+Q#240 - >XP_011072408.1 dehydration-responsive element-binding protein 3 [Sesamum indicum]	specific	197689	43	104	4.23031e-33	113.514	smart00380	AP2	 - 	cl00033
+Q#241 - >XP_011072652.1 AP2-like ethylene-responsive transcription factor AIL1, partial [Sesamum indicum]	specific	197689	360	423	2.80789e-26	101.188	smart00380	AP2	 - 	cl00033
+Q#241 - >XP_011072652.1 AP2-like ethylene-responsive transcription factor AIL1, partial [Sesamum indicum]	specific	197689	257	329	3.27298e-24	95.4096	smart00380	AP2	 - 	cl00033
+Q#242 - >XP_011072679.1 ethylene-responsive transcription factor RAP2-12-like isoform X1 [Sesamum indicum]	specific	197689	119	177	2.25965e-34	121.603	smart00380	AP2	 - 	cl00033
+Q#243 - >XP_011073204.1 ethylene-responsive transcription factor ERF113 [Sesamum indicum]	specific	197689	64	122	2.05973e-21	84.6241	smart00380	AP2	 - 	cl00033
+Q#244 - >XP_011073356.1 ethylene-responsive transcription factor ERF003-like [Sesamum indicum]	specific	197689	7	66	2.004e-35	118.136	smart00380	AP2	 - 	cl00033
+Q#245 - >XP_011073364.1 ethylene-responsive transcription factor ERF084 [Sesamum indicum]	specific	197689	135	195	2.99678e-16	71.5273	smart00380	AP2	 - 	cl00033
+Q#246 - >XP_011073438.1 ethylene-responsive transcription factor WIN1-like [Sesamum indicum]	specific	197689	6	68	2.16185e-34	115.825	smart00380	AP2	 - 	cl00033
+Q#247 - >XP_011073519.1 ethylene-responsive transcription factor 1B-like [Sesamum indicum]	specific	197689	99	162	1.43117e-19	79.2313	smart00380	AP2	 - 	cl00033
+Q#248 - >XP_011073588.1 ethylene-responsive transcription factor CRF2-like [Sesamum indicum]	specific	197689	121	177	1.71742e-33	117.751	smart00380	AP2	 - 	cl00033
+Q#249 - >XP_011073669.1 AP2-like ethylene-responsive transcription factor AIL1 isoform X1 [Sesamum indicum]	specific	197689	373	438	6.81551e-26	100.417	smart00380	AP2	 - 	cl00033
+Q#249 - >XP_011073669.1 AP2-like ethylene-responsive transcription factor AIL1 isoform X1 [Sesamum indicum]	specific	197689	271	343	1.81744e-23	93.8688	smart00380	AP2	 - 	cl00033
+Q#250 - >XP_011073670.1 AP2-like ethylene-responsive transcription factor AIL1 isoform X2 [Sesamum indicum]	specific	197689	373	437	2.39142e-27	104.654	smart00380	AP2	 - 	cl00033
+Q#250 - >XP_011073670.1 AP2-like ethylene-responsive transcription factor AIL1 isoform X2 [Sesamum indicum]	specific	197689	271	343	1.88569e-23	93.4836	smart00380	AP2	 - 	cl00033
+Q#251 - >XP_011073756.1 ethylene-responsive transcription factor ERF061-like [Sesamum indicum]	specific	197689	106	167	4.81733e-16	71.1421	smart00380	AP2	 - 	cl00033
+Q#252 - >XP_011073782.1 ethylene-responsive transcription factor ERF062-like [Sesamum indicum]	specific	197689	190	248	1.82414e-31	113.129	smart00380	AP2	 - 	cl00033
+Q#253 - >XP_011074161.1 ethylene-responsive transcription factor RAP2-13 [Sesamum indicum]	specific	197689	159	221	2.45356e-34	120.062	smart00380	AP2	 - 	cl00033
+Q#253 - >XP_011074161.1 ethylene-responsive transcription factor RAP2-13 [Sesamum indicum]	superfamily	473869	199	250	0.00811947	36.0087	cl21461	Globin-like superfamily	N	 - 
+Q#254 - >XP_011074331.1 AP2-like ethylene-responsive transcription factor ANT [Sesamum indicum]	specific	197689	347	410	1.93039e-27	104.654	smart00380	AP2	 - 	cl00033
+Q#254 - >XP_011074331.1 AP2-like ethylene-responsive transcription factor ANT [Sesamum indicum]	specific	197689	244	316	6.11587e-24	95.0244	smart00380	AP2	 - 	cl00033
+Q#255 - >XP_011074400.1 ethylene-responsive transcription factor ERF008-like [Sesamum indicum]	specific	197689	32	89	2.97471e-31	106.58	smart00380	AP2	 - 	cl00033
+Q#256 - >XP_011074860.1 ethylene-responsive transcription factor ERF014 [Sesamum indicum]	specific	197689	23	80	4.03665e-21	83.4685	smart00380	AP2	 - 	cl00033
+Q#257 - >XP_011075059.1 ethylene-responsive transcription factor RAP2-11-like [Sesamum indicum]	specific	197689	32	88	2.71645e-33	116.21	smart00380	AP2	 - 	cl00033
+Q#258 - >XP_011075213.1 dehydration-responsive element-binding protein 2F [Sesamum indicum]	specific	197689	30	89	4.00786e-33	115.825	smart00380	AP2	 - 	cl00033
+Q#259 - >XP_011076033.1 ethylene-responsive transcription factor CRF4-like [Sesamum indicum]	specific	197689	130	186	4.94953e-35	123.529	smart00380	AP2	 - 	cl00033
+Q#260 - >XP_011076239.2 LOW QUALITY PROTEIN: ethylene-responsive transcription factor ERF025 [Sesamum indicum]	specific	197689	35	90	1.47067e-17	73.0681	smart00380	AP2	 - 	cl00033
+Q#261 - >XP_011076240.1 dehydration-responsive element-binding protein 1D [Sesamum indicum]	specific	237985	72	130	4.04674e-29	103.505	cd00018	AP2	 - 	cl00033
+Q#262 - >XP_011076435.1 ethylene-responsive transcription factor ERF106-like [Sesamum indicum]	specific	197689	149	199	7.47634e-28	100.417	smart00380	AP2	 - 	cl00033
+Q#263 - >XP_011076436.1 ethylene-responsive transcription factor 5-like [Sesamum indicum]	specific	197689	164	222	1.54772e-32	115.055	smart00380	AP2	 - 	cl00033
+Q#264 - >XP_011076437.2 LOW QUALITY PROTEIN: ethylene-responsive transcription factor 2-like [Sesamum indicum]	specific	197689	108	167	5.43716e-33	114.284	smart00380	AP2	 - 	cl00033
+Q#265 - >XP_011076647.1 dehydration-responsive element-binding protein 2A-like [Sesamum indicum]	specific	197689	90	147	2.05452e-30	110.818	smart00380	AP2	 - 	cl00033
+Q#266 - >XP_011076671.1 ethylene-responsive transcription factor ABI4 [Sesamum indicum]	specific	197689	68	126	3.46125e-22	88.0909	smart00380	AP2	 - 	cl00033
+Q#267 - >XP_011076875.2 ethylene-responsive transcription factor ERF118-like [Sesamum indicum]	specific	197689	81	121	1.24594e-19	79.6165	smart00380	AP2	C	cl00033
+Q#268 - >XP_011076896.1 ethylene-responsive transcription factor ERF118 [Sesamum indicum]	specific	197689	111	158	4.63228e-25	96.18	smart00380	AP2	C	cl00033
+Q#269 - >XP_011077024.1 AP2-like ethylene-responsive transcription factor TOE3 isoform X2 [Sesamum indicum]	specific	197689	163	225	4.61797e-15	69.2161	smart00380	AP2	 - 	cl00033
+Q#269 - >XP_011077024.1 AP2-like ethylene-responsive transcription factor TOE3 isoform X2 [Sesamum indicum]	specific	197689	255	302	1.10601e-14	68.4457	smart00380	AP2	 - 	cl00033
+Q#270 - >XP_011077145.1 AP2-like ethylene-responsive transcription factor BBM2 [Sesamum indicum]	specific	197689	376	440	1.43589e-26	102.728	smart00380	AP2	 - 	cl00033
+Q#270 - >XP_011077145.1 AP2-like ethylene-responsive transcription factor BBM2 [Sesamum indicum]	specific	197689	274	346	3.36623e-25	98.8764	smart00380	AP2	 - 	cl00033
+Q#271 - >XP_011077234.1 AP2/ERF and B3 domain-containing transcription factor RAV1-like [Sesamum indicum]	specific	396783	183	286	2.99064e-33	119.015	pfam02362	B3	 - 	cl15242
+Q#271 - >XP_011077234.1 AP2/ERF and B3 domain-containing transcription factor RAV1-like [Sesamum indicum]	specific	197689	57	118	1.65442e-25	97.3356	smart00380	AP2	 - 	cl00033
+Q#272 - >XP_011077236.1 ethylene-responsive transcription factor 1B-like [Sesamum indicum]	specific	197689	55	113	5.34291e-32	110.047	smart00380	AP2	 - 	cl00033
+Q#273 - >XP_011077383.1 floral homeotic protein APETALA 2 [Sesamum indicum]	specific	197689	233	296	1.35336e-27	104.654	smart00380	AP2	 - 	cl00033
+Q#273 - >XP_011077383.1 floral homeotic protein APETALA 2 [Sesamum indicum]	superfamily	444663	141	203	2.76588e-13	64.5937	cl00033	AP2 superfamily	 - 	 - 
+Q#274 - >XP_011078131.1 ethylene-responsive transcription factor ERF017-like [Sesamum indicum]	specific	197689	28	90	1.36473e-31	109.662	smart00380	AP2	 - 	cl00033
+Q#275 - >XP_011078266.1 ethylene-responsive transcription factor TINY [Sesamum indicum]	specific	197689	72	131	9.04895e-34	116.981	smart00380	AP2	 - 	cl00033
+Q#276 - >XP_011078371.1 ethylene-responsive transcription factor 10-like [Sesamum indicum]	superfamily	444663	15	54	1.97696e-14	64.2085	cl00033	AP2 superfamily	C	 - 
+Q#277 - >XP_011078716.1 ethylene-responsive transcription factor WRI1 [Sesamum indicum]	specific	197689	64	136	2.64057e-21	86.5501	smart00380	AP2	 - 	cl00033
+Q#277 - >XP_011078716.1 ethylene-responsive transcription factor WRI1 [Sesamum indicum]	specific	197689	166	228	1.34655e-17	76.5349	smart00380	AP2	 - 	cl00033
+Q#278 - >XP_011079396.1 ethylene-responsive transcription factor RAP2-12-like [Sesamum indicum]	specific	197689	119	182	1.96249e-35	124.3	smart00380	AP2	 - 	cl00033
+Q#279 - >XP_011079401.1 ethylene-responsive transcription factor RAP2-12-like [Sesamum indicum]	specific	197689	119	182	1.96249e-35	124.3	smart00380	AP2	 - 	cl00033
+Q#280 - >XP_011079624.1 ethylene-responsive transcription factor ERF071 [Sesamum indicum]	specific	197689	71	132	5.53942e-35	119.677	smart00380	AP2	 - 	cl00033
+Q#281 - >XP_011080034.1 ethylene-responsive transcription factor 1B-like [Sesamum indicum]	specific	197689	96	131	4.62814e-15	67.6753	smart00380	AP2	C	cl00033
+Q#282 - >XP_011080300.1 ethylene-responsive transcription factor ERF096-like [Sesamum indicum]	specific	197689	21	80	1.34099e-17	72.2977	smart00380	AP2	 - 	cl00033
+Q#283 - >XP_011080301.1 ethylene-responsive transcription factor ERF098-like [Sesamum indicum]	specific	197689	16	76	1.58368e-20	79.2313	smart00380	AP2	 - 	cl00033
+Q#284 - >XP_011080643.1 pathogenesis-related genes transcriptional activator PTI6 [Sesamum indicum]	specific	197689	105	168	9.00888e-28	100.417	smart00380	AP2	 - 	cl00033
+Q#285 - >XP_011080873.1 ethylene-responsive transcription factor CRF2 [Sesamum indicum]	specific	197689	147	203	9.73318e-33	116.596	smart00380	AP2	 - 	cl00033
+Q#286 - >XP_011081034.1 ethylene-responsive transcription factor ERF026 [Sesamum indicum]	specific	197689	88	143	2.9804e-16	70.7569	smart00380	AP2	 - 	cl00033
+Q#287 - >XP_011081035.1 dehydration-responsive element-binding protein 1D-like [Sesamum indicum]	specific	237985	48	106	8.29807e-27	97.3422	cd00018	AP2	 - 	cl00033
+Q#288 - >XP_011081304.1 ethylene-responsive transcription factor 5-like [Sesamum indicum]	specific	197689	135	185	2.14905e-26	97.3356	smart00380	AP2	 - 	cl00033
+Q#289 - >XP_011081306.2 ethylene-responsive transcription factor ERF039-like [Sesamum indicum]	specific	197689	81	139	7.44976e-23	88.0909	smart00380	AP2	 - 	cl00033
+Q#290 - >XP_011081402.2 ethylene-responsive transcription factor 1A-like [Sesamum indicum]	specific	197689	120	184	8.5971e-33	113.514	smart00380	AP2	 - 	cl00033
+Q#291 - >XP_011081566.1 ethylene-responsive transcription factor WIN1-like [Sesamum indicum]	specific	197689	7	70	6.38489e-23	87.3205	smart00380	AP2	 - 	cl00033
+Q#292 - >XP_011081645.1 ethylene-responsive transcription factor TINY-like [Sesamum indicum]	specific	197689	46	107	1.65276e-30	107.351	smart00380	AP2	 - 	cl00033
+Q#293 - >XP_011081716.1 ethylene-responsive transcription factor WIN1 [Sesamum indicum]	specific	197689	6	67	2.4189e-37	123.529	smart00380	AP2	 - 	cl00033
+Q#294 - >XP_011081953.2 ethylene-responsive transcription factor ERF018-like [Sesamum indicum]	specific	197689	51	113	2.46566e-30	107.736	smart00380	AP2	 - 	cl00033
+Q#295 - >XP_011082170.1 ethylene-responsive transcription factor ERF003-like [Sesamum indicum]	specific	197689	7	69	3.79856e-36	120.062	smart00380	AP2	 - 	cl00033
+Q#296 - >XP_011082623.1 AP2-like ethylene-responsive transcription factor At1g16060 isoform X1 [Sesamum indicum]	specific	197689	149	211	3.57396e-22	88.0909	smart00380	AP2	 - 	cl00033
+Q#296 - >XP_011082623.1 AP2-like ethylene-responsive transcription factor At1g16060 isoform X1 [Sesamum indicum]	superfamily	444663	47	119	1.58342e-11	58.8157	cl00033	AP2 superfamily	 - 	 - 
+Q#297 - >XP_011082628.1 AP2-like ethylene-responsive transcription factor At1g16060 isoform X2 [Sesamum indicum]	specific	197689	146	208	3.88084e-22	88.0909	smart00380	AP2	 - 	cl00033
+Q#297 - >XP_011082628.1 AP2-like ethylene-responsive transcription factor At1g16060 isoform X2 [Sesamum indicum]	superfamily	444663	47	116	1.58549e-07	47.6449	cl00033	AP2 superfamily	 - 	 - 
+Q#298 - >XP_011082648.1 ethylene-responsive transcription factor 14 [Sesamum indicum]	specific	197689	26	82	3.06724e-29	101.573	smart00380	AP2	 - 	cl00033
+Q#299 - >XP_011083628.1 dehydration-responsive element-binding protein 2D-like [Sesamum indicum]	specific	197689	40	102	2.52383e-32	111.588	smart00380	AP2	 - 	cl00033
+Q#300 - >XP_011083994.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	396783	160	245	5.10844e-24	94.3617	pfam02362	B3	 - 	cl15242
+Q#300 - >XP_011083994.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	237985	42	100	1.92582e-22	88.8679	cd00018	AP2	 - 	cl00033
+Q#301 - >XP_011083995.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	396783	160	245	5.10844e-24	94.3617	pfam02362	B3	 - 	cl15242
+Q#301 - >XP_011083995.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	237985	42	100	1.92582e-22	88.8679	cd00018	AP2	 - 	cl00033
+Q#302 - >XP_011083998.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	396783	160	245	5.10844e-24	94.3617	pfam02362	B3	 - 	cl15242
+Q#302 - >XP_011083998.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	237985	42	100	1.92582e-22	88.8679	cd00018	AP2	 - 	cl00033
+Q#303 - >XP_011083999.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	396783	160	245	5.10844e-24	94.3617	pfam02362	B3	 - 	cl15242
+Q#303 - >XP_011083999.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	237985	42	100	1.92582e-22	88.8679	cd00018	AP2	 - 	cl00033
+Q#304 - >XP_011084481.1 ethylene-responsive transcription factor CRF4-like [Sesamum indicum]	specific	197689	122	182	5.3419e-36	125.455	smart00380	AP2	 - 	cl00033
+Q#305 - >XP_011084677.1 AP2-like ethylene-responsive transcription factor AIL1 isoform X1 [Sesamum indicum]	specific	197689	348	412	1.16239e-26	103.114	smart00380	AP2	 - 	cl00033
+Q#305 - >XP_011084677.1 AP2-like ethylene-responsive transcription factor AIL1 isoform X1 [Sesamum indicum]	specific	197689	246	318	4.24327e-25	98.4912	smart00380	AP2	 - 	cl00033
+Q#306 - >XP_011084678.1 AP2-like ethylene-responsive transcription factor AIL1 isoform X2 [Sesamum indicum]	specific	197689	347	411	1.11574e-26	103.114	smart00380	AP2	 - 	cl00033
+Q#306 - >XP_011084678.1 AP2-like ethylene-responsive transcription factor AIL1 isoform X2 [Sesamum indicum]	specific	197689	245	317	4.11377e-25	98.4912	smart00380	AP2	 - 	cl00033
+Q#307 - >XP_011084679.1 AP2-like ethylene-responsive transcription factor BBM isoform X3 [Sesamum indicum]	specific	197689	315	379	2.25504e-26	101.958	smart00380	AP2	 - 	cl00033
+Q#307 - >XP_011084679.1 AP2-like ethylene-responsive transcription factor BBM isoform X3 [Sesamum indicum]	specific	197689	213	285	8.78559e-25	97.7208	smart00380	AP2	 - 	cl00033
+Q#308 - >XP_011084680.1 AP2-like ethylene-responsive transcription factor BBM isoform X4 [Sesamum indicum]	specific	197689	314	378	2.14247e-26	101.958	smart00380	AP2	 - 	cl00033
+Q#308 - >XP_011084680.1 AP2-like ethylene-responsive transcription factor BBM isoform X4 [Sesamum indicum]	specific	197689	212	284	8.43207e-25	97.7208	smart00380	AP2	 - 	cl00033
+Q#309 - >XP_011084760.1 ethylene-responsive transcription factor RAP2-2-like [Sesamum indicum]	specific	197689	59	114	8.40642e-29	101.958	smart00380	AP2	 - 	cl00033
+Q#310 - >XP_011084866.1 dehydration-responsive element-binding protein 2C-like [Sesamum indicum]	specific	237985	82	142	1.61289e-30	110.439	cd00018	AP2	 - 	cl00033
+Q#311 - >XP_011085351.2 ethylene-responsive transcription factor ERF054-like, partial [Sesamum indicum]	specific	197689	161	220	4.47483e-35	123.144	smart00380	AP2	 - 	cl00033
+Q#312 - >XP_011085852.1 ethylene-responsive transcription factor 3-like [Sesamum indicum]	specific	237985	37	94	2.85407e-32	115.061	cd00018	AP2	 - 	cl00033
+Q#313 - >XP_011085861.2 ethylene-responsive transcription factor WRI1-like [Sesamum indicum]	specific	237985	161	216	5.72313e-16	69.2227	cd00018	AP2	 - 	cl00033
+Q#313 - >XP_011085861.2 ethylene-responsive transcription factor WRI1-like [Sesamum indicum]	superfamily	444663	60	132	1.4782e-06	44.1781	cl00033	AP2 superfamily	 - 	 - 
+Q#314 - >XP_011085905.1 ethylene-responsive transcription factor 1B-like [Sesamum indicum]	specific	197689	25	84	3.69572e-28	98.4912	smart00380	AP2	 - 	cl00033
+Q#315 - >XP_011085906.1 ethylene-responsive transcription factor 1B-like [Sesamum indicum]	specific	197689	35	93	3.08612e-30	104.654	smart00380	AP2	 - 	cl00033
+Q#316 - >XP_011086646.1 ethylene-responsive transcription factor ESR2-like [Sesamum indicum]	specific	197689	49	105	2.59571e-31	113.899	smart00380	AP2	 - 	cl00033
+Q#317 - >XP_011086884.1 ethylene-responsive transcription factor ERF113 isoform X1 [Sesamum indicum]	specific	197689	61	119	6.8522e-37	124.685	smart00380	AP2	 - 	cl00033
+Q#318 - >XP_011086885.1 ethylene-responsive transcription factor ERF113 isoform X2 [Sesamum indicum]	specific	197689	35	93	1.39935e-37	125.455	smart00380	AP2	 - 	cl00033
+Q#319 - >XP_011088263.1 ethylene-responsive transcription factor ERF109 [Sesamum indicum]	specific	197689	129	190	6.36464e-27	99.6468	smart00380	AP2	 - 	cl00033
+Q#320 - >XP_011089199.1 dehydration-responsive element-binding protein 1D-like [Sesamum indicum]	specific	237985	51	103	4.71646e-21	82.7047	cd00018	AP2	 - 	cl00033
+Q#321 - >XP_011089231.1 ethylene-responsive transcription factor RAP2-11-like [Sesamum indicum]	specific	197689	29	90	3.14475e-32	113.129	smart00380	AP2	 - 	cl00033
+Q#322 - >XP_011089376.1 ethylene-responsive transcription factor RAP2-7-like isoform X2 [Sesamum indicum]	specific	197689	149	211	1.37377e-14	68.0605	smart00380	AP2	 - 	cl00033
+Q#322 - >XP_011089376.1 ethylene-responsive transcription factor RAP2-7-like isoform X2 [Sesamum indicum]	specific	197689	241	289	2.30643e-14	67.6753	smart00380	AP2	 - 	cl00033
+Q#323 - >XP_011089852.1 ethylene-responsive transcription factor RAP2-7 isoform X1 [Sesamum indicum]	specific	197689	252	315	1.43208e-28	107.351	smart00380	AP2	 - 	cl00033
+Q#323 - >XP_011089852.1 ethylene-responsive transcription factor RAP2-7 isoform X1 [Sesamum indicum]	specific	197689	160	222	2.1898e-14	67.6753	smart00380	AP2	 - 	cl00033
+Q#324 - >XP_011089857.1 ethylene-responsive transcription factor ERF034 [Sesamum indicum]	specific	197689	108	166	1.11222e-31	111.973	smart00380	AP2	 - 	cl00033
+Q#325 - >XP_011090449.1 ethylene-responsive transcription factor ABR1-like [Sesamum indicum]	specific	197689	178	237	2.22983e-35	123.914	smart00380	AP2	 - 	cl00033
+Q#326 - >XP_011090520.1 ethylene-responsive transcription factor ERF060 [Sesamum indicum]	specific	197689	124	183	5.01904e-36	124.3	smart00380	AP2	 - 	cl00033
+Q#327 - >XP_011090930.1 ethylene-responsive transcription factor ERF086 [Sesamum indicum]	specific	197689	52	108	9.12047e-30	108.506	smart00380	AP2	 - 	cl00033
+Q#328 - >XP_011091185.1 ethylene-responsive transcription factor TINY [Sesamum indicum]	specific	197689	68	129	3.91896e-33	114.67	smart00380	AP2	 - 	cl00033
+Q#329 - >XP_011091214.1 ethylene-responsive transcription factor 1B [Sesamum indicum]	specific	197689	99	163	2.13082e-21	83.8537	smart00380	AP2	 - 	cl00033
+Q#330 - >XP_011091224.1 ethylene-responsive transcription factor ERF096 [Sesamum indicum]	specific	197689	16	75	2.17154e-28	98.4912	smart00380	AP2	 - 	cl00033
+Q#331 - >XP_011091225.1 ethylene-responsive transcription factor ERF098-like [Sesamum indicum]	specific	197689	25	89	1.70597e-33	111.588	smart00380	AP2	 - 	cl00033
+Q#332 - >XP_011091699.1 ethylene-responsive transcription factor ERF062 [Sesamum indicum]	specific	197689	246	302	2.96789e-30	111.203	smart00380	AP2	 - 	cl00033
+Q#333 - >XP_011091887.1 ethylene-responsive transcription factor WRI1-like [Sesamum indicum]	specific	197689	67	139	4.40162e-22	88.8613	smart00380	AP2	 - 	cl00033
+Q#333 - >XP_011091887.1 ethylene-responsive transcription factor WRI1-like [Sesamum indicum]	specific	197689	169	232	3.28516e-15	69.6013	smart00380	AP2	 - 	cl00033
+Q#334 - >XP_011092575.1 ethylene-responsive transcription factor ERF109-like [Sesamum indicum]	specific	197689	124	185	3.72364e-25	94.6392	smart00380	AP2	 - 	cl00033
+Q#335 - >XP_011093108.1 pathogenesis-related genes transcriptional activator PTI6 [Sesamum indicum]	specific	197689	120	182	4.10833e-35	121.603	smart00380	AP2	 - 	cl00033
+Q#336 - >XP_011093328.1 ethylene-responsive transcription factor ERF039 [Sesamum indicum]	specific	197689	86	144	2.38583e-32	112.744	smart00380	AP2	 - 	cl00033
+Q#337 - >XP_011093630.1 ethylene-responsive transcription factor TINY-like [Sesamum indicum]	specific	197689	57	116	4.20624e-32	111.973	smart00380	AP2	 - 	cl00033
+Q#338 - >XP_011093871.1 ethylene-responsive transcription factor ERF017-like [Sesamum indicum]	specific	197689	23	85	1.03259e-31	110.432	smart00380	AP2	 - 	cl00033
+Q#339 - >XP_011094016.1 ethylene-responsive transcription factor ERF017-like [Sesamum indicum]	specific	197689	58	98	1.96672e-18	75.3793	smart00380	AP2	N	cl00033
+Q#340 - >XP_011094406.1 ethylene-responsive transcription factor 1-like [Sesamum indicum]	specific	197689	115	167	1.68656e-26	96.5652	smart00380	AP2	 - 	cl00033
+Q#341 - >XP_011094407.1 ethylene-responsive transcription factor ERF024-like [Sesamum indicum]	specific	197689	38	95	2.17375e-29	103.499	smart00380	AP2	 - 	cl00033
+Q#342 - >XP_011094418.1 ethylene-responsive transcription factor 13-like [Sesamum indicum]	specific	197689	83	143	2.03662e-33	113.514	smart00380	AP2	 - 	cl00033
+Q#343 - >XP_011094429.2 ethylene-responsive transcription factor 1-like [Sesamum indicum]	specific	197689	92	144	7.15137e-29	101.958	smart00380	AP2	 - 	cl00033
+Q#344 - >XP_011094665.1 ethylene-responsive transcription factor ERF087-like [Sesamum indicum]	specific	197689	26	82	3.15982e-31	110.432	smart00380	AP2	 - 	cl00033
+Q#345 - >XP_011094793.1 pathogenesis-related genes transcriptional activator PTI6 [Sesamum indicum]	specific	197689	115	171	1.25159e-32	115.44	smart00380	AP2	 - 	cl00033
+Q#346 - >XP_011095450.1 ethylene-responsive transcription factor 3-like [Sesamum indicum]	specific	197689	29	90	1.35009e-33	115.44	smart00380	AP2	 - 	cl00033
+Q#347 - >XP_011095709.1 ethylene-responsive transcription factor ERF020 [Sesamum indicum]	specific	197689	22	87	1.32232e-24	90.4021	smart00380	AP2	 - 	cl00033
+Q#348 - >XP_011096343.1 ethylene-responsive transcription factor 12 [Sesamum indicum]	specific	197689	8	65	2.64887e-31	106.58	smart00380	AP2	 - 	cl00033
+Q#349 - >XP_011096383.1 LOW QUALITY PROTEIN: pathogenesis-related genes transcriptional activator PTI5-like [Sesamum indicum]	specific	197689	59	118	2.76854e-34	114.67	smart00380	AP2	 - 	cl00033
+Q#350 - >XP_011096448.1 ethylene-responsive transcription factor ERF091 [Sesamum indicum]	specific	197689	119	183	5.62296e-32	112.358	smart00380	AP2	 - 	cl00033
+Q#351 - >XP_011096748.1 AP2-like ethylene-responsive transcription factor At2g41710 isoform X1 [Sesamum indicum]	superfamily	444663	69	139	2.13946e-11	58.8157	cl00033	AP2 superfamily	 - 	 - 
+Q#352 - >XP_011096749.1 AP2-like ethylene-responsive transcription factor At2g41710 isoform X2 [Sesamum indicum]	superfamily	444663	69	139	1.98736e-11	59.2009	cl00033	AP2 superfamily	 - 	 - 
+Q#353 - >XP_011096751.1 AP2-like ethylene-responsive transcription factor At2g41710 isoform X3 [Sesamum indicum]	superfamily	444663	69	139	2.50918e-11	58.8157	cl00033	AP2 superfamily	 - 	 - 
+Q#354 - >XP_011097248.1 floral homeotic protein APETALA 2-like isoform X1 [Sesamum indicum]	specific	197689	242	304	1.67422e-25	99.2616	smart00380	AP2	 - 	cl00033
+Q#354 - >XP_011097248.1 floral homeotic protein APETALA 2-like isoform X1 [Sesamum indicum]	superfamily	444663	150	212	8.19167e-13	63.0529	cl00033	AP2 superfamily	 - 	 - 
+Q#355 - >XP_011097250.1 floral homeotic protein APETALA 2-like isoform X2 [Sesamum indicum]	specific	197689	242	304	1.77159e-25	98.8764	smart00380	AP2	 - 	cl00033
+Q#355 - >XP_011097250.1 floral homeotic protein APETALA 2-like isoform X2 [Sesamum indicum]	superfamily	444663	150	212	8.92118e-13	63.0529	cl00033	AP2 superfamily	 - 	 - 
+Q#356 - >XP_011097469.1 AP2-like ethylene-responsive transcription factor AIL6 isoform X1 [Sesamum indicum]	specific	197689	212	284	2.04154e-24	95.7948	smart00380	AP2	 - 	cl00033
+Q#356 - >XP_011097469.1 AP2-like ethylene-responsive transcription factor AIL6 isoform X1 [Sesamum indicum]	superfamily	444663	314	378	1.10656e-13	65.7493	cl00033	AP2 superfamily	 - 	 - 
+Q#357 - >XP_011097470.1 AP2-like ethylene-responsive transcription factor AIL6 isoform X2 [Sesamum indicum]	specific	197689	202	274	2.33261e-24	95.7948	smart00380	AP2	 - 	cl00033
+Q#357 - >XP_011097470.1 AP2-like ethylene-responsive transcription factor AIL6 isoform X2 [Sesamum indicum]	superfamily	444663	304	368	1.68039e-13	64.9789	cl00033	AP2 superfamily	 - 	 - 
+Q#358 - >XP_011097593.1 ethylene-responsive transcription factor RAP2-4 [Sesamum indicum]	specific	197689	173	232	2.73419e-35	123.529	smart00380	AP2	 - 	cl00033
+Q#359 - >XP_011097839.1 ethylene-responsive transcription factor 3-like [Sesamum indicum]	specific	197689	30	90	4.80397e-34	116.596	smart00380	AP2	 - 	cl00033
+Q#360 - >XP_011098323.1 ethylene-responsive transcription factor RAP2-13-like [Sesamum indicum]	specific	197689	179	241	1.64099e-34	120.833	smart00380	AP2	 - 	cl00033
+Q#360 - >XP_011098323.1 ethylene-responsive transcription factor RAP2-13-like [Sesamum indicum]	superfamily	473869	219	271	0.0077521	36.3939	cl21461	Globin-like superfamily	N	 - 
+Q#361 - >XP_011098579.1 AP2-like ethylene-responsive transcription factor At1g16060 [Sesamum indicum]	specific	197689	168	230	3.5354e-24	94.254	smart00380	AP2	 - 	cl00033
+Q#361 - >XP_011098579.1 AP2-like ethylene-responsive transcription factor At1g16060 [Sesamum indicum]	superfamily	444663	66	137	1.2431e-10	56.5045	cl00033	AP2 superfamily	 - 	 - 
+Q#362 - >XP_011098777.1 ethylene-responsive transcription factor 10-like [Sesamum indicum]	specific	237985	48	105	5.33735e-32	115.061	cd00018	AP2	 - 	cl00033
+Q#363 - >XP_011098959.1 ethylene-responsive transcription factor ERF022 [Sesamum indicum]	specific	197689	13	70	3.27154e-21	81.9277	smart00380	AP2	 - 	cl00033
+Q#364 - >XP_011099110.1 floral homeotic protein APETALA 2 isoform X1 [Sesamum indicum]	specific	197689	251	314	2.24863e-26	101.573	smart00380	AP2	 - 	cl00033
+Q#364 - >XP_011099110.1 floral homeotic protein APETALA 2 isoform X1 [Sesamum indicum]	superfamily	444663	159	220	1.2136e-12	62.6677	cl00033	AP2 superfamily	 - 	 - 
+Q#365 - >XP_011099111.1 floral homeotic protein APETALA 2 isoform X2 [Sesamum indicum]	specific	197689	251	314	2.5271e-26	101.188	smart00380	AP2	 - 	cl00033
+Q#365 - >XP_011099111.1 floral homeotic protein APETALA 2 isoform X2 [Sesamum indicum]	superfamily	444663	159	220	1.30164e-12	62.6677	cl00033	AP2 superfamily	 - 	 - 
+Q#366 - >XP_011099412.1 AP2-like ethylene-responsive transcription factor ANT isoform X1 [Sesamum indicum]	specific	197689	411	476	1.91146e-26	102.343	smart00380	AP2	 - 	cl00033
+Q#366 - >XP_011099412.1 AP2-like ethylene-responsive transcription factor ANT isoform X1 [Sesamum indicum]	specific	197689	309	381	2.70789e-24	96.18	smart00380	AP2	 - 	cl00033
+Q#367 - >XP_011099413.1 AP2-like ethylene-responsive transcription factor ANT isoform X2 [Sesamum indicum]	specific	197689	411	475	6.31058e-28	106.58	smart00380	AP2	 - 	cl00033
+Q#367 - >XP_011099413.1 AP2-like ethylene-responsive transcription factor ANT isoform X2 [Sesamum indicum]	specific	197689	309	381	2.70313e-24	96.18	smart00380	AP2	 - 	cl00033
+Q#368 - >XP_011100355.1 ethylene-responsive transcription factor 4-like [Sesamum indicum]	specific	197689	22	84	2.02543e-22	86.1649	smart00380	AP2	 - 	cl00033
+Q#369 - >XP_011101035.1 LOW QUALITY PROTEIN: ethylene-responsive transcription factor ERF061 [Sesamum indicum]	specific	197689	101	155	4.44137e-24	92.3281	smart00380	AP2	 - 	cl00033
+Q#370 - >XP_011101098.1 ethylene-responsive transcription factor 5 [Sesamum indicum]	specific	197689	109	167	2.68646e-33	115.825	smart00380	AP2	 - 	cl00033
+Q#371 - >XP_011101099.1 ethylene-responsive transcription factor ERF107 [Sesamum indicum]	specific	197689	130	188	1.455e-32	112.358	smart00380	AP2	 - 	cl00033
+Q#372 - >XP_011101172.1 dehydration-responsive element-binding protein 1B [Sesamum indicum]	specific	237985	56	114	3.21062e-31	108.128	cd00018	AP2	 - 	cl00033
+Q#373 - >XP_011101230.1 ethylene-responsive transcription factor ABR1-like [Sesamum indicum]	specific	197689	212	271	6.17766e-22	88.4761	smart00380	AP2	 - 	cl00033
+Q#374 - >XP_011102158.1 ethylene-responsive transcription factor RAP2-7 isoform X1 [Sesamum indicum]	superfamily	444663	158	220	1.25572e-13	65.3641	cl00033	AP2 superfamily	 - 	 - 
+Q#375 - >XP_011102159.1 ethylene-responsive transcription factor RAP2-7 isoform X2 [Sesamum indicum]	superfamily	444663	158	220	1.2992e-13	64.9789	cl00033	AP2 superfamily	 - 	 - 
+Q#376 - >XP_011102172.1 ethylene-responsive transcription factor RAP2-7 isoform X1 [Sesamum indicum]	superfamily	444663	158	220	1.21937e-13	65.3641	cl00033	AP2 superfamily	 - 	 - 
+Q#377 - >XP_011102173.1 ethylene-responsive transcription factor RAP2-7 isoform X2 [Sesamum indicum]	superfamily	444663	158	220	1.28649e-13	65.3641	cl00033	AP2 superfamily	 - 	 - 
+Q#378 - >XP_020547685.1 AP2-like ethylene-responsive transcription factor At1g16060 [Sesamum indicum]	specific	237985	145	206	6.4934e-24	93.105	cd00018	AP2	 - 	cl00033
+Q#378 - >XP_020547685.1 AP2-like ethylene-responsive transcription factor At1g16060 [Sesamum indicum]	superfamily	444663	44	116	8.1094e-13	62.6677	cl00033	AP2 superfamily	 - 	 - 
+Q#379 - >XP_020547716.1 AP2-like ethylene-responsive transcription factor At1g16060 isoform X2 [Sesamum indicum]	specific	197689	171	230	2.55227e-19	81.1573	smart00380	AP2	 - 	cl00033
+Q#379 - >XP_020547716.1 AP2-like ethylene-responsive transcription factor At1g16060 isoform X2 [Sesamum indicum]	superfamily	444663	69	141	8.73826e-12	59.9713	cl00033	AP2 superfamily	 - 	 - 
+Q#380 - >XP_020548105.1 ethylene-responsive transcription factor RAP2-12-like isoform X2 [Sesamum indicum]	specific	197689	114	172	2.06744e-34	121.603	smart00380	AP2	 - 	cl00033
+Q#381 - >XP_020548798.1 AP2-like ethylene-responsive transcription factor TOE3 isoform X1 [Sesamum indicum]	specific	197689	255	317	2.60215e-27	103.499	smart00380	AP2	 - 	cl00033
+Q#381 - >XP_020548798.1 AP2-like ethylene-responsive transcription factor TOE3 isoform X1 [Sesamum indicum]	specific	197689	163	225	4.88212e-15	69.2161	smart00380	AP2	 - 	cl00033
+Q#382 - >XP_020548799.1 AP2-like ethylene-responsive transcription factor TOE3 isoform X1 [Sesamum indicum]	specific	197689	255	317	2.60215e-27	103.499	smart00380	AP2	 - 	cl00033
+Q#382 - >XP_020548799.1 AP2-like ethylene-responsive transcription factor TOE3 isoform X1 [Sesamum indicum]	specific	197689	163	225	4.88212e-15	69.2161	smart00380	AP2	 - 	cl00033
+Q#383 - >XP_020550490.1 LOW QUALITY PROTEIN: AP2-like ethylene-responsive transcription factor PLT2, partial [Sesamum indicum]	specific	197689	161	233	2.71067e-25	98.4912	smart00380	AP2	 - 	cl00033
+Q#383 - >XP_020550490.1 LOW QUALITY PROTEIN: AP2-like ethylene-responsive transcription factor PLT2, partial [Sesamum indicum]	superfamily	444663	264	330	2.22011e-13	64.9789	cl00033	AP2 superfamily	 - 	 - 
+Q#384 - >XP_020550603.1 ethylene-responsive transcription factor 13-like [Sesamum indicum]	specific	197689	57	109	3.18798e-23	85.7797	smart00380	AP2	 - 	cl00033
+Q#385 - >XP_020550901.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	396783	160	245	5.10844e-24	94.3617	pfam02362	B3	 - 	cl15242
+Q#385 - >XP_020550901.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	237985	42	100	1.92582e-22	88.8679	cd00018	AP2	 - 	cl00033
+Q#386 - >XP_020550902.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	396783	160	245	5.10844e-24	94.3617	pfam02362	B3	 - 	cl15242
+Q#386 - >XP_020550902.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	237985	42	100	1.92582e-22	88.8679	cd00018	AP2	 - 	cl00033
+Q#387 - >XP_020550903.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	396783	160	245	5.10844e-24	94.3617	pfam02362	B3	 - 	cl15242
+Q#387 - >XP_020550903.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	237985	42	100	1.92582e-22	88.8679	cd00018	AP2	 - 	cl00033
+Q#388 - >XP_020550904.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	396783	160	245	5.10844e-24	94.3617	pfam02362	B3	 - 	cl15242
+Q#388 - >XP_020550904.1 AP2/ERF and B3 domain-containing transcription factor At1g50680 [Sesamum indicum]	specific	237985	42	100	1.92582e-22	88.8679	cd00018	AP2	 - 	cl00033
+Q#389 - >XP_020550945.1 dehydration-responsive element-binding protein 2C-like [Sesamum indicum]	specific	237985	82	142	1.61289e-30	110.439	cd00018	AP2	 - 	cl00033
+Q#390 - >XP_020551266.1 dehydration-responsive element-binding protein 1D-like, partial [Sesamum indicum]	specific	237985	50	108	2.12484e-25	92.7198	cd00018	AP2	 - 	cl00033
+Q#391 - >XP_020551366.1 ethylene-responsive transcription factor 1B-like isoform X1 [Sesamum indicum]	specific	197689	32	96	1.94965e-30	105.04	smart00380	AP2	 - 	cl00033
+Q#392 - >XP_020551367.1 ethylene-responsive transcription factor 1B-like isoform X2 [Sesamum indicum]	specific	197689	23	87	3.22937e-30	103.884	smart00380	AP2	 - 	cl00033
+Q#393 - >XP_020551701.1 uncharacterized protein LOC105168692 [Sesamum indicum]	specific	197689	37	97	7.19717e-31	114.284	smart00380	AP2	 - 	cl00033
+Q#393 - >XP_020551701.1 uncharacterized protein LOC105168692 [Sesamum indicum]	specific	197689	302	362	7.54708e-30	111.203	smart00380	AP2	 - 	cl00033
+Q#394 - >XP_020552183.1 floral homeotic protein APETALA 2-like isoform X1 [Sesamum indicum]	specific	197689	241	304	1.15373e-27	104.654	smart00380	AP2	 - 	cl00033
+Q#394 - >XP_020552183.1 floral homeotic protein APETALA 2-like isoform X1 [Sesamum indicum]	specific	197689	149	211	1.56985e-14	68.0605	smart00380	AP2	 - 	cl00033
+Q#395 - >XP_020552605.1 ethylene-responsive transcription factor RAP2-7 isoform X2 [Sesamum indicum]	specific	197689	252	300	1.24305e-15	71.1421	smart00380	AP2	 - 	cl00033
+Q#395 - >XP_020552605.1 ethylene-responsive transcription factor RAP2-7 isoform X2 [Sesamum indicum]	specific	197689	160	222	1.99587e-14	67.6753	smart00380	AP2	 - 	cl00033
+Q#396 - >XP_020552608.1 dehydration-responsive element-binding protein 1D-like [Sesamum indicum]	specific	197689	23	83	1.9026e-28	101.958	smart00380	AP2	 - 	cl00033
+Q#397 - >XP_020552687.1 ethylene-responsive transcription factor RAP2-3 [Sesamum indicum]	specific	197689	74	129	7.64811e-34	115.825	smart00380	AP2	 - 	cl00033
+Q#398 - >XP_020553677.1 ethylene-responsive transcription factor ERF023-like [Sesamum indicum]	specific	197689	33	89	9.07297e-33	111.588	smart00380	AP2	 - 	cl00033
+Q#399 - >XP_020553968.1 ethylene-responsive transcription factor 4-like [Sesamum indicum]	specific	197689	19	82	2.43124e-35	120.062	smart00380	AP2	 - 	cl00033
+Q#400 - >XP_020554228.1 ethylene-responsive transcription factor ERF008-like [Sesamum indicum]	specific	197689	1	52	9.97239e-26	91.5577	smart00380	AP2	 - 	cl00033

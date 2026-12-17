@@ -1,0 +1,11 @@
+2026-08-19 03:33:06,981 | INFO | Starting FINAL GO/KEGG pathway pipeline
+2026-08-19 03:33:07,216 | INFO | Expression universe: 20861 genes
+2026-08-19 03:33:07,268 | INFO | Candidate-associated analysis: 17 candidate TFs present in VST
+2026-08-19 03:33:07,994 | INFO | Downloading Sesamum indicum GO annotations from UniProtKB REST...
+2026-08-19 03:36:11,758 | INFO | Downloading KEGG gene-pathway links for organism 'sind'...
+2026-08-19 03:36:14,043 | INFO | Downloading KEGG pathway names for organism 'sind'...
+2026-08-19 03:36:15,223 | INFO | Annotation coverage:
+Annotation_source  Expression_universe_genes  Annotated_universe_genes  Coverage_percent
+     GO_UniProtKB                      20861                     16312         78.193759
+     KEGG_pathway                      20861                      4979         23.867504
+2026-08-19 03:36:30,847 | INFO | DONE. See GO_KEGG_RUN_SUMMARY.txt

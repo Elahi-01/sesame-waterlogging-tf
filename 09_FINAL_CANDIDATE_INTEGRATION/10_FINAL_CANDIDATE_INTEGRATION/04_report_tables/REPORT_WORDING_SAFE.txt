@@ -1,0 +1,3 @@
+Suggested safe wording:
+
+Candidate transcription factors were prioritized by integrating tolerant-genotype expression evidence, genotype-by-treatment interaction support, repeated nested-CV machine-learning consensus, curated marker-gene co-expression support, and candidate-associated GO/KEGG enrichment. To reduce dependence on a single arbitrary weighting scheme, rankings were evaluated under three prespecified weight profiles and averaged to obtain a consensus integration score. Two candidates from each TF family were retained for downstream validation. These rankings represent computational prioritization rather than proof of direct regulatory function, and experimental validation is required.

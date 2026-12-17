@@ -1,0 +1,10 @@
+name: sesame_marker_support
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - numpy>=1.26
+  - pandas>=2.1
+  - scipy>=1.11
+  - matplotlib>=3.8
+  - networkx>=3.2

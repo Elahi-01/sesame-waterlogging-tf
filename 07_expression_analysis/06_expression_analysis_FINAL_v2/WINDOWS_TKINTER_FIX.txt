@@ -1,0 +1,11 @@
+Windows Tkinter/TkAgg fix
+========================
+This v2 package forces Matplotlib to use the non-interactive Agg backend before pyplot is imported.
+It prevents messages such as:
+  RuntimeError: main thread is not in main loop
+  Exception ignored in Variable.__del__ / Image.__del__
+
+The analysis logic, input counts, metadata, thresholds and PyDESeq2 contrasts are unchanged.
+
+If PyDESeq2 is simply taking time after "Fitting size factors...", let it continue.
+Only treat the run as failed if the terminal prints "ERROR: pipeline stopped" / "FAILED" or pipeline.log ends with an ERROR traceback.

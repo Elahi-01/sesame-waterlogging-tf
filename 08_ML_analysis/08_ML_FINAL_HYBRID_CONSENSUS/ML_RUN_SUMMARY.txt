@@ -1,0 +1,32 @@
+SESAME TF ML FINAL - HYBRID/CONSENSUS (NOT STACKING)
+====================================================================
+Samples: 12
+Expressed TF features used by ML: 260
+Classes: WS_CK0, WS_S36, WT_CK0, WT_S36
+Outer CV: 3-fold x 20 repeats
+Inner CV: 2-fold
+
+Nested-CV performance (mean ± SD):
+  LR: balanced accuracy 0.775 ± 0.219; macro-F1 0.720 ± 0.259
+  RF: balanced accuracy 0.762 ± 0.192; macro-F1 0.694 ± 0.236
+  SVM: balanced accuracy 0.733 ± 0.195; macro-F1 0.661 ± 0.232
+
+Permutation sanity test (fixed pre-specified pipelines; separate from nested-CV estimate):
+  LR: observed balanced accuracy=0.750, empirical p=0.0198
+  RF: observed balanced accuracy=0.833, empirical p=0.0099
+  SVM: observed balanced accuracy=0.750, empirical p=0.0198
+
+Top 10 consensus TFs:
+   1. SiERF032 (ERF_AP2) | score=0.8908
+   2. SiWRKY015 (WRKY) | score=0.8883
+   3. SibZIP062 (bZIP) | score=0.8444
+   4. SiWRKY043 (WRKY) | score=0.8397
+   5. SibZIP042 (bZIP) | score=0.8313
+   6. SiERF005 (ERF_AP2) | score=0.8296
+   7. SiERF048 (ERF_AP2) | score=0.8191
+   8. SiWRKY011 (WRKY) | score=0.8082
+   9. SibZIP051 (bZIP) | score=0.7937
+  10. SiERF010 (ERF_AP2) | score=0.7833
+
+IMPORTANT: ML shortlist is pre-pathway only. Do not call the provisional 2+2+2 genes final hub genes.
+Final candidate selection still requires GO/KEGG + marker/network evidence and biological validation.

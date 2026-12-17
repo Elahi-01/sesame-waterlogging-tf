@@ -1,0 +1,12 @@
+Gene_ID,GO_ID,GO_term,Namespace,UniProt_accession
+LOC105158311,GO:0009751,response to salicylic acid,BP,A0A6I9SSR2
+LOC105158311,GO:0031347,regulation of defense response,BP,A0A6I9SSR2
+LOC105158311,GO:0042742,defense response to bacterium,BP,A0A6I9SSR2
+LOC105158311,GO:0050832,defense response to fungus,BP,A0A6I9SSR2
+LOC105164363,GO:0006952,defense response,BP,A0A6I9TER8
+LOC105164363,GO:0009873,ethylene-activated signaling pathway,BP,A0A6I9TER8
+LOC105170011,GO:0071588,hydrogen peroxide mediated signaling pathway,BP,A0A8M8UZ86
+LOC105176328,GO:0006952,defense response,BP,A0A8M8V578
+LOC105176328,GO:0009873,ethylene-activated signaling pathway,BP,A0A8M8V578
+LOC105179201,GO:0006952,defense response,BP,A0A6I9UHG1
+LOC105179201,GO:0009873,ethylene-activated signaling pathway,BP,A0A6I9UHG1

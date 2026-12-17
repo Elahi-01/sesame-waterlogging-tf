@@ -1,0 +1,12 @@
+Marker_group,Annotation_confidence,Annotated_genes,Expressed_genes,Responsive_genes,Biological_meaning
+ADH,high,3,3,3,Anaerobic fermentation / hypoxia response
+PDC,high,3,2,2,Anaerobic fermentation / pyruvate decarboxylation
+PDC,medium,1,0,0,Anaerobic fermentation / pyruvate decarboxylation
+SOD,high,7,7,4,ROS detoxification / superoxide removal
+SOD,medium,1,1,0,ROS detoxification / superoxide removal
+APX,high,3,3,2,ROS detoxification / ascorbate-peroxidase pathway
+APX,medium,5,5,2,ROS detoxification / ascorbate-peroxidase pathway
+HSP,high,16,16,14,Protein protection / stress response
+HSP,medium,23,22,21,Protein protection / stress response
+PIP,high,2,2,2,Aquaporin-mediated water transport
+PIP,medium,9,9,8,Aquaporin-mediated water transport

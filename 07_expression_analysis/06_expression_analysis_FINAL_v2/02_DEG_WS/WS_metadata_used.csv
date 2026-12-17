@@ -1,0 +1,7 @@
+index,sample_id,genotype_label,treatment,time_h,rep,group
+SRR8490170,WS_CK0_1,sensitive,control,0,1,WS_CK0
+SRR8490169,WS_CK0_2,sensitive,control,0,2,WS_CK0
+SRR8490168,WS_CK0_3,sensitive,control,0,3,WS_CK0
+SRR8506482,WS_S36_1,sensitive,waterlogging,36,1,WS_S36
+SRR8506485,WS_S36_2,sensitive,waterlogging,36,2,WS_S36
+SRR8506484,WS_S36_3,sensitive,waterlogging,36,3,WS_S36

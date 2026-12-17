@@ -1,0 +1,14 @@
+HMMER initial candidate summary
+Date: Mon Jun 15 08:12:24 +06 2026
+
+bZIP candidates:
+129
+
+WRKY candidates:
+100
+
+ERF/AP2 candidates:
+171
+
+Total candidates:
+400

@@ -1,0 +1,74 @@
+Gene_ID,Marker_group,Biological_meaning,Annotation_confidence,Product_annotation,Chr,Start,End,Strand,Gene_biotype
+LOC105159420,ADH,Anaerobic fermentation / hypoxia response,high,alcohol dehydrogenase 1,NC_026147.1,24103705,24106031,+,protein_coding
+LOC105178021,ADH,Anaerobic fermentation / hypoxia response,high,alcohol dehydrogenase 1B,NC_026159.1,5952498,5958835,+,protein_coding
+LOC105179807,ADH,Anaerobic fermentation / hypoxia response,high,alcohol dehydrogenase 1,NC_026146.1,4531268,4533849,-,protein_coding
+LOC105157189,PDC,Anaerobic fermentation / pyruvate decarboxylation,high,pyruvate decarboxylase 1,NC_026147.1,3713028,3716015,+,protein_coding
+LOC105174592,PDC,Anaerobic fermentation / pyruvate decarboxylation,high,pyruvate decarboxylase 1,NC_026155.1,14850655,14854009,+,protein_coding
+LOC105175619,PDC,Anaerobic fermentation / pyruvate decarboxylation,high,pyruvate decarboxylase 1,NC_026156.1,4702193,4705127,+,protein_coding
+LOC105174135,PDC,Anaerobic fermentation / pyruvate decarboxylation,medium,pyruvate decarboxylase 1-like,NC_026145.1,16420278,16423075,+,protein_coding
+LOC105159637,SOD,ROS detoxification / superoxide removal,high,"superoxide dismutase [Cu-Zn] 2, transcript variant X1 | superoxide dismutase [Cu-Zn] 2, transcript variant X2 | superoxide dismutase [Cu-Zn] 2, transcript variant X3",NC_026148.1,169009,171551,-,protein_coding
+LOC105160768,SOD,ROS detoxification / superoxide removal,high,"superoxide dismutase [Fe], chloroplastic",NC_026148.1,11707081,11709392,+,protein_coding
+LOC105160801,SOD,ROS detoxification / superoxide removal,high,"superoxide dismutase [Mn], mitochondrial",NC_026148.1,12009360,12012361,+,protein_coding
+LOC105166989,SOD,ROS detoxification / superoxide removal,high,"superoxide dismutase [Mn], mitochondrial",NC_026151.1,10430549,10433094,+,protein_coding
+LOC105168242,SOD,ROS detoxification / superoxide removal,high,"superoxide dismutase [Fe] 3, chloroplastic",NC_026152.1,10944019,10947210,+,protein_coding
+LOC105169947,SOD,ROS detoxification / superoxide removal,high,"superoxide dismutase [Cu-Zn], chloroplastic",NC_026153.1,156259,159512,+,protein_coding
+LOC105171443,SOD,ROS detoxification / superoxide removal,high,"superoxide dismutase [Cu-Zn], transcript variant X1 | superoxide dismutase [Cu-Zn], transcript variant X2",NC_026154.1,1027091,1031186,+,protein_coding
+LOC105156927,SOD,ROS detoxification / superoxide removal,medium,superoxide dismutase [Cu-Zn]-like,NC_026147.1,1053905,1057656,+,protein_coding
+LOC105169784,APX,ROS detoxification / ascorbate-peroxidase pathway,high,"L-ascorbate peroxidase 3, peroxisomal",NC_026152.1,20970684,20974843,-,protein_coding
+LOC105170828,APX,ROS detoxification / ascorbate-peroxidase pathway,high,"L-ascorbate peroxidase 1, cytosolic, transcript variant X1 | L-ascorbate peroxidase 1, cytosolic, transcript variant X2 | L-ascorbate peroxidase 1, cytosolic, transcript variant X3",NC_026153.1,2603778,2607483,-,protein_coding
+LOC105174346,APX,ROS detoxification / ascorbate-peroxidase pathway,high,"L-ascorbate peroxidase 2, cytosolic",NC_026155.1,13552835,13556074,-,protein_coding
+LOC105155173,APX,ROS detoxification / ascorbate-peroxidase pathway,medium,putative L-ascorbate peroxidase 6,NC_026145.1,219480,222922,+,protein_coding
+LOC105155321,APX,ROS detoxification / ascorbate-peroxidase pathway,medium,"probable L-ascorbate peroxidase 6, chloroplastic, transcript variant X1 | probable L-ascorbate peroxidase 6, chloroplastic, transcript variant X2",NC_026146.1,5075827,5080756,+,protein_coding
+LOC105159461,APX,ROS detoxification / ascorbate-peroxidase pathway,medium,"probable L-ascorbate peroxidase 6, chloroplastic, transcript variant X1 | probable L-ascorbate peroxidase 6, chloroplastic, transcript variant X2",NC_026147.1,24327365,24331541,+,protein_coding
+LOC105164521,APX,ROS detoxification / ascorbate-peroxidase pathway,medium,"L-ascorbate peroxidase 3, peroxisomal-like",NC_026145.1,10951538,10958337,-,protein_coding
+LOC105170682,APX,ROS detoxification / ascorbate-peroxidase pathway,medium,"L-ascorbate peroxidase 1, cytosolic-like",NC_026153.1,5144699,5147939,+,protein_coding
+LOC105155177,HSP,Protein protection / stress response,high,"15.7 kDa heat shock protein, peroxisomal",NW_011629749.1,1201,2041,-,protein_coding
+LOC105157869,HSP,Protein protection / stress response,high,17.4 kDa class III heat shock protein,NC_026147.1,9510117,9511039,+,protein_coding
+LOC105160433,HSP,Protein protection / stress response,high,heat shock protein 83,NC_026148.1,9668188,9671092,-,protein_coding
+LOC105164060,HSP,Protein protection / stress response,high,heat shock protein 83,NC_026150.1,8047397,8050926,-,protein_coding
+LOC105164435,HSP,Protein protection / stress response,high,"26.5 kDa heat shock protein, mitochondrial",NC_026145.1,12284523,12285768,+,protein_coding
+LOC105164479,HSP,Protein protection / stress response,high,18.2 kDa class I heat shock protein,NC_026150.1,13556162,13556913,+,protein_coding
+LOC105164638,HSP,Protein protection / stress response,high,18.8 kDa class II heat shock protein,NC_026150.1,16427651,16428418,+,protein_coding
+LOC105167096,HSP,Protein protection / stress response,high,17.3 kDa class I heat shock protein,NC_026151.1,11129165,11129909,+,protein_coding
+LOC105167105,HSP,Protein protection / stress response,high,17.8 kDa class I heat shock protein,NC_026151.1,11146698,11147461,+,protein_coding
+LOC105167107,HSP,Protein protection / stress response,high,18.2 kDa class I heat shock protein,NC_026151.1,11165971,11167101,-,protein_coding
+LOC105167396,HSP,Protein protection / stress response,high,"heat shock protein 90-6, mitochondrial",NC_026152.1,1613399,1620307,+,protein_coding
+LOC105174197,HSP,Protein protection / stress response,high,18.0 kDa class I heat shock protein,NC_026155.1,10676033,10677179,-,protein_coding
+LOC105174508,HSP,Protein protection / stress response,high,class I heat shock protein,NC_026155.1,14380705,14381403,+,protein_coding
+LOC105175361,HSP,Protein protection / stress response,high,15.4 kDa class V heat shock protein,NC_026156.1,3379926,3380723,+,protein_coding
+LOC105176731,HSP,Protein protection / stress response,high,21.7 kDa class VI heat shock protein,NC_026158.1,1492176,1494237,-,protein_coding
+LOC105179237,HSP,Protein protection / stress response,high,17.3 kDa class II heat shock protein,NC_026145.1,2107221,2108045,-,protein_coding
+LOC105155297,HSP,Protein protection / stress response,medium,17.8 kDa class I heat shock protein-like,NW_011630120.1,676,1238,+,protein_coding
+LOC105156671,HSP,Protein protection / stress response,medium,"small heat shock protein, chloroplastic-like",NC_026146.1,18126698,18127823,-,protein_coding
+LOC105160285,HSP,Protein protection / stress response,medium,"small heat shock protein, chloroplastic-like",NC_026148.1,8674021,8675889,-,protein_coding
+LOC105160926,HSP,Protein protection / stress response,medium,17.6 kDa class I heat shock protein-like,NC_026148.1,13399795,13400770,+,protein_coding
+LOC105161577,HSP,Protein protection / stress response,medium,16.9 kDa class I heat shock protein 2-like,NC_026149.1,1455869,1456608,+,protein_coding
+LOC105161795,HSP,Protein protection / stress response,medium,17.7 kDa class I heat shock protein-like,NC_026149.1,2218769,2220777,-,protein_coding
+LOC105164640,HSP,Protein protection / stress response,medium,17.3 kDa class II heat shock protein-like,NC_026150.1,16429699,16430600,+,protein_coding
+LOC105166705,HSP,Protein protection / stress response,medium,heat shock protein 83-like,NC_026151.1,8800698,8803866,+,protein_coding
+LOC105166778,HSP,Protein protection / stress response,medium,"small heat shock protein, chloroplastic-like",NC_026151.1,9296568,9297735,+,protein_coding
+LOC105167098,HSP,Protein protection / stress response,medium,17.5 kDa class I heat shock protein-like,NC_026151.1,11140078,11140928,+,protein_coding
+LOC105167100,HSP,Protein protection / stress response,medium,17.3 kDa class I heat shock protein-like,NC_026151.1,11161945,11162686,-,protein_coding
+LOC105167109,HSP,Protein protection / stress response,medium,17.3 kDa class I heat shock protein-like,NC_026151.1,11170575,11171327,-,protein_coding
+LOC105167110,HSP,Protein protection / stress response,medium,18.2 kDa class I heat shock protein-like,NC_026151.1,11172819,11173600,-,protein_coding
+LOC105167111,HSP,Protein protection / stress response,medium,17.3 kDa class I heat shock protein-like,NC_026151.1,11174959,11175638,-,protein_coding
+LOC105169044,HSP,Protein protection / stress response,medium,22.0 kDa heat shock protein-like,NC_026152.1,16880943,16881823,+,protein_coding
+LOC105171915,HSP,Protein protection / stress response,medium,18.2 kDa class I heat shock protein-like,NC_026154.1,4386546,4387275,-,protein_coding
+LOC105172270,HSP,Protein protection / stress response,medium,17.3 kDa class I heat shock protein-like,NC_026154.1,9257164,9257813,+,protein_coding
+LOC105172271,HSP,Protein protection / stress response,medium,17.8 kDa class I heat shock protein-like,NC_026154.1,9274957,9275679,+,protein_coding
+LOC105175185,HSP,Protein protection / stress response,medium,18.1 kDa class I heat shock protein-like,NC_026156.1,2434799,2435824,-,protein_coding
+LOC105178104,HSP,Protein protection / stress response,medium,17.5 kDa class I heat shock protein-like,NC_026159.1,6752246,6753165,+,protein_coding
+LOC105179913,HSP,Protein protection / stress response,medium,heat shock protein 81-1-like,NW_011628131.1,26794,27970,+,protein_coding
+LOC105179995,HSP,Protein protection / stress response,medium,"heat shock protein 90-5, chloroplastic-like",NW_011628162.1,13657,20221,+,protein_coding
+LOC105180074,HSP,Protein protection / stress response,medium,"heat shock protein 90-5, chloroplastic-like",NW_011628203.1,16730,23250,-,protein_coding
+LOC105170715,PIP,Aquaporin-mediated water transport,high,aquaporin PIP2-7,NC_026153.1,5474699,5477043,-,protein_coding
+LOC105173026,PIP,Aquaporin-mediated water transport,high,aquaporin PIP2-7,NC_026154.1,17120280,17121827,-,protein_coding
+LOC105157965,PIP,Aquaporin-mediated water transport,medium,probable aquaporin PIP-type pTOM75,NC_026145.1,7580349,7582581,+,protein_coding
+LOC105160901,PIP,Aquaporin-mediated water transport,medium,probable aquaporin PIP1-5,NC_026148.1,13061125,13062764,+,protein_coding
+LOC105160903,PIP,Aquaporin-mediated water transport,medium,probable aquaporin PIP1-5,NC_026148.1,13068966,13070619,+,protein_coding
+LOC105160904,PIP,Aquaporin-mediated water transport,medium,probable aquaporin PIP1-5,NC_026148.1,13076650,13078266,-,protein_coding
+LOC105161120,PIP,Aquaporin-mediated water transport,medium,probable aquaporin PIP2-5,NC_026148.1,15365438,15368009,-,protein_coding
+LOC105164080,PIP,Aquaporin-mediated water transport,medium,probable aquaporin PIP-type pTOM75,NC_026150.1,8243620,8245580,-,protein_coding
+LOC105167068,PIP,Aquaporin-mediated water transport,medium,probable aquaporin PIP1-2,NC_026151.1,10958919,10960994,+,protein_coding
+LOC105172689,PIP,Aquaporin-mediated water transport,medium,probable aquaporin PIP1-5,NC_026145.1,17792408,17794637,+,protein_coding
+LOC105174310,PIP,Aquaporin-mediated water transport,medium,aquaporin PIP2-4-like,NC_026155.1,13350321,13351886,+,protein_coding

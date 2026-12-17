@@ -1,0 +1,6 @@
+DE testing: PyDESeq2 0.5.4, raw integer counts.
+Pairwise contrasts: WS waterlogging vs control; WT waterlogging vs control.
+Prefilter: count >= 10 in at least 3 samples (configurable).
+Interaction / difference-of-differences contrast: (WT_S36-WT_CK0) - (WS_S36-WS_CK0), fit under a four-level group model.
+Significance defaults: padj < 0.05 and |log2FC| > 1.
+QC PCA/correlation use log2(CPM+1) from filtered counts and are for sample-level QC/visualization, not for DE testing.

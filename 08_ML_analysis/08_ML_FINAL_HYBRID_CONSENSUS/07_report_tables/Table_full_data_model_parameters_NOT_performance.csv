@@ -1,0 +1,4 @@
+model,CV_used_for_parameter_choice_only,clf__C,clf__l1_ratio,max_depth,max_features,min_samples_leaf
+LR,0.8333333333333334,1.0,0.5,,,
+SVM,0.75,0.01,,,,
+RF,0.8333333333333334,,,,sqrt,1.0

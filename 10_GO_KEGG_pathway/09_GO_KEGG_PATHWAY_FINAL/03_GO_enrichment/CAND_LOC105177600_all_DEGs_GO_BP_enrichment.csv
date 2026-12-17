@@ -1,0 +1,2 @@
+Gene_set,Namespace,Term_ID,Term_name,Query_annotated_genes,Background_annotated_genes,Term_background_genes,Overlap_count,Gene_ratio,Background_ratio,Odds_ratio,p_value,Overlap_genes,FDR_BH,Significant_FDR_0_05,Exploratory_FDR_0_10,Stress_theme_tags
+CAND_LOC105177600_all_DEGs,BP,GO:0006351,DNA-templated transcription,17,11191,1436,3,0.17647058823529413,0.12831739790903404,1.4566344332569037,0.3753781725173339,LOC105162363;LOC105163077;LOC105168943,0.3753781725173339,False,False,

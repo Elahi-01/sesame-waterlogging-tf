@@ -1,0 +1,2 @@
+This folder is intentionally empty in the ready-to-run package.
+Outputs will be created automatically by run_go_kegg_pathway.py.

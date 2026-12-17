@@ -1,0 +1,2 @@
+This folder is populated automatically by run_ml.py.
+See RESULT_MANIFEST.md for expected files.

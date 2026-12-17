@@ -1,0 +1,45 @@
+{
+  "family_quota": 2,
+  "thresholds": {
+    "interaction_fdr": 0.05,
+    "pathway_fdr": 0.05
+  },
+  "score_parameters": {
+    "wt_lfc_full_score": 3.0,
+    "interaction_lfc_full_score": 1.5,
+    "interaction_fdr_log10_cap": 3.0,
+    "pathway_fdr_log10_cap": 5.0,
+    "marker_group_total": 6
+  },
+  "weight_schemes": {
+    "Balanced": {
+      "Expression_score": 0.25,
+      "Interaction_score": 0.15,
+      "ML_score": 0.25,
+      "Marker_score": 0.15,
+      "Pathway_score": 0.20
+    },
+    "Biology_heavy": {
+      "Expression_score": 0.30,
+      "Interaction_score": 0.20,
+      "ML_score": 0.15,
+      "Marker_score": 0.15,
+      "Pathway_score": 0.20
+    },
+    "ML_Pathway_heavy": {
+      "Expression_score": 0.20,
+      "Interaction_score": 0.10,
+      "ML_score": 0.30,
+      "Marker_score": 0.10,
+      "Pathway_score": 0.30
+    }
+  },
+  "curated_functional_keywords": [
+    "abscisic", "\\bABA\\b", "auxin", "ethylene", "jasmon", "salicyl", "hormone",
+    "hypoxi", "low oxygen", "oxygen deprivation", "anaerob", "ferment", "pyruvate", "glycolysis",
+    "oxidative", "reactive oxygen", "hydrogen peroxide", "ascorbate", "glutathione", "peroxid", "superoxide", "\\bredox\\b", "oxidoreduct",
+    "defense response", "response to stress", "stress response",
+    "MAPK", "mitogen-activated protein kinase", "phenylpropanoid",
+    "aquaporin", "water transport", "water channel", "plant hormone signal transduction"
+  ]
+}

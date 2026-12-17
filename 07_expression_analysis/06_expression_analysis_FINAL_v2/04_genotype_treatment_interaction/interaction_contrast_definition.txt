@@ -1,0 +1,6 @@
+Interaction / difference-of-differences tested:
+(WT_S36 - WT_CK0) - (WS_S36 - WS_CK0)
+
+Positive log2FoldChange: waterlogging response is more positive in WT than WS.
+Negative log2FoldChange: waterlogging response is more negative in WT than WS.
+Significant file threshold: padj < 0.05 and |interaction log2FC| > 1.0.

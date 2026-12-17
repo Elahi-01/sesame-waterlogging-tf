@@ -1,0 +1,19 @@
+MEME motif conservation and family-specific structure summary
+======================================================================
+
+bZIP: Total genes analysed = 67.
+Core/highly conserved motifs: Motif1 (100.00%), Motif5 (98.51%).
+Additional conserved motifs: Motif7 (50.75%).
+Motifs with lower conservation may represent family- or subgroup-specific structural diversification among sesame TF proteins.
+
+WRKY: Total genes analysed = 76.
+Core/highly conserved motifs: Motif1 (100.00%), Motif2 (98.68%), Motif9 (97.37%).
+Additional conserved motifs: Motif4 (50.00%).
+Motifs with lower conservation may represent family- or subgroup-specific structural diversification among sesame TF proteins.
+
+ERF_AP2: Total genes analysed = 140.
+Core/highly conserved motifs: Motif1 (100.00%), Motif2 (97.86%), Motif4 (92.86%), Motif5 (93.57%).
+Motifs with lower conservation may represent family- or subgroup-specific structural diversification among sesame TF proteins.
+
+General interpretation:
+Motifs conserved in most members of a TF family indicate shared family-level structural features and likely correspond to conserved functional domains. Motifs present only in a subset of genes suggest subgroup-specific diversification, which may contribute to functional specialization under stress-related regulatory pathways.

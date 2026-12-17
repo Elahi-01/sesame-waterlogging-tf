@@ -1,0 +1,7 @@
+index,sample_id,genotype_label,treatment,time_h,rep,group
+SRR8480967,WT_CK0_1,tolerant,control,0,1,WT_CK0
+SRR8480966,WT_CK0_2,tolerant,control,0,2,WT_CK0
+SRR8480965,WT_CK0_3,tolerant,control,0,3,WT_CK0
+SRR8506450,WT_S36_1,tolerant,waterlogging,36,1,WT_S36
+SRR8506449,WT_S36_2,tolerant,waterlogging,36,2,WT_S36
+SRR8506448,WT_S36_3,tolerant,waterlogging,36,3,WT_S36

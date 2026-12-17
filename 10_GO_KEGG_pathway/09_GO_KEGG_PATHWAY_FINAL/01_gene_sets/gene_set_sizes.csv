@@ -1,0 +1,10 @@
+Gene_set,Gene_count
+WS_significant_DEGs,10592
+WT_significant_DEGs,10876
+Common_DEGs,9002
+WS_specific_DEGs,1590
+WT_specific_DEGs,1874
+Common_WT_stronger_same_direction_DEGs,4696
+Interaction_FDR_DEGs,402
+Interaction_strict_DEGs,306
+Tolerance_union_exploratory,2172
